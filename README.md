@@ -21,11 +21,11 @@ DIAS Project
     - teams - Equipas
     - standings - Classificações
 
-### Standing - Classificação
+### Standings - Classificação
     - teams - Equipas
     
 
-### Fixture - Jornada
+### Day Match Schedule - Jornada
 
 ### Match - Jogo
     - id - Identificador
