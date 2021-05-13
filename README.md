@@ -9,7 +9,7 @@ DIAS Project
     - roster - Plantel
     - Stadium - Estadio
     - manager - Treinador
-    - leaguePosition - Posição na liga
+    - points - Pontos
 
 ### SuperLeague - Super Liga
     - teams - Equipas
@@ -19,9 +19,9 @@ DIAS Project
 ### Standing - Classificação
     - teams - Equipas
 
+    calculateLeagueStanding();
 
 ### Fixture - Jornada
-    - matches - Jogos
     - teams - Equipas
 
 ### Match - Jogo
@@ -31,14 +31,20 @@ DIAS Project
     - Location - Localização
     - hostTeam - Equipa da casa
     - awayTeam - Equipa de fora 
-    - hostTeamGoals
-    - cards
     - substitutions
     - disallowedGoals
     - halfTimeResult
     - fullTimeResult
     - state (Starting Soon (can`t edit), On Going (can edit) , Finished (can`t edit))
     
+    - events - Array que vai guardar os eventos relativos ao jogo
+
+
+
+### Event - Evento
+    - id - Identificador
+    - type - Tipo do evento (golo, cartao, substituição) 
+
 ### Substitution
     - minutes - Minutos
     - playerOut - Jogador substituido
@@ -49,7 +55,7 @@ DIAS Project
     - id - Identificador
     - minutes - Minutos
     - Player - Jogador
-    - type 
+    - type - Amarelo ou Vermelho 
 
 ### Goals
     - id - Identificador
