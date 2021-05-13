@@ -19,7 +19,9 @@ DIAS Project
 ### Standings - Classificação
     - teams - Equipas
 
-### Day Match Schedule - Jornada
+### Fixture - Jornada
+    - teams - equipas
+    - match - jogos
 
 ### Match - Jogo
     - id - Identificador
