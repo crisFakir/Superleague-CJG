@@ -16,10 +16,8 @@ DIAS Project
     - standings - Classificações
     - gamesNumber - Numero de jogos
 
-### Standing - Classificação
+### Standings - Classificação
     - teams - Equipas
-
-    calculateLeagueStanding();
 
 ### Fixture - Jornada
     - teams - Equipas
