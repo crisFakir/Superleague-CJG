@@ -3,12 +3,13 @@ package SuperleagueCJG;
 /**
  * @author CJG
  */
+
 public class Team {
 
     /**
      * ID da Equipa
      */
-    private String id;
+    private int id;
 
     /**
      * Nome da Equipa
@@ -46,13 +47,13 @@ public class Team {
      * @param manager Treinador da Equipa
      * @param leaguePosition Posição da Equipa na Liga
      */
-    public Team (String id, String name, String roster, String manager, String leaguePosition){}
+    public Team (int id, String name, String roster, String manager, String leaguePosition){}
 
     /**
      * Método que permite obter o ID da Equipa
      * @return Retorna o ID da Equipa
      */
-    public String getId() {
+    public int getId() {
         return id;
     }
 
@@ -60,7 +61,7 @@ public class Team {
      * Método que permite definir o ID da Equipa
      * @param id ID da equipa
      */
-    public void setId(String id) {
+    public void setId(int id) {
         this.id = id;
     }
 
