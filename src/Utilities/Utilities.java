@@ -1,4 +1,4 @@
-package SuperleagueCJG;
+package Utilities;
 
 public class Utilities {
 }
