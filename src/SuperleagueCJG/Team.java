@@ -19,7 +19,7 @@ public class Team {
     /**
      * Plantel da Equipa
      */
-    private String roster;
+    private String squad;
 
     /**
      * Estádio da Equipa
@@ -48,15 +48,15 @@ public class Team {
      *
      * @param id ID da Equipa
      * @param name Nome da Equipa
-     * @param roster Plantel da Equipa
+     * @param squad Plantel da Equipa
      * @param Stadium Estádio da Equipa
      * @param manager Treinador da Equipa
      * @param leaguePosition Posição da Equipa na Liga
      */
-    public Team (int id, String name, String roster, String Stadium, String manager, String leaguePosition){
+    public Team (int id, String name, String squad, String Stadium, String manager, String leaguePosition){
         this.setId(id);
         this.setName(name);
-        this.setRoster(roster);
+        this.setSquad(squad);
         this.setStadium(Stadium);
         this.setManager(manager);
         this.setLeaguePosition(leaguePosition);
@@ -98,16 +98,16 @@ public class Team {
      * Método que permite obter o Plantel da Equipa
      * @return Retorna o Plantel da Equipa
      */
-    public String getRoster() {
-        return roster;
+    public String getSquad() {
+        return squad;
     }
 
     /**
      * Método que permite definor o Plantel da Equipa
-     * @param roster Plantel da Equipa
+     * @param squad Plantel da Equipa
      */
-    public void setRoster(String roster) {
-        this.roster = roster;
+    public void setSquad(String squad) {
+        this.squad = squad;
     }
 
     /**

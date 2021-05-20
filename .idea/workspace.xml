@@ -3,7 +3,12 @@
   <component name="ChangeListManager">
     <list default="true" id="fce75ee9-13b9-4de8-9660-eb8612e6f64d" name="Default Changelist" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+<<<<<<< Updated upstream
       <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+=======
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Match.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Match.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Team.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Team.java" afterDir="false" />
+>>>>>>> Stashed changes
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -71,7 +76,7 @@
       <workItem from="1621302073937" duration="70000" />
       <workItem from="1621302157996" duration="3227000" />
       <workItem from="1621372130787" duration="13160000" />
-      <workItem from="1621455510759" duration="6781000" />
+      <workItem from="1621455510759" duration="11102000" />
     </task>
     <servers />
   </component>
