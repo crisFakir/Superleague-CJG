@@ -20,40 +20,42 @@ DIAS Project
     - teams - Equipas
 
 ### Fixture - Jornada
+    - id 
+    - number - 
     - teams - Equipas
 
 ### Match - Jogo
     - id - Identificador
     - date - data
     - time - hora
-    - Location - Localização
-    - hostTeam - Equipa da casa  - ArrayList
-    - awayTeam - Equipa de fora 
-    - substitutions
+    - Stadium - Estadio
+    - hostTeam  - ArrayList com os
+    - awayTeam - id da equipa de fora 
     - disallowedGoals
     - halfTimeResult
     - fullTimeResult
     - state (Starting Soon (can`t edit), On Going (can edit) , Finished (can`t edit))
-    - events - Array que vai guardar os eventos relativos ao jogo
+    - events - Array que vai guardar os eventos relativos ao jogo (Guardar no Jogo????)
+
+###   - Convocados
+    - 11 inicial - ArrayList players
+    - equipa
+    
 
 ### MatchEvent - Evento do Jogo
     - id - Identificador
+    - Player
     - minutes - Minutos de jogo
-    - type - Tipo do evento (golo, cartao, substituição) 
 
 ### Substitution
-    - playerOut - Jogador substituido
-    - playerIn - Jogador substituto
-
+    - playerIn
 
 ### Card
     - id - Identificador
-    - Player - Jogador
     - type - Amarelo ou Vermelho 
 
 ### Goals
     - id - Identificador
-    - Player - Jogador que marcou o golo
 
 ### Stadium - Estadio
     - id - Identificador
