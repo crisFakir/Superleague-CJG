@@ -1,5 +1,7 @@
 package SuperleagueCJG;
 
+import java.util.ArrayList;
+
 /**
  * @author CJG
  */
@@ -116,8 +118,8 @@ public class Team {
      * Método que permite obter o Nome do Estádio
      * @return Retorna o Nome do Estádio
      */
-    public String getStadium() {
-        return Stadium;
+    public Stadium getStadium() {
+        return stadium;
     }
 
     /**
@@ -125,7 +127,7 @@ public class Team {
      * @param stadium Nome do Estádio
      */
     public void setStadium(String stadium) {
-        Stadium = stadium;
+        stadium = stadium;
     }
 
     /**

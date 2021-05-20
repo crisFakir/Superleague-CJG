@@ -3,8 +3,9 @@
   <component name="ChangeListManager">
     <list default="true" id="fce75ee9-13b9-4de8-9660-eb8612e6f64d" name="Default Changelist" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Match.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Match.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/MatchEvents.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/MatchEvents.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Stadium.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Stadium.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Team.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Team.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
