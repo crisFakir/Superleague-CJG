@@ -51,7 +51,7 @@ public class Address {
         this.setNumber(number);
         this.setPostalCode(postalCode);
         this.setCity(city);
-        this.setCountry(country)
+        this.setCountry(country);
     }
 
     /**
