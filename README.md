@@ -39,9 +39,9 @@ DIAS Project
 
 
 
-### Event - Evento
+### MatchEvent - Evento do Jogo
     - id - Identificador
-    - minutes 
+    - minutes - Minutos de jogo
     - type - Tipo do evento (golo, cartao, substituição) 
 
 ### Substitution
