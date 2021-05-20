@@ -41,23 +41,21 @@ DIAS Project
 
 ### Event - Evento
     - id - Identificador
+    - minutes 
     - type - Tipo do evento (golo, cartao, substituição) 
 
 ### Substitution
-    - minutes - Minutos
     - playerOut - Jogador substituido
     - playerIn - Jogador substituto
 
 
 ### Card
     - id - Identificador
-    - minutes - Minutos
     - Player - Jogador
     - type - Amarelo ou Vermelho 
 
 ### Goals
     - id - Identificador
-    - minutes - Minutos do jogo em que o golo foi marcado
     - Player - Jogador que marcou o golo
 
 ### Location - Localização
@@ -87,6 +85,7 @@ DIAS Project
     - games (pode ser calculado, criar tabela de historico)
     - cards (pode ser calculado)
     - goals (pode ser calculado)
+
 
 ## Issues
     - Perguntar ao stor de TBD onde colocar a cidade e o pais (estadio ou localizaçao?)

@@ -19,12 +19,12 @@ public class Team {
     /**
      * Plantel da Equipa
      */
-    private String roster;
+    private ArrayList<Player> roster;
 
     /**
      * Estádio da Equipa
      */
-    private String Stadium;
+    private Stadium stadium;
 
     /**
      * Treinador da Equipa
@@ -53,7 +53,7 @@ public class Team {
      * @param manager Treinador da Equipa
      * @param leaguePosition Posição da Equipa na Liga
      */
-    public Team (int id, String name, String roster, String Stadium, String manager, String leaguePosition){
+    public Team (int id, String name, ArrayList<Player> roster, Stadium Stadium, String manager, String leaguePosition){
         this.setId(id);
         this.setName(name);
         this.setRoster(roster);
