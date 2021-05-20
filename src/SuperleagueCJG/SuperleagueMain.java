@@ -1,5 +1,9 @@
 package SuperleagueCJG;
 
+/**
+ * @author CJG
+ */
+
 import java.io.IOException;
 import java.sql.SQLException;
 
