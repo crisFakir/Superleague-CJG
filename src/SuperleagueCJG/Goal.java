@@ -19,7 +19,7 @@ public class Goal {
     /**
      * Nome do Jogador que Marcou Golo
      */
-    private String player;
+    private String Player;
 
     /**
      * Método Construtor Vazio
@@ -30,12 +30,12 @@ public class Goal {
      * Método que permite criar um Golo
      * @param id ID do Golo
      * @param minute Minuto do Golo
-     * @param player Nome do Jogador que Marcou Golo
+     * @param Player Nome do Jogador que Marcou Golo
      */
-    public Goal (int id, int minute, String player) {
+    public Goal (int id, int minute, String Player) {
         this.setId(id);
         this.setMinute(minute);
-        this.setPlayer(player);
+        this.setPlayer(Player);
     }
 
     /**
@@ -75,7 +75,7 @@ public class Goal {
      * @return Retorna o Nome do Jogador que Marcou Golo
      */
     public String getPlayer() {
-        return player;
+        return Player;
     }
 
     /**
@@ -83,7 +83,7 @@ public class Goal {
      * @param player Nome do Jogador que Marcou Golo
      */
     public void setPlayer(String player) {
-        this.player = player;
+        this.Player = Player;
     }
 }
 

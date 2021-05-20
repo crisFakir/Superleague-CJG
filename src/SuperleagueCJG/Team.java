@@ -22,6 +22,11 @@ public class Team {
     private String roster;
 
     /**
+     * Estádio da Equipa
+     */
+    private String Stadium;
+
+    /**
      * Treinador da Equipa
      */
     private String manager;
@@ -44,10 +49,18 @@ public class Team {
      * @param id ID da Equipa
      * @param name Nome da Equipa
      * @param roster Plantel da Equipa
+     * @param Stadium Estádio da Equipa
      * @param manager Treinador da Equipa
      * @param leaguePosition Posição da Equipa na Liga
      */
-    public Team (int id, String name, String roster, String manager, String leaguePosition){}
+    public Team (int id, String name, String roster, String Stadium, String manager, String leaguePosition){
+        this.setId(id);
+        this.setName(name);
+        this.setRoster(roster);
+        this.setStadium(Stadium);
+        this.setManager(manager);
+        this.setLeaguePosition(leaguePosition);
+    }
 
     /**
      * Método que permite obter o ID da Equipa
@@ -98,6 +111,22 @@ public class Team {
     }
 
     /**
+     * Método que permite obter o Nome do Estádio
+     * @return Retorna o Nome do Estádio
+     */
+    public String getStadium() {
+        return Stadium;
+    }
+
+    /**
+     * Método que permite definir o Nome do Estádio
+     * @param stadium Nome do Estádio
+     */
+    public void setStadium(String stadium) {
+        Stadium = stadium;
+    }
+
+    /**
      * Método que permite obter o Treinador da Equipa
      * @return Retorna o Treinador da Equipa
      */
@@ -128,4 +157,5 @@ public class Team {
     public void setLeaguePosition(String leaguePosition) {
         this.leaguePosition = leaguePosition;
     }
+
 }

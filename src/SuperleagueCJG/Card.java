@@ -19,7 +19,7 @@ public class Card {
     /**
      * Jogador Admoestado com Cartão
      */
-    private String player;
+    private String Player;
 
     /**
      * Tipo de Cartão (Amarelo ou Vermelho)
@@ -37,13 +37,13 @@ public class Card {
      *
      * @param id ID do Cartão
      * @param minute Minuto do Cartão
-     * @param player Jogador Admoestado com Cartão
+     * @param Player Jogador Admoestado com Cartão
      * @param type Tipo de Cartão
      */
-    public Card (int id, int minute, String player, String type) {
+    public Card (int id, int minute, String Player, String type) {
         this.setId(id);
         this.setMinute(minute);
-        this.setPlayer(player);
+        this.setPlayer(Player);
         this.setType(type);
     }
 
@@ -84,7 +84,7 @@ public class Card {
      * @return Retorna o Jogador Admoestado com Cartão
      */
     public String getPlayer() {
-        return player;
+        return Player;
     }
 
     /**
@@ -92,7 +92,7 @@ public class Card {
      * @param player Jogador Admoestado com Cartão
      */
     public void setPlayer(String player) {
-        this.player = player;
+        this.Player = player;
     }
 
     /**

@@ -14,7 +14,7 @@ public class Location {
     /**
      * Nome do Estádio
      */
-    private String stadium;
+    private String Stadium;
 
     /**
      * Método Construtor Vazio
@@ -26,11 +26,11 @@ public class Location {
      * Método que permite criar um Local
      *
      * @param id ID do Local
-     * @param stadium Nome do Estádio
+     * @param Stadium Nome do Estádio
      */
-    public Location (int id, String stadium) {
+    public Location (int id, String Stadium) {
         this.setId(id);
-        this.setStadium(stadium);
+        this.setStadium(Stadium);
     }
 
     /**
@@ -54,7 +54,7 @@ public class Location {
      * @return Retorna o Nome do Estádio
      */
     public String getStadium() {
-        return stadium;
+        return Stadium;
     }
 
     /**
@@ -62,6 +62,6 @@ public class Location {
      * @param stadium Nome do Estádio
      */
     public void setStadium(String stadium) {
-        this.stadium = stadium;
+        this.Stadium = Stadium;
     }
 }
