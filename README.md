@@ -6,10 +6,10 @@ DIAS Project
 ### Team - Clube
     - id - Identificador
     - name - Nome da equipa
-    - roster - Plantel
+    - squad - Plantel
     - Stadium - Estadio
     - manager - Treinador
-    - leaguePosition - Posição na liga
+    - points - Pontos
 
 ### SuperLeague - Super Liga
     - teams - Equipas
@@ -20,8 +20,7 @@ DIAS Project
     - teams - Equipas
 
 ### Fixture - Jornada
-    - teams - equipas
-    - match - jogos
+    - teams - Equipas
 
 ### Match - Jogo
     - id - Identificador
@@ -30,35 +29,32 @@ DIAS Project
     - Location - Localização
     - hostTeam - Equipa da casa
     - awayTeam - Equipa de fora 
-    - hostTeamGoals
-    - cards
     - substitutions
     - disallowedGoals
     - halfTimeResult
     - fullTimeResult
     - state (Starting Soon (can`t edit), On Going (can edit) , Finished (can`t edit))
-    
+    - events - Array que vai guardar os eventos relativos ao jogo
+
+### MatchEvent - Evento do Jogo
+    - id - Identificador
+    - minutes - Minutos de jogo
+    - type - Tipo do evento (golo, cartao, substituição) 
+
 ### Substitution
-    - minutes - Minutos
     - playerOut - Jogador substituido
     - playerIn - Jogador substituto
 
 
 ### Card
     - id - Identificador
-    - minutes - Minutos
     - Player - Jogador
-    - type 
+    - type - Amarelo ou Vermelho 
 
 ### Goals
     - id - Identificador
-    - minutes - Minutos do jogo em que o golo foi marcado
     - Player - Jogador que marcou o golo
 
-### Location - Localização
-    - id - Identificador
-    - Stadium - Estadio
-    
 ### Stadium - Estadio
     - id - Identificador
     - name - Nome
@@ -82,6 +78,7 @@ DIAS Project
     - games (pode ser calculado, criar tabela de historico)
     - cards (pode ser calculado)
     - goals (pode ser calculado)
+
 
 ## Issues
     - Perguntar ao stor de TBD onde colocar a cidade e o pais (estadio ou localizaçao?)

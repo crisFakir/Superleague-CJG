@@ -22,9 +22,9 @@ public class Match {
     private String time;
 
     /**
-     * Local da Partida
+     * Estádio da Partida
      */
-    private String Location;
+    private String Stadium;
 
     /**
      * Equipa Visitada
@@ -88,7 +88,7 @@ public class Match {
      * @param id ID da Partida
      * @param date Data da Partida
      * @param time Hora da Partida
-     * @param Location Local da Partida
+     * @param Stadium Estádio da Partida
      * @param hostTeam Equipa Visitada
      * @param awayTeam Equipa Visitante
      * @param hostTeamGoals Golos da Equipa Visitada
@@ -100,13 +100,13 @@ public class Match {
      * @param fullTimeResult Resultado Final
      * @param state Estado da Partida
      */
-    public Match (int id, String date, String time, String Location, String hostTeam, String awayTeam,
+    public Match (int id, String date, String time, String Stadium, String hostTeam, String awayTeam,
                   int hostTeamGoals, int awayTeamGoals, int cards, int substitutions,
                   int disallowedGoals, String halfTimeResult, String fullTimeResult, String state) {
         this.setId(id);
         this.setDate(date);
         this.setTime(time);
-        this.setLocation(Location);
+        this.setStadium(Stadium);
         this.setHostTeam(hostTeam);
         this.setAwayTeam(awayTeam);
         this.setHostTeamGoals(hostTeamGoals);
@@ -169,19 +169,19 @@ public class Match {
     }
 
     /**
-     * Método que permite obter o Local da Partida
-     * @return Retorna o Local da Partida
+     * Método que permite obter o Estádio da Partida
+     * @return Retorna o Estádio da Partida
      */
-    public String getLocation() {
-        return Location;
+    public String getStadium() {
+        return Stadium;
     }
 
     /**
-     * Método que permite definir o Local da Partida
-     * @param location Local da Partida
+     * Método que permite definir o Estádio da Partida
+     * @param Stadium Estádio da Partida
      */
-    public void setLocation(String location) {
-        this.Location = Location;
+    public void setStadium(String Stadium) {
+        this.Stadium = Stadium;
     }
 
     /**
