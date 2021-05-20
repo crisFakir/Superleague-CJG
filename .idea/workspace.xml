@@ -2,6 +2,7 @@
 <project version="4">
   <component name="ChangeListManager">
 <<<<<<< HEAD
+<<<<<<< HEAD
     <list default="true" id="fce75ee9-13b9-4de8-9660-eb8612e6f64d" name="Default Changelist" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
 <<<<<<< HEAD
@@ -19,6 +20,9 @@
 =======
     <list default="true" id="fce75ee9-13b9-4de8-9660-eb8612e6f64d" name="Default Changelist" comment="" />
 >>>>>>> main
+=======
+    <list default="true" id="fce75ee9-13b9-4de8-9660-eb8612e6f64d" name="Default Changelist" comment="" />
+>>>>>>> CreateClasses
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
