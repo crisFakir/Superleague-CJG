@@ -34,10 +34,7 @@ DIAS Project
     - halfTimeResult
     - fullTimeResult
     - state (Starting Soon (can`t edit), On Going (can edit) , Finished (can`t edit))
-    
     - events - Array que vai guardar os eventos relativos ao jogo
-
-
 
 ### MatchEvent - Evento do Jogo
     - id - Identificador
@@ -58,10 +55,6 @@ DIAS Project
     - id - Identificador
     - Player - Jogador que marcou o golo
 
-### Location - Localização
-    - id - Identificador
-    - Stadium - Estadio
-    
 ### Stadium - Estadio
     - id - Identificador
     - name - Nome
