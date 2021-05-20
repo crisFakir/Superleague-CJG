@@ -27,7 +27,7 @@ DIAS Project
     - date - data
     - time - hora
     - Location - Localização
-    - hostTeam - Equipa da casa
+    - hostTeam - Equipa da casa  - ArrayList
     - awayTeam - Equipa de fora 
     - substitutions
     - disallowedGoals
@@ -58,7 +58,6 @@ DIAS Project
 ### Stadium - Estadio
     - id - Identificador
     - name - Nome
-    - hostTeam - Equipa da casa
     - address - Morada
 
 ### Adress - Morada
