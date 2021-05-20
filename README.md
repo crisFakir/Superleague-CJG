@@ -6,7 +6,7 @@ DIAS Project
 ### Team - Clube
     - id - Identificador
     - name - Nome da equipa
-    - roster - Plantel
+    - squad - Plantel
     - Stadium - Estadio
     - manager - Treinador
     - points - Pontos
