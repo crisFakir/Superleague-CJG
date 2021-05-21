@@ -39,23 +39,26 @@ DIAS Project
 
 ###   - Convocados
     - 11 inicial - ArrayList players
+    - supentes
     - equipa
-    
 
 ### MatchEvent - Evento do Jogo
     - id - Identificador
     - Player
     - minutes - Minutos de jogo
 
-### Substitution
+### Substitution extends MatchEvent
+    - id - Identificador
     - playerIn
 
-### Card
+### Card extends MatchEvent
     - id - Identificador
     - type - Amarelo ou Vermelho 
 
-### Goals
+### Goals extends MatchEvent
     - id - Identificador
+
+### Autogoal 
 
 ### Stadium - Estadio
     - id - Identificador
@@ -80,6 +83,11 @@ DIAS Project
     - cards (pode ser calculado)
     - goals (pode ser calculado)
 
+## Database
+
+
+
+Colocar link com cordenadas
 
 ## Issues
     - Perguntar ao stor de TBD onde colocar a cidade e o pais (estadio ou localizaçao?)
