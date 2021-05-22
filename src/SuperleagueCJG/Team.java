@@ -1,5 +1,7 @@
 package SuperleagueCJG;
 
+import java.util.ArrayList;
+
 /**
  * @author CJG
  */
@@ -50,16 +52,16 @@ public class Team {
      * @param id ID da Equipa
      * @param name Nome da Equipa
      * @param squad Plantel da Equipa
-     * @param Stadium Estádio da Equipa
+     * @param stadium Estádio da Equipa
      * @param manager Treinador da Equipa
      * @param leaguePosition Posição da Equipa na Liga
      */
 
-    public Team (int id, String name, ArrayList<Player> squad, String Stadium, String manager, String leaguePosition){
+    public Team (int id, String name, ArrayList<Player> squad, Stadium stadium, String manager, String leaguePosition){
         this.setId(id);
         this.setName(name);
         this.setSquad(squad);
-        this.setStadium(Stadium);
+        this.setStadium(stadium);
         this.setManager(manager);
         this.setLeaguePosition(leaguePosition);
     }
@@ -116,16 +118,16 @@ public class Team {
      * Método que permite obter o Nome do Estádio
      * @return Retorna o Nome do Estádio
      */
-    public String getStadium() {
-        return Stadium;
+    public Stadium getStadium() {
+        return this.stadium;
     }
 
     /**
      * Método que permite definir o Nome do Estádio
      * @param stadium Nome do Estádio
      */
-    public void setStadium(String stadium) {
-        Stadium = stadium;
+    public void setStadium(Stadium stadium) {
+        this.stadium = stadium;
     }
 
     /**

@@ -1,7 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="fce75ee9-13b9-4de8-9660-eb8612e6f64d" name="Default Changelist" comment="" />
+    <list default="true" id="fce75ee9-13b9-4de8-9660-eb8612e6f64d" name="Default Changelist" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DOCS/SuperleagueUseCase.mdj" beforeDir="false" afterPath="$PROJECT_DIR$/DOCS/SuperleagueUseCase.mdj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/SuperLeague.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Team.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Team.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -56,7 +62,7 @@
       <workItem from="1621455510759" duration="6781000" />
       <workItem from="1621542258657" duration="1535000" />
       <workItem from="1621455510759" duration="11102000" />
-      <workItem from="1621629248033" duration="527000" />
+      <workItem from="1621629248033" duration="1938000" />
     </task>
     <servers />
   </component>

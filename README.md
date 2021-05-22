@@ -12,8 +12,6 @@ DIAS Project
     - points - Pontos
 
 ### SuperLeague - Super Liga
-    - teams - Equipas
-    - standings - Classificações
     - gamesNumber - Numero de jogos
 
 ### Standings - Classificação
@@ -21,7 +19,7 @@ DIAS Project
 
 ### Fixture - Jornada
     - id 
-    - number - 
+    - number  
     - teams - Equipas
 
 ### Match - Jogo
@@ -44,7 +42,7 @@ DIAS Project
 
 ### MatchEvent - Evento do Jogo
     - id - Identificador
-    - Player
+    - Player 
     - minutes - Minutos de jogo
 
 ### Substitution extends MatchEvent
