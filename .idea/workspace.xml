@@ -3,10 +3,6 @@
   <component name="ChangeListManager">
     <list default="true" id="fce75ee9-13b9-4de8-9660-eb8612e6f64d" name="Default Changelist" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Match.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Match.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/MatchEvents.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/MatchEvents.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Stadium.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Stadium.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Team.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Team.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -48,21 +44,6 @@
     <property name="last_opened_file_path" value="$PROJECT_DIR$/../Vaccination-APOO/src/pt/ipp/isep/apoo/classes/Pavilion.java" />
     <property name="node.js.selected.package.tslint" value="(autodetect)" />
   </component>
-  <component name="RunManager">
-    <configuration default="true" type="ArquillianTestNG" factoryName="" nameIsGenerated="true">
-      <option name="arquillianRunConfiguration">
-        <value>
-          <option name="containerStateName" value="" />
-        </value>
-      </option>
-      <option name="TEST_OBJECT" value="CLASS" />
-      <properties />
-      <listeners />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-  </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -77,6 +58,7 @@
       <workItem from="1621455510759" duration="6781000" />
       <workItem from="1621542258657" duration="1535000" />
       <workItem from="1621455510759" duration="11102000" />
+      <workItem from="1622062016476" duration="609000" />
     </task>
     <servers />
   </component>
