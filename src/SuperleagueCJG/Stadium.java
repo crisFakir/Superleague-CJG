@@ -17,11 +17,6 @@ public class Stadium {
     private String name;
 
     /**
-     * Equipa do Estádio
-     */
-    private String hostTeam;
-
-    /**
      * Morada do Estádio
      */
     private String address;
@@ -37,13 +32,11 @@ public class Stadium {
      *
      * @param id ID do Estádio
      * @param name Nome do Estádio
-     * @param hostTeam Equipa do Estádio
      * @param address Morada do Estádio
      */
-    public Stadium (int id, String name, String hostTeam, String address) {
+    public Stadium (int id, String name, String address) {
         this.setId(id);
         this.setName(name);
-        this.setHostTeam(hostTeam);
         this.setAddress(address);
     }
 
@@ -77,22 +70,6 @@ public class Stadium {
      */
     public void setName(String name) {
         this.name = name;
-    }
-
-    /**
-     * Método que permite obter a Equipa do Estádio
-     * @return Retorna a Equipa do Estádio
-     */
-    public String getHostTeam() {
-        return hostTeam;
-    }
-
-    /**
-     * Método que permite definir a Equipa do Estádio
-     * @param hostTeam Equipa do Estádio
-     */
-    public void setHostTeam(String hostTeam) {
-        this.hostTeam = hostTeam;
     }
 
     /**
