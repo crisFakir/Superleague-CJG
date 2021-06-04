@@ -16676,6 +16676,21 @@
 										},
 										{
 											"_type": "ERDColumnView",
+											"_id": "AAAAAAF52NQZosSH9UU=",
+											"_parent": {
+												"$ref": "AAAAAAF5kMB4+bphfJo="
+											},
+											"model": {
+												"$ref": "AAAAAAF52NQZaMSEJSA="
+											},
+											"font": "Arial;13;0",
+											"left": 509,
+											"top": 775,
+											"width": 145.70263671875,
+											"height": 13
+										},
+										{
+											"_type": "ERDColumnView",
 											"_id": "AAAAAAF5r6wFq65Zcqc=",
 											"_parent": {
 												"$ref": "AAAAAAF5kMB4+bphfJo="
@@ -16685,7 +16700,7 @@
 											},
 											"font": "Arial;13;0",
 											"left": 509,
-											"top": 775,
+											"top": 790,
 											"width": 145.70263671875,
 											"height": 13
 										},
@@ -16700,7 +16715,7 @@
 											},
 											"font": "Arial;13;0",
 											"left": 509,
-											"top": 790,
+											"top": 805,
 											"width": 145.70263671875,
 											"height": 13
 										},
@@ -16715,7 +16730,7 @@
 											},
 											"font": "Arial;13;0",
 											"left": 509,
-											"top": 805,
+											"top": 820,
 											"width": 145.70263671875,
 											"height": 13
 										},
@@ -16730,7 +16745,7 @@
 											},
 											"font": "Arial;13;0",
 											"left": 509,
-											"top": 820,
+											"top": 835,
 											"width": 145.70263671875,
 											"height": 13
 										},
@@ -16745,7 +16760,7 @@
 											},
 											"font": "Arial;13;0",
 											"left": 509,
-											"top": 835,
+											"top": 850,
 											"width": 145.70263671875,
 											"height": 13
 										},
@@ -16760,7 +16775,7 @@
 											},
 											"font": "Arial;13;0",
 											"left": 509,
-											"top": 850,
+											"top": 865,
 											"width": 145.70263671875,
 											"height": 13
 										}
@@ -16769,14 +16784,14 @@
 									"left": 504,
 									"top": 695,
 									"width": 155.70263671875,
-									"height": 173
+									"height": 188
 								}
 							],
 							"font": "Arial;13;0",
 							"left": 504,
 							"top": 672,
 							"width": 155.70263671875,
-							"height": 196,
+							"height": 211,
 							"nameLabel": {
 								"$ref": "AAAAAAF5kMB4+bpgn/U="
 							},
@@ -18401,7 +18416,7 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"left": 561,
-									"top": 902,
+									"top": 910,
 									"height": 13,
 									"alpha": 1.5707963267948966,
 									"distance": 15,
@@ -18435,7 +18450,7 @@
 									},
 									"font": "Arial;13;0",
 									"left": 561,
-									"top": 886,
+									"top": 901,
 									"height": 13,
 									"alpha": -0.5235987755982988,
 									"distance": 30,
@@ -18452,7 +18467,7 @@
 								"$ref": "AAAAAAF5rgOisKusrrE="
 							},
 							"lineStyle": 2,
-							"points": "576:952;576:867",
+							"points": "576:952;576:882",
 							"nameLabel": {
 								"$ref": "AAAAAAF5tLy78zepus0="
 							},
@@ -19344,6 +19359,16 @@
 								"$ref": "AAAAAAF5kMB4+LpdCE0="
 							},
 							"name": "stadium_id",
+							"length": 0,
+							"foreignKey": true
+						},
+						{
+							"_type": "ERDColumn",
+							"_id": "AAAAAAF52NQZaMSEJSA=",
+							"_parent": {
+								"$ref": "AAAAAAF5kMB4+LpdCE0="
+							},
+							"name": "fixture_id",
 							"length": 0,
 							"foreignKey": true
 						},
