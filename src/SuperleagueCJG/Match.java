@@ -37,16 +37,6 @@ public class Match {
     private String awayTeam;
 
     /**
-     * Golos da Equipa Visitada
-     */
-    private int hostTeamGoals;
-
-    /**
-     * Golos da Equipa Visitante
-     */
-    private int awayTeamGoals;
-
-    /**
      * Cartões Mostrados
      */
     private int cards;
@@ -77,6 +67,11 @@ public class Match {
     private String state;
 
     /**
+     * Eventos da Partida
+     */
+    private int [] events;
+
+    /**
      * Método Construtor Vazio
      */
     public Match () {};
@@ -91,26 +86,22 @@ public class Match {
      * @param Stadium Estádio da Partida
      * @param hostTeam Equipa Visitada
      * @param awayTeam Equipa Visitante
-     * @param hostTeamGoals Golos da Equipa Visitada
-     * @param awayTeamGoals Golos da Equipa Visitante
      * @param cards Cartões Mostrados
      * @param substitutions Substituições Efetuadas
      * @param disallowedGoals Golos Anulados
      * @param halfTimeResult Resultado ao Intervalo
      * @param fullTimeResult Resultado Final
      * @param state Estado da Partida
+     * @param events Eventos da Partida
      */
-    public Match (int id, String date, String time, String Stadium, String hostTeam, String awayTeam,
-                  int hostTeamGoals, int awayTeamGoals, int cards, int substitutions,
-                  int disallowedGoals, String halfTimeResult, String fullTimeResult, String state) {
+    public Match (int id, String date, String time, String Stadium, String hostTeam, String awayTeam, int cards,
+                  int substitutions, int disallowedGoals, String halfTimeResult, String fullTimeResult, String state, int[] events) {
         this.setId(id);
         this.setDate(date);
         this.setTime(time);
         this.setStadium(Stadium);
         this.setHostTeam(hostTeam);
         this.setAwayTeam(awayTeam);
-        this.setHostTeamGoals(hostTeamGoals);
-        this.setAwayTeamGoals(awayTeamGoals);
         this.setCards(cards);
         this.setSubstitutions(substitutions);
         this.setDisallowedGoals(disallowedGoals);
@@ -118,6 +109,7 @@ public class Match {
         this.setFullTimeResult(halfTimeResult);
         this.setFullTimeResult(fullTimeResult);
         this.setState(state);
+        this.setEvents(events);
     };
 
     /**
@@ -217,38 +209,6 @@ public class Match {
     }
 
     /**
-     * Método que permite obter os Golos da Equipa Visitada
-     * @return Retorna os Golos da Equipa Visitada
-     */
-    public int getHostTeamGoals() {
-        return hostTeamGoals;
-    }
-
-    /**
-     * Método que permite definir os Golos da Equipa Visitada
-     * @param hostTeamGoals Golos da Equipa Visitada
-     */
-    public void setHostTeamGoals(int hostTeamGoals) {
-        this.hostTeamGoals = hostTeamGoals;
-    }
-
-    /**
-     * Método que permite obter os Golos da Equipa Visitante
-     * @return Retorna os Golos da Equipa Visitante
-     */
-    public int getAwayTeamGoals() {
-        return awayTeamGoals;
-    }
-
-    /**
-     * Método que permite definir os Golos da Equipa Visitante
-     * @param awayTeamGoals Golos da Equipa Visitante
-     */
-    public void setAwayTeamGoals(int awayTeamGoals) {
-        this.awayTeamGoals = awayTeamGoals;
-    }
-
-    /**
      * Método que permite obter os Cartões Mostrados
      * @return Retorna os Cartões Mostrados
      */
@@ -342,5 +302,21 @@ public class Match {
      */
     public void setState(String state) {
         this.state = state;
+    }
+
+    /**
+     * Método que permite obter os Eventos da Partida
+     * @return Retorna os Eventos da Partida
+     */
+    public int[] getEvents() {
+        return events;
+    }
+
+    /**
+     * Método que permite definir os Eventos da Partida
+     * @param events Eventos da Partida
+     */
+    public void setEvents(int[] events) {
+        this.events = events;
     }
 }
