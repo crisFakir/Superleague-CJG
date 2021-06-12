@@ -40,7 +40,7 @@
     <property name="SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
     <property name="WebServerToolWindowFactoryState" value="false" />
     <property name="aspect.path.notification.shown" value="true" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/../../lap2/code-task-force-project" />
     <property name="node.js.selected.package.tslint" value="(autodetect)" />
   </component>
   <component name="RunManager">
@@ -92,7 +92,7 @@
       <workItem from="1622738945480" duration="2077000" />
       <workItem from="1622996390641" duration="43000" />
       <workItem from="1623507894079" duration="304000" />
-      <workItem from="1623508430726" duration="161000" />
+      <workItem from="1623508430726" duration="761000" />
     </task>
     <servers />
   </component>

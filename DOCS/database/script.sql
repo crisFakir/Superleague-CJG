@@ -2,7 +2,7 @@
 --DROP DATABASE Teste
 --CREATE DATABASE Teste
 USE Teste
-GO
+
 
 CREATE TABLE Client(
                        id INT IDENTITY(1,1) CONSTRAINT PK_client_id PRIMARY KEY,
@@ -12,7 +12,7 @@ CREATE TABLE Client(
                        annotations VARCHAR(55) CONSTRAINT NN_client_annotations NOT NULL,
 );
 
-GO
+
 
 CREATE TABLE Part (
                       id INT IDENTITY(1,1) CONSTRAINT PK_part_id PRIMARY KEY,
@@ -180,7 +180,7 @@ CREATE TABLE ManufacturingOrder (
                                     operation_id INT CONSTRAINT FK_manufacturingOrder_operation_id REFERENCES Operation(id)
 );
 
-GO
+
 
 
 CREATE TABLE Component_Operation (
@@ -197,7 +197,7 @@ CREATE TABLE Operation_Operator (
                                     operator_id INT CONSTRAINT FK_operation_operator_operator_id  REFERENCES Operator(id)
 );
 
-GO
+
 
 CREATE TABLE Part_Operation (
                                 id INT CONSTRAINT PK_part_operation_id PRIMARY KEY,
