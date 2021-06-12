@@ -4,7 +4,7 @@ package SuperleagueCJG;
  * @author CJG
  */
 
-public class MatchEvents {
+public class MatchEvent {
 
     /**
      * ID do Evento
