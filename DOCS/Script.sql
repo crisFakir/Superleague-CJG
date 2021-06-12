@@ -4,203 +4,82 @@ Use master
 USE SuperLeague
 
 CREATE TABLE Fixture(
-  id int IDENTITY(1,1) CONSTRAINT PK_Fixture_id PRIMARY KEY,
-  number int CONSTRAINT NN_Fixture_number UNIQUE
+  id 		int IDENTITY(1,1) CONSTRAINT PK_Fixture_id 	PRIMARY KEY,
+  number	int 										UNIQUE NOT NULL
 );
-
-
 
 CREATE TABLE Stadium (
-  id INT IDENTITY(1,1) CONSTRAINT PK_Stadium_id PRIMARY KEY,
-  name VARCHAR(50) CONSTRAINT NN_Stadium_name NOT NULL,
-  street_name varchar(50) CONSTRAINT NN_Stadium_street_name NOT NULL,
-  number 
+	id 			int 		IDENTITY(1,1) CONSTRAINT PK_Stadium_id 	PRIMARY KEY,
+	name 			varchar(50) 										NOT NULL,
+  street_name 	varchar(50)  										NOT NULL,
+  number 		int 												NOT NULL,
+  city 			varchar(50)  										NOT NULL,
+  country 		varchar(50)  										NOT NULL,
 );
 
 
 
 
 
-
-CREATE TABLE Component (
-  id INT IDENTITY(1,1) CONSTRAINT PK_component_id PRIMARY KEY,
-  reference VARCHAR(55) CONSTRAINT NN_component_reference NOT NULL,
-  commercial_designation VARCHAR(100) CONSTRAINT NN_component_commercial_designation NOT NULL,
-  version VARCHAR(10) CONSTRAINT NN_component_version NOT NULL,  
-  quantity_needed FLOAT CONSTRAINT NN_component_stock_quantity NOT NULL,
-  measure_unit VARCHAR(55)  CONSTRAINT NN_component_measureUnit NOT NULL,
-  alternative VARCHAR(10) CONSTRAINT NN_component_alternative NOT NULL
+CREATE TABLE Team (
+      id                INT  IDENTITY(1,1)  CONSTRAINT PK_Team_id  			PRIMARY KEY,
+      stadium_id        INT  				CONSTRAINT FK_Team_Stadium_id  	REFERENCES Stadium(id) ON UPDATE CASCADE ON DELETE CASCADE,
+      name 				VARCHAR(50) 										NOT NULL,
+      manager			VARCHAR(50) 										NOT NULL,
+      points 			INT 												NOT NULL
 );
 
-
-
-CREATE TABLE Machine (
-  id INT IDENTITY(1,1) CONSTRAINT PK_machine_id  PRIMARY KEY,
-  code VARCHAR(10)  CONSTRAINT NN_machine_code NOT NULL,
-  name VARCHAR(10) CONSTRAINT NN_machine_name NOT NULL,
-  status VARCHAR(10) CONSTRAINT NN_machine_status NOT NULL,
-
-  monday_start DATETIME CONSTRAINT NN_operator_schedule__start NOT NULL, 
-  tuesday_start DATETIME CONSTRAINT NN_operator_schedule_tuesday_start NOT NULL, 
-  wednesday_start DATETIME CONSTRAINT NN_operator_schedule_wednesday_start NOT NULL, 
-  thursday_start DATETIME CONSTRAINT NN_operator_schedule_thursday_start NOT NULL, 
-  friday_start DATETIME CONSTRAINT NN_operator_schedule_friday_start NOT NULL, 
-
-  monday_end DATETIME CONSTRAINT NN_operator_schedule_monday_end NOT NULL, 
-  tuesday_end DATETIME CONSTRAINT NN_operator_schedule_tuesday_end NOT NULL, 
-  wednesday_end DATETIME CONSTRAINT NN_operator_schedule_wednesday_end NOT NULL, 
-  thursday_end DATETIME CONSTRAINT NN_operator_schedule_thursday_end NOT NULL, 
-  friday_end DATETIME CONSTRAINT NN_operator_schedule_friday_end NOT NULL,
+CREATE TABLE  Player (
+	id              INT  IDENTITY(1,1)  CONSTRAINT PK_Player_id  		PRIMARY KEY,
+ 	name 			VARCHAR(50) 										NOT NULL,
+	date_of_birth  	VARCHAR(50)											NOT NULL,
+	nationality		VARCHAR(50)											NOT NULL,
+	shirt_number 	INT													NOT NULL,
+	position		VARCHAR(50)											NOT NULL
 );
 
-
-
-CREATE TABLE Operation (
-      id                INT  IDENTITY(1,1)  CONSTRAINT PK_operation_id  PRIMARY KEY,
-      part_id           INT  CONSTRAINT FK_operation_part_id  FOREIGN KEY REFERENCES Part(id),
-      machine_code      INT CONSTRAINT FK_operation_machineCode FOREIGN KEY REFERENCES Machine(id),
-      code              VARCHAR(10)  CONSTRAINT NN_operation_code NOT NULL,
-      execution_order             VARCHAR(10)  CONSTRAINT NN_operation_order NOT NULL,
-      name              VARCHAR(20)  CONSTRAINT NN_operation_name NOT NULL,
-      operators_needed  INT  CONSTRAINT NN_operation_operatorsNeeded NOT NULL,
-      execution_time    INT  CONSTRAINT NN_operation_executionTime NOT NULL,
-      quantity_per_hour INT  CONSTRAINT NN_operation_quantity_per_hour NOT NULL,
-      instructions      VARCHAR(100) CONSTRAINT NN_operation_instructions NOT NULL,
-      description       VARCHAR(100) CONSTRAINT NN_operation_description NOT NULL,
-      operation_instructions      VARCHAR(100) CONSTRAINT NN_operation_instructions NOT NULL,
-      type						  VARCHAR(10)  CONSTRAINT NN_operation_type NOT NULL
-);
-
-
-
-CREATE TABLE Operator (
-  id INT IDENTITY(1,1) CONSTRAINT PK_operator_id PRIMARY KEY,
-  code varchar(10) CONSTRAINT NN_operator_code  NOT NULL,
-  name varchar(55) CONSTRAINT NN_operator_name NOT NULL,
-  state varchar(55) CONSTRAINT NN_operator_state NOT NULL,
-
-  monday_morning_entrance DATETIME CONSTRAINT NN_operator_schedule__morning_entrance NOT NULL, 
-  tuesday_morning_entrance DATETIME CONSTRAINT NN_operator_schedule_tuesday_morning_entrance NOT NULL, 
-  wednesday_morning_entrance DATETIME CONSTRAINT NN_operator_schedule_wednesday_morning_entrance NOT NULL, 
-  thursday_morning_entrance DATETIME CONSTRAINT NN_operator_schedule_thursday_morning_entrance NOT NULL, 
-  friday_morning_entrance DATETIME CONSTRAINT NN_operator_schedule_friday_morning_entrance NOT NULL, 
-
-  monday_morning_exit DATETIME CONSTRAINT NN_operator_schedule_monday_morning_exit NOT NULL, 
-  tuesday_morning_exit DATETIME CONSTRAINT NN_operator_schedule_tuesday_morning_exit NOT NULL, 
-  wednesday_morning_exit DATETIME CONSTRAINT NN_operator_schedule_wednesday_morning_exit NOT NULL, 
-  thursday_morning_exit DATETIME CONSTRAINT NN_operator_schedule_thursday_morning_exit NOT NULL, 
-  friday_morning_exit DATETIME CONSTRAINT NN_operator_schedule_friday_morning_exit NOT NULL,
-  
-  monday_afternoon_entrance DATETIME CONSTRAINT NN_operator_schedule__afternoon_entrance NOT NULL, 
-  tuesday_afternoon_entrance DATETIME CONSTRAINT NN_operator_schedule_tuesday_afternoon_entrance NOT NULL, 
-  wednesday_afternoon_entrance DATETIME CONSTRAINT NN_operator_schedule_wednesday_afternoon_entrance NOT NULL, 
-  thursday_afternoon_entrance DATETIME CONSTRAINT NN_operator_schedule_thursday_afternoon_entrance NOT NULL, 
-  friday_afternoon_entrance DATETIME CONSTRAINT NN_operator_schedule_friday_afternoon_entrance NOT NULL, 
-
-  monday_afternoon_exit DATETIME CONSTRAINT NN_operator_schedule_monday_afternoon_exit NOT NULL, 
-  tuesday_afternoon_exit DATETIME CONSTRAINT NN_operator_schedule_tuesday_afternoon_exit NOT NULL, 
-  wednesday_afternoon_exit DATETIME CONSTRAINT NN_operator_schedule_wednesday_afternoon_exit NOT NULL, 
-  thursday_afternoon_exit DATETIME CONSTRAINT NN_operator_schedule_thursday_afternoon_exit NOT NULL, 
-  friday_afternoon_exit DATETIME CONSTRAINT NN_operator_schedule_friday_afternoon_exit NOT NULL,
+CREATE TABLE Contract (
+	team_id INT,
+  	player_id INT,
+  		CONSTRAINT PK_Contract_id PRIMARY KEY (team_id, player_id),
+  		CONSTRAINT FK_Contract_team_id 
+      		FOREIGN KEY (team_id) REFERENCES  Team(id) ON UPDATE CASCADE ON DELETE CASCADE,
+  		CONSTRAINT FK_Contract_player_id 
+      		FOREIGN KEY (player_id) REFERENCES Player(id) ON UPDATE CASCADE ON DELETE CASCADE,
+      		
+   	start_date 	VARCHAR(50) 			NOT NULL,
+   	end_date	VARCHAR(50)				NOT NULL
 
 );
 
 
-
-CREATE TABLE Contact (
-  id INT IDENTITY(1,1) CONSTRAINT PK_contact_id  PRIMARY KEY,
-  client_id INT   NOT NULL,
-  contact VARCHAR(30)  CONSTRAINT NN_contact_contact  NOT NULL,
-  contact_type VARCHAR(10)  CONSTRAINT NN_contact_contact_type  NOT NULL,
-  observation VARCHAR(10)  CONSTRAINT NN_contact_observation  NOT NULL,
+CREATE TABLE CallUp (
+	id              INT  IDENTITY(1,1)  CONSTRAINT PK_CallUp_id   PRIMARY KEY,
 );
 
 
-CREATE TABLE MachineSchedule (
-  id INT IDENTITY(1,1) CONSTRAINT PK_machine_schedule_id  PRIMARY KEY,
-  machine_id INT  CONSTRAINT FK_machine_schedule_machine_id REFERENCES Machine(id),
-  monday VARCHAR(10) CONSTRAINT NN_machine_schedule_monday NOT NULL, 
-  tuesday VARCHAR(10) CONSTRAINT NN_machine_schedule_tuesday NOT NULL, 
-  wednesday VARCHAR(10) CONSTRAINT NN_machine_schedule_wednesday NOT NULL, 
-  thursday VARCHAR(10) CONSTRAINT NN_machine_schedule_thursday NOT NULL, 
-  friday VARCHAR(10) CONSTRAINT NN_machine_schedule_friday NOT NULL, 
+CREATE TABLE CallUp_Player (
+	callUp_id INT,
+  	player_id INT,
+  		CONSTRAINT PK_CallUp_Player_id PRIMARY KEY (callUp_id, player_id),
+  		CONSTRAINT FK_CallUp_Player_callUp_id 
+      		FOREIGN KEY (callUp_id) REFERENCES  CallUp(id) ON UPDATE CASCADE ON DELETE CASCADE,
+  		CONSTRAINT FK_CallUp_Player_player_id 
+      		FOREIGN KEY (player_id) REFERENCES Player(id) ON UPDATE CASCADE ON DELETE CASCADE,
+      		
+   	type 	VARCHAR(50) 			NOT NULL,
 );
 
-
-
-CREATE TABLE Address (
-  id INT CONSTRAINT PK_address_id PRIMARY KEY,
-  client_id INT CONSTRAINT FK_address_client_id REFERENCES Client(id),
-  address varchar(10) CONSTRAINT NN_address_address NOT NULL,
-  postalCode varchar(10) CONSTRAINT NN_address_postalCode NOT NULL,
-  locality varchar(10) CONSTRAINT NN_address_locality NOT NULL,
-  country varchar(10) CONSTRAINT NN_address_country NOT NULL
-);
-
-
-CREATE TABLE "Order" (
-  id INT IDENTITY(1,1) CONSTRAINT PK_order_id  PRIMARY KEY,
-  nif VARCHAR(9) CONSTRAINT NN_order_nif NOT NULL,
-  purchase_address INT CONSTRAINT FK_order_purchase_address  REFERENCES Address(id),
-  delivery_address INT CONSTRAINT FK_order_delivery_address  REFERENCES Address(id),
-  date DATE CONSTRAINT NN_order_date NOT NULL,
-  state VARCHAR(50) CONSTRAINT NN_order_state NOT NULL,
-  descount VARCHAR(10) CONSTRAINT NN_order_descount NOT NULL,
-  total FLOAT CONSTRAINT NN_order_total NOT NULL
-);
-
-
-
-CREATE TABLE Line (
-  id INT IDENTITY(1,1) CONSTRAINT PK_line_id  PRIMARY KEY,
-  order_id INT CONSTRAINT FK_line_order_id REFERENCES "Order"(id) NULL,
-  reference VARCHAR(50) CONSTRAINT NN_line_reference NOT NULL,
-  description VARCHAR(100) CONSTRAINT NN_line_description NOT NULL,
-  version VARCHAR(50) CONSTRAINT NN_line_version NOT NULL,
-  quantity INT CONSTRAINT NN_line_quantity NOT NULL,
-  unit VARCHAR(10) CONSTRAINT NN_line_unit NOT NULL,
-  unit_price FLOAT CONSTRAINT NN_line_unit_price NOT NULL,
-  total FLOAT CONSTRAINT NN_line_total NOT NULL,
-);
-
-
-CREATE TABLE ManufacturingOrder (
-  id varchar(10) CONSTRAINT PK_manufacturingOrder_id PRIMARY KEY,
-  operation_id INT CONSTRAINT FK_manufacturingOrder_operation_id REFERENCES Operation(id)
-);
-
-
-
-
-CREATE TABLE Component_Operation (
-  id  INT IDENTITY(1,1) CONSTRAINT PK_component_operation_id  PRIMARY KEY,
-  component_id INT CONSTRAINT FK_component_operation_component_id  REFERENCES Component(id),
-  operation_id INT CONSTRAINT FK_component_operation_operation_id  REFERENCES Operation(id)
-);
-
-
-
-CREATE TABLE Operation_Operator (
-  id  INT IDENTITY(1,1) CONSTRAINT PK_operation_operator_id  PRIMARY KEY,
-  operation_id INT CONSTRAINT FK_operation_operator_operation_id  REFERENCES Operation(id),
-  operator_id INT CONSTRAINT FK_operation_operator_operator_id  REFERENCES Operator(id)
-);
-
-
-
-CREATE TABLE Part_Operation (
-  id INT CONSTRAINT PK_part_operation_id PRIMARY KEY,
-  part_id INT CONSTRAINT FK_part_operation_part_id REFERENCES Part(id),
-  operation_id INT CONSTRAINT FK_part_operation_operation_id REFERENCES Operation(id),
-);
-
-ALTER TABLE Contact
-   ADD CONSTRAINT FK_contact_client_id FOREIGN KEY (client_id)
-      REFERENCES Client(id)
-      
-;
-ALTER TABLE Client
-   ADD CONSTRAINT FK_client_main_contact FOREIGN KEY (main_contact)
-      REFERENCES Contact(id)
-     
-;
+CREATE TABLE Match (
+		id              INT  IDENTITY(1,1)  CONSTRAINT PK_Match_id   PRIMARY KEY,
+		stadium_id 		INT  				CONSTRAINT FK_Match_stadium_id REFERENCES Stadium(id) ON UPDATE CASCADE ON DELETE CASCADE,
+		fixture_id		INT 				CONSTRAINT FK_Match_fixture_id REFERENCES Fixture(id) ON UPDATE CASCADE ON DELETE CASCADE,
+		host_team_id	INT					CONSTRAINT FK_Match_host_team_id REFERENCES CallUp(id) ,
+		away_team_id	INT					CONSTRAINT FK_Match_away_team_id REFERENCES CallUp(id) ,
+		date 			DATE			NOT NULL,
+		time			TIME			NOT NULL,
+		disallowed_goals	INT 		NOT NULL,
+		half_time_result	VARCHAR(50) NOT NULL,
+		full_time_result	VARCHAR(50)	NOT NULL,
+		state			VARCHAR(50)		NOT NULL
+		);
