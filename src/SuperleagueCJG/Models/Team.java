@@ -1,4 +1,4 @@
-package SuperleagueCJG.Models;
+package SuperleagueCJG;
 
 import java.util.ArrayList;
 
