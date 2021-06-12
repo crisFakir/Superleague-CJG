@@ -83,3 +83,18 @@ CREATE TABLE Match (
 		full_time_result	VARCHAR(50)	NOT NULL,
 		state			VARCHAR(50)		NOT NULL
 		);
+	
+CREATE TABLE Type (
+		id              INT  IDENTITY(1,1)  CONSTRAINT PK_Type_id   PRIMARY KEY,
+		name 			VARCHAR(50) 	NOT NULL,
+);
+
+CREATE TABLE MatchEvent (
+		id              INT  IDENTITY(1,1)  CONSTRAINT PK_MatchEvent_id   PRIMARY KEY,
+		event_type		INT					CONSTRAINT FK_MatchEvent_event_type_id REFERENCES Type(id) ON UPDATE CASCADE ON DELETE CASCADE NULL, 	
+		player_id		INT  				CONSTRAINT FK_MatchEvent_player_id REFERENCES Player(id) ON UPDATE CASCADE ON DELETE CASCADE NULL,
+		match_id		INT 				CONSTRAINT FK_MatchEvent_match_id REFERENCES Match(id) ON UPDATE CASCADE ON DELETE CASCADE,
+		minutes 		VARCHAR(255)		NOT NULL,
+		part 			INT 				NOT NULL
+
+);
