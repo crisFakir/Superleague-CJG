@@ -13,6 +13,7 @@ CREATE TABLE Stadium (
 	name 			varchar(50) 										NOT NULL,
   street_name 	varchar(50)  										NOT NULL,
   number 		int 												NOT NULL,
+  postal_code	VARCHAR(50)											NOT NULL,
   city 			varchar(50)  										NOT NULL,
   country 		varchar(50)  										NOT NULL,
 );
