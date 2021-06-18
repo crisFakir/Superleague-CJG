@@ -1,2 +1,5 @@
-package SuperleagueCJG.Controllers;public class MainPageController {
+package SuperleagueCJG.Controllers;
+
+
+public class MainPageController {
 }
