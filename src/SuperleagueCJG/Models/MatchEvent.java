@@ -24,7 +24,7 @@ public class MatchEvent {
     /**
      * Método Construtor Vazio
      */
-    public MatchEvents () {}
+    public MatchEvent () {}
 
     /**
      *
@@ -34,7 +34,7 @@ public class MatchEvent {
      * @param Player Jogador
      * @param type Tipo de Evento (Golo, Cartão, Substituição)
      */
-    public MatchEvents (int id, String Player, String type) {
+    public MatchEvent (int id, String Player, String type) {
         this.setId(id);
         this.setPlayer(Player);
         this.setType(type);

@@ -24,3 +24,4 @@ hs_err_pid*
 
 
 src/Libs
+.idea/workspace.xml
