@@ -14,7 +14,7 @@ CREATE TABLE Stadium (
 	id 			int 		IDENTITY(1,1) CONSTRAINT PK_Stadium_id 	PRIMARY KEY,
 	name 		varchar(50) 										NOT NULL,
   street_name 	varchar(50)  										NOT NULL,
-  number 		int 												NOT NULL,
+  number 		INT 												NOT NULL,
   postal_code	VARCHAR(50)											NOT NULL,
   city 			varchar(50)  										NOT NULL,
   country 		varchar(50)  										NOT NULL,
@@ -68,7 +68,8 @@ CREATE TABLE CallUp_Player (
       		FOREIGN KEY (callUp_id) REFERENCES  CallUp(id) ON UPDATE CASCADE ON DELETE CASCADE,
   		CONSTRAINT FK_CallUp_Player_player_id 
       		FOREIGN KEY (player_id) REFERENCES Player(id) ON UPDATE CASCADE ON DELETE CASCADE,
-      		
+    
+    -- Suplente ou Titular 
    	type 	VARCHAR(50) 			NOT NULL,
 );
 
@@ -103,3 +104,71 @@ CREATE TABLE MatchEvent (
 		part 			INT 				NOT NULL
 
 );
+
+
+-- Views
+
+--  View para classificação
+
+CREATE VIEW vClassification
+AS
+SELECT 
+	Team.name as 'Equipa',
+	Team.points as 'Pontos',
+	COUNT(	
+		SELECT [Match].host_team_id FROM [Match] WHERE [Match].host_team_id = Team.id
+		OR 
+		SELECT [Match] FROM [Match] WHERE [Match].host_team_id = Team.id
+	) as 'Jogos disputados',
+	
+	
+	
+FROM  
+	INNER JOIN  ON 
+	INNER JOIN ;
+	
+SELECT * FROM Automovel;
+
+
+--  view para jogadores e equipas
+
+CREATE VIEW vTeamPlayers
+AS
+SELECT 
+	Team.name as 'Equipa',
+	Player.name as 'Jogador',
+	Contract.start_date as 'Inicio do contrato',
+	Contract.end_date as 'Fim do contrato'
+	
+FROM Contract 
+	INNER JOIN Player ON Contract.player_id = Player.id
+	INNER JOIN Team ON Contract.team_id = Team.id;
+	
+SELECT * FROM vTeamPlayers;
+
+--  view para ver todos os eventos de um jogo
+USE SuperLeague
+CREATE VIEW vMatchEvents
+AS
+SELECT 
+	[Type].name as 'Evento',
+	Team.name as 'Equipa',
+	Player.name as 'Jogador',
+	MatchEvent.minutes as 'Minutos'
+	
+FROM MatchEvent
+	INNER JOIN [Type] ON MatchEvent.id  = Type.id
+	INNER JOIN Player ON MatchEvent.player_id = Player.id
+	INNER JOIN Contract ON Player.id = Contract.player_id 
+	INNER JOIN Team ON Contract.team_id = Team.id 
+	
+
+
+
+SELECT * FROM vTeamPlayers WHERE match_id = @match_id;
+
+
+-- Procedures
+
+
+

@@ -3,25 +3,24 @@ Use master
 -- CREATE DATABASE SuperLeague
 USE SuperLeague
 
+-- Criação da tabela de Jornada
 CREATE TABLE Fixture(
   id 		int IDENTITY(1,1) CONSTRAINT PK_Fixture_id 	PRIMARY KEY,
-  number	int 										UNIQUE NOT NULL
+  number	int 										UNIQUE 
 );
 
+-- Criação da Tabela estadio
 CREATE TABLE Stadium (
 	id 			int 		IDENTITY(1,1) CONSTRAINT PK_Stadium_id 	PRIMARY KEY,
-	name 			varchar(50) 										NOT NULL,
+	name 		varchar(50) 										NOT NULL,
   street_name 	varchar(50)  										NOT NULL,
-  number 		int 												NOT NULL,
+  number 		INT 												NOT NULL,
   postal_code	VARCHAR(50)											NOT NULL,
   city 			varchar(50)  										NOT NULL,
   country 		varchar(50)  										NOT NULL,
 );
 
-
-
-
-
+-- Criação da tabela Equipa
 CREATE TABLE Team (
       id                INT  IDENTITY(1,1)  CONSTRAINT PK_Team_id  			PRIMARY KEY,
       stadium_id        INT  				CONSTRAINT FK_Team_Stadium_id  	REFERENCES Stadium(id) ON UPDATE CASCADE ON DELETE CASCADE,
@@ -30,6 +29,8 @@ CREATE TABLE Team (
       points 			INT 												NOT NULL
 );
 
+
+-- Criação da tabela Jogador
 CREATE TABLE  Player (
 	id              INT  IDENTITY(1,1)  CONSTRAINT PK_Player_id  		PRIMARY KEY,
  	name 			VARCHAR(50) 										NOT NULL,
@@ -39,6 +40,7 @@ CREATE TABLE  Player (
 	position		VARCHAR(50)											NOT NULL
 );
 
+-- Criação da tabela Contrato
 CREATE TABLE Contract (
 	team_id INT,
   	player_id INT,
@@ -50,15 +52,14 @@ CREATE TABLE Contract (
       		
    	start_date 	VARCHAR(50) 			NOT NULL,
    	end_date	VARCHAR(50)				NOT NULL
-
 );
 
-
+-- Criação da tabela de Convocatória
 CREATE TABLE CallUp (
 	id              INT  IDENTITY(1,1)  CONSTRAINT PK_CallUp_id   PRIMARY KEY,
 );
 
-
+-- Criação da tabela que representa a relação de muitos para muitos das tabelas Convocatória e Jogador
 CREATE TABLE CallUp_Player (
 	callUp_id INT,
   	player_id INT,
@@ -67,10 +68,12 @@ CREATE TABLE CallUp_Player (
       		FOREIGN KEY (callUp_id) REFERENCES  CallUp(id) ON UPDATE CASCADE ON DELETE CASCADE,
   		CONSTRAINT FK_CallUp_Player_player_id 
       		FOREIGN KEY (player_id) REFERENCES Player(id) ON UPDATE CASCADE ON DELETE CASCADE,
-      		
+    
+    -- Suplente ou Titular 
    	type 	VARCHAR(50) 			NOT NULL,
 );
 
+-- Criação da tabela Jogo
 CREATE TABLE Match (
 		id              INT  IDENTITY(1,1)  CONSTRAINT PK_Match_id   PRIMARY KEY,
 		stadium_id 		INT  				CONSTRAINT FK_Match_stadium_id REFERENCES Stadium(id) ON UPDATE CASCADE ON DELETE CASCADE,
@@ -84,12 +87,14 @@ CREATE TABLE Match (
 		full_time_result	VARCHAR(50)	NOT NULL,
 		state			VARCHAR(50)		NOT NULL
 		);
-	
+
+-- Criação da tabela de Tipo de Evento
 CREATE TABLE Type (
 		id              INT  IDENTITY(1,1)  CONSTRAINT PK_Type_id   PRIMARY KEY,
 		name 			VARCHAR(50) 	NOT NULL,
 );
 
+-- Criação da tabela Evento 
 CREATE TABLE MatchEvent (
 		id              INT  IDENTITY(1,1)  CONSTRAINT PK_MatchEvent_id   PRIMARY KEY,
 		event_type		INT					CONSTRAINT FK_MatchEvent_event_type_id REFERENCES Type(id) ON UPDATE CASCADE ON DELETE CASCADE NULL, 	
@@ -99,3 +104,71 @@ CREATE TABLE MatchEvent (
 		part 			INT 				NOT NULL
 
 );
+
+
+-- Views
+
+--  View para classificação
+
+CREATE VIEW vClassification
+AS
+SELECT 
+	Team.name as 'Equipa',
+	Team.points as 'Pontos',
+	COUNT(	
+		SELECT [Match].host_team_id FROM [Match] WHERE [Match].host_team_id = Team.id
+		OR 
+		SELECT [Match] FROM [Match] WHERE [Match].host_team_id = Team.id
+	) as 'Jogos disputados',
+	
+	
+	
+FROM  
+	INNER JOIN  ON 
+	INNER JOIN ;
+	
+SELECT * FROM Automovel;
+
+
+--  view para jogadores e equipas
+
+CREATE VIEW vTeamPlayers
+AS
+SELECT 
+	Team.name as 'Equipa',
+	Player.name as 'Jogador',
+	Contract.start_date as 'Inicio do contrato',
+	Contract.end_date as 'Fim do contrato'
+	
+FROM Contract 
+	INNER JOIN Player ON Contract.player_id = Player.id
+	INNER JOIN Team ON Contract.team_id = Team.id;
+	
+SELECT * FROM vTeamPlayers;
+
+--  view para ver todos os eventos de um jogo
+USE SuperLeague
+CREATE VIEW vMatchEvents
+AS
+SELECT 
+	[Type].name as 'Evento',
+	Team.name as 'Equipa',
+	Player.name as 'Jogador',
+	MatchEvent.minutes as 'Minutos'
+	
+FROM MatchEvent
+	INNER JOIN [Type] ON MatchEvent.id  = Type.id
+	INNER JOIN Player ON MatchEvent.player_id = Player.id
+	INNER JOIN Contract ON Player.id = Contract.player_id 
+	INNER JOIN Team ON Contract.team_id = Team.id 
+	
+
+
+
+SELECT * FROM vTeamPlayers WHERE match_id = @match_id;
+
+
+-- Procedures
+
+
+

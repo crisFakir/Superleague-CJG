@@ -1,0 +1,43 @@
+USE Ctesp_SQL_CJG
+GO
+
+INSERT INTO Player (name, date_of_birth, nationality, shirt_number, position)
+VALUES
+--Chaves
+( 'Ricardo Castro', '1990-10-23', 'Portugal', 1, 'Guarda-Redes'),
+( 'Bruno Castro', '1990-10-23', 'Portugal', 2, 'Defesa'),
+( 'Carlos Carvalho', '1990-01-03', 'Portugal', 3, 'Defesa'),
+( 'Lu�s Correia', '1991-04-15', 'Portugal', 4, 'Defesa'),
+( 'Alexandre Gon�alves', '1988-10-05', 'Portugal', 5, 'Defesa'),
+( 'Hugo Carvalho', '1988-01-22', 'Portugal', 6, 'M�dio'),
+( 'Tiago Costa', '1984-10-03', 'Portugal', 7, 'M�dio'),
+( 'Wilson Coelho', '1990-01-23', 'Portugal', 8, 'M�dio'),
+( 'Gustavo Reis', '1990-11-13', 'Portugal', 9, 'M�dio'),
+( 'Jos� Fonseca', '1990-04-11', 'Portugal', 10, 'Avan�ado'),
+( 'Francisco Matos', '1987-04-03', 'Portugal', 11, 'Avan�ado'),
+( 'Jan Oblak', '1993-01-07', 'Eslov�nia', 12, 'Guarda-Redes'),
+( 'Pedro Geromel', '1985-09-21', 'Brasil', 13, 'Defesa'),
+( 'R�ben Dias', '1997-05-14', 'Portugal', 14, 'Defesa'),
+( 'F�bio Martins', '1993-07-24', 'Portugal', 15, 'M�dio'),
+( 'Rodrigo Battaglia', '1991-07-12', 'Argentina', 16, 'M�dio'),
+( 'Rafael Assis', '1991-10-31', 'Brasil', 17, 'M�dio'),
+( 'Matheus Pereira', '1996-05-05', 'Brasil', 18, 'Avan�ado'),
+-- Arouca
+( 'Victor Braga', '1992-02-17', 'Brasil', 1, 'Guarda-Redes'),
+( 'Thales', '1994-04-28', 'Brasil', 2, 'Defesa'),
+( 'Jo�o Basso', '1997-01-13', 'Brasil', 3, 'Defesa'),
+( 'Sema Velazquez', '1990-09-08', 'Venezuela', 4, 'Defesa'),
+( 'Quaresma', '1996-08-22', 'Brasil', 5, 'Defesa'),
+( 'Pedro Moreira', '1989-03-15', 'Portugal', 6, 'M�dio'),
+( 'Leandro Silva', '1994-05-04', 'Portugal', 7, 'M�dio'),
+( 'Ars�nio', '1989-08-30', 'Portugal', 8, 'M�dio'),
+( 'Lawrence Ofori', '1998-06-28', 'Gana', 9, 'M�dio'),
+( 'Cristiano Paiva', '1992-12-14', 'Portugal', 10, 'Avan�ado'),
+( 'Francisco Matos', '1987-04-03', 'Portugal', 11, 'Avan�ado'),
+( 'Jan Oblak', '1993-01-07', 'Eslov�nia', 12, 'Guarda-Redes'),
+( 'Pedro Geromel', '1985-09-21', 'Brasil', 13, 'Defesa'),
+( 'R�ben Dias', '1997-05-14', 'Portugal', 14, 'Defesa'),
+( 'F�bio Martins', '1993-07-24', 'Portugal', 15, 'M�dio'),
+( 'Rodrigo Battaglia', '1991-07-12', 'Argentina', 16, 'M�dio'),
+( 'Rafael Assis', '1991-10-31', 'Brasil', 17, 'M�dio'),
+( 'Matheus Pereira', '1996-05-05', 'Brasil', 18, 'Avan�ado'),
