@@ -52,7 +52,11 @@ public class Stadium {
      *
      * @param id ID do Estádio
      * @param name Nome do Estádio
-     * @param address Morada do Estádio
+     * @param streetName Rua do Estádio
+     * @param number Número de Porta do Estádio
+     * @param postalCode Código Postal do Estádio
+     * @param city Cidade do Estádio
+     * @param country País do Estádio
      */
 
     public Stadium(int id, String name, String streetName, int number, String postalCode, String city, String country) {

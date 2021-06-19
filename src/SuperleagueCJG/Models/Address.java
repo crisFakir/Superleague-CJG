@@ -6,29 +6,14 @@ package SuperleagueCJG.Models;
 
 public class Address {
 
-    /**
-     * Nome da Rua
-     */
     private String streetName;
 
-    /**
-     * Número da Porta
-     */
     private int number;
 
-    /**
-     * Código Postal
-     */
     private String postalCode;
 
-    /**
-     * Cidade
-     */
     private String city;
 
-    /**
-     * País
-     */
     private String country;
 
     /**
@@ -54,5 +39,59 @@ public class Address {
         this.setCountry(country);
     }
 
- 
+
+    /**
+     * Nome da Rua
+     */
+    public String getStreetName() {
+        return streetName;
+    }
+
+    public void setStreetName(String streetName) {
+        this.streetName = streetName;
+    }
+
+    /**
+     * Número da Porta
+     */
+    public int getNumber() {
+        return number;
+    }
+
+    public void setNumber(int number) {
+        this.number = number;
+    }
+
+    /**
+     * Código Postal
+     */
+    public String getPostalCode() {
+        return postalCode;
+    }
+
+    public void setPostalCode(String postalCode) {
+        this.postalCode = postalCode;
+    }
+
+    /**
+     * Cidade
+     */
+    public String getCity() {
+        return city;
+    }
+
+    public void setCity(String city) {
+        this.city = city;
+    }
+
+    /**
+     * País
+     */
+    public String getCountry() {
+        return country;
+    }
+
+    public void setCountry(String country) {
+        this.country = country;
+    }
 }
