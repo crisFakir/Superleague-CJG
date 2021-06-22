@@ -89,7 +89,7 @@ CREATE TABLE Match (
 		);
 
 -- Criação da tabela de Tipo de Evento
-CREATE TABLE Type (
+CREATE TABLE MatchEventType (
 		id              INT  IDENTITY(1,1)  CONSTRAINT PK_Type_id   PRIMARY KEY,
 		name 			VARCHAR(50) 	NOT NULL,
 );
@@ -97,7 +97,7 @@ CREATE TABLE Type (
 -- Criação da tabela Evento 
 CREATE TABLE MatchEvent (
 		id              INT  IDENTITY(1,1)  CONSTRAINT PK_MatchEvent_id   PRIMARY KEY,
-		event_type		INT					CONSTRAINT FK_MatchEvent_event_type_id REFERENCES Type(id) ON UPDATE CASCADE ON DELETE CASCADE NULL, 	
+		event_type		INT					CONSTRAINT FK_MatchEvent_event_MatchEventType_id REFERENCES MatchEventType(id) ON UPDATE CASCADE ON DELETE CASCADE NULL, 	
 		player_id		INT  				CONSTRAINT FK_MatchEvent_player_id REFERENCES Player(id) ON UPDATE CASCADE ON DELETE CASCADE NULL,
 		match_id		INT 				CONSTRAINT FK_MatchEvent_match_id REFERENCES Match(id) ON UPDATE CASCADE ON DELETE CASCADE,
 		minutes 		VARCHAR(255)		NOT NULL,
@@ -106,69 +106,25 @@ CREATE TABLE MatchEvent (
 );
 
 
--- Views
+CREATE UNIQUE INDEX player_name
+ON Player (name);
 
---  View para classificação
+CREATE UNIQUE INDEX stadium_name
+ON Stadium (name);
 
-CREATE VIEW vClassification
-AS
-SELECT 
-	Team.name as 'Equipa',
-	Team.points as 'Pontos',
-	COUNT(	
-		SELECT [Match].host_team_id FROM [Match] WHERE [Match].host_team_id = Team.id
-		OR 
-		SELECT [Match] FROM [Match] WHERE [Match].host_team_id = Team.id
-	) as 'Jogos disputados',
-	
-	
-	
-FROM  
-	INNER JOIN  ON 
-	INNER JOIN ;
-	
-SELECT * FROM Automovel;
+CREATE UNIQUE INDEX match_result
+ON Match (full_time_result);
 
-
---  view para jogadores e equipas
-
-CREATE VIEW vTeamPlayers
-AS
-SELECT 
-	Team.name as 'Equipa',
-	Player.name as 'Jogador',
-	Contract.start_date as 'Inicio do contrato',
-	Contract.end_date as 'Fim do contrato'
-	
-FROM Contract 
-	INNER JOIN Player ON Contract.player_id = Player.id
-	INNER JOIN Team ON Contract.team_id = Team.id;
-	
-SELECT * FROM vTeamPlayers;
-
---  view para ver todos os eventos de um jogo
-USE SuperLeague
-CREATE VIEW vMatchEvents
-AS
-SELECT 
-	[Type].name as 'Evento',
-	Team.name as 'Equipa',
-	Player.name as 'Jogador',
-	MatchEvent.minutes as 'Minutos'
-	
-FROM MatchEvent
-	INNER JOIN [Type] ON MatchEvent.id  = Type.id
-	INNER JOIN Player ON MatchEvent.player_id = Player.id
-	INNER JOIN Contract ON Player.id = Contract.player_id 
-	INNER JOIN Team ON Contract.team_id = Team.id 
-	
+CREATE UNIQUE INDEX match_event_type_name
+ON MatchEventType (name);
 
 
 
-SELECT * FROM vTeamPlayers WHERE match_id = @match_id;
 
 
--- Procedures
+
+
+v
 
 
 
