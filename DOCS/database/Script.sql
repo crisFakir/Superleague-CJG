@@ -72,6 +72,8 @@ CREATE TABLE CallUp_Player (
    	type 	VARCHAR(50) 			NOT NULL,
 );
 
+
+
 -- Criação da tabela Jogo
 CREATE TABLE Match (
 		id              INT  IDENTITY(1,1)  CONSTRAINT PK_Match_id   PRIMARY KEY,
@@ -87,8 +89,9 @@ CREATE TABLE Match (
 		state			VARCHAR(50)		NOT NULL
 		);
 
+
 -- Criação da tabela de Tipo de Evento
-CREATE TABLE Type (
+CREATE TABLE MatchEventType (
 		id              INT  IDENTITY(1,1)  CONSTRAINT PK_Type_id   PRIMARY KEY,
 		name 			VARCHAR(50) 	NOT NULL,
 );
@@ -103,3 +106,10 @@ CREATE TABLE MatchEvent (
 		part 			INT 				NOT NULL
 
 );
+
+
+
+
+
+
+

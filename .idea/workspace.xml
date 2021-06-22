@@ -1,20 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="fce75ee9-13b9-4de8-9660-eb8612e6f64d" name="Default Changelist" comment="">
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/DAO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Database/ConnectionFactory.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Database/Test/ConnectionTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Database/Test/teste.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/sqldialects.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DOCS/Script.sql" beforeDir="false" afterPath="$PROJECT_DIR$/DOCS/database/Script.sql" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DOCS/database/script.sql" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Database/InsertToDB.sql" beforeDir="false" afterPath="$PROJECT_DIR$/DOCS/database/InsertToDB.sql" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Models/MatchEvent.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Models/MatchEvent.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Team.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Team.java" afterDir="false" />
-    </list>
+    <list default="true" id="fce75ee9-13b9-4de8-9660-eb8612e6f64d" name="Default Changelist" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -129,6 +116,7 @@
       <workItem from="1621542258657" duration="1535000" />
       <workItem from="1621455510759" duration="11102000" />
       <workItem from="1621629248033" duration="1938000" />
+      <workItem from="1624123108729" duration="101000" />
     </task>
     <servers />
   </component>
