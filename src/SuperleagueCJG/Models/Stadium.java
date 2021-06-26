@@ -46,7 +46,7 @@ public class Stadium {
      * Método que permite criar um Estádio
      *
      * @param name Nome do Estádio
-     * @param address Morada do Estádio
+     *
      */
 
     public Stadium(String name, String streetName, int number, String postalCode, String city, String country) {
