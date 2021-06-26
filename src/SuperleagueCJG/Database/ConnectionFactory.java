@@ -10,39 +10,27 @@ import java.sql.SQLException;
 import java.util.Properties;
 
 public class ConnectionFactory {
+    public static Connection getConnection() {
+
+        try {
 
 
+            final String url = "jdbc:sqlserver://localhost:1433;databaseName=LP2";
+            final String user = "sa";
+            final String password = "MSSQLSERVER_2002!";
 
-        public static Connection getConnection() {
+            System.out.println("Connection Successful");
 
-            try {
-                Properties prop = getProperties();
-
-                final String url = "jdbc:sqlserver://localhost;databaseName=SuperLeague";
-                final String user = "SA";
-                final String password = "";
-
-                System.out.println("Connection Successful");
-
-                return DriverManager.getConnection(url, user, password);
+            return DriverManager.getConnection(url, user, password);
 
 
-            } catch (SQLException | IOException e) {
+        } catch (SQLException e) {
 
-                System.out.println("Error - Connection Failed");
-                throw new RuntimeException(e);
-            }
-
+            System.out.println("Error - Connection Failed");
+            throw new RuntimeException(e);
         }
 
-        private static Properties getProperties() throws IOException {
-            Properties prop = new Properties();
+    }
 
-            String path = "/connection.properties";
-            prop.load(ConnectionFactory.class.getResourceAsStream(path));
 
-            return prop;
-        }
 }
-
-

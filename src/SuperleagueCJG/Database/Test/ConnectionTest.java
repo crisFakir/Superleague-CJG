@@ -14,14 +14,15 @@ public class ConnectionTest {
 
 
 
+
         Statement stmt = connection.createStatement();
-        String query = "SELECT * FROM dbo.COLUMNS;";
+        String query = "SELECT * FROM LP2.dbo.Address;";
 
         ResultSet result = stmt.executeQuery(query);
 
         while(result.next()){
 
-            System.out.println(result.getString("name"));
+            System.out.println(result.getString("address"));
         }
 
 
