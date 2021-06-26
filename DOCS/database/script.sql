@@ -1,6 +1,6 @@
 Use master
 -- DROP DATABASE Teste
--- CREATE DATABASE SuperLeague
+CREATE DATABASE SuperLeague
 USE SuperLeague
 
 CREATE TABLE Fixture(
