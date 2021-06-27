@@ -1,4 +1,4 @@
-package SuperleagueCJG;
+package SuperleagueCJG.Models;
 
 /**
  * @author CJG
@@ -39,7 +39,7 @@ public class Match {
     /**
      * Cartões Mostrados
      */
-    private int cards;
+    private int card;
 
     /**
      * Substituições Efetuadas
@@ -86,7 +86,7 @@ public class Match {
      * @param Stadium Estádio da Partida
      * @param hostTeam Equipa Visitada
      * @param awayTeam Equipa Visitante
-     * @param cards Cartões Mostrados
+     * @param card Cartões Mostrados
      * @param substitutions Substituições Efetuadas
      * @param disallowedGoals Golos Anulados
      * @param halfTimeResult Resultado ao Intervalo
@@ -94,7 +94,7 @@ public class Match {
      * @param state Estado da Partida
      * @param events Eventos da Partida
      */
-    public Match (int id, String date, String time, String Stadium, String hostTeam, String awayTeam, int cards,
+    public Match (int id, String date, String time, String Stadium, String hostTeam, String awayTeam, int card,
                   int substitutions, int disallowedGoals, String halfTimeResult, String fullTimeResult, String state, int[] events) {
         this.setId(id);
         this.setDate(date);
@@ -102,7 +102,7 @@ public class Match {
         this.setStadium(Stadium);
         this.setHostTeam(hostTeam);
         this.setAwayTeam(awayTeam);
-        this.setCards(cards);
+        this.setCards(card);
         this.setSubstitutions(substitutions);
         this.setDisallowedGoals(disallowedGoals);
         this.setHalfTimeResult(halfTimeResult);
@@ -213,15 +213,15 @@ public class Match {
      * @return Retorna os Cartões Mostrados
      */
     public int getCards() {
-        return cards;
+        return card;
     }
 
     /**
      * Método que permite definir os Cartões Mostrados
-     * @param cards Cartões Mostrados
+     * @param cardDAOS Cartões Mostrados
      */
-    public void setCards(int cards) {
-        this.cards = cards;
+    public void setCards(int cardDAOS) {
+        this.card = card;
     }
 
     /**

@@ -44,7 +44,7 @@ public class Player {
     /**
      * Número de Cartões do Jogador
      */
-    private int cards;
+    private int card;
 
     /**
      * Número de Golos do Jogador
@@ -67,11 +67,11 @@ public class Player {
      * @param shirtNumber Número da Camisola do Jogador
      * @param position Posição do Jogador
      * @param games Número de Partidas do Jogador
-     * @param cards Número de Cartões do Jogador
+     * @param card Número de Cartões do Jogador
      * @param goals Número de Golos do Jogador
      */
     public Player (int id, String name, String dateOfBirth, String nationality,
-                   int shirtNumber, String position, int games, int cards, int goals) {
+                   int shirtNumber, String position, int games, int card, int goals) {
         this.setId(id);
         this.setName(name);
         this.setDateOfBirth(dateOfBirth);
@@ -79,7 +79,7 @@ public class Player {
         this.setShirtNumber(shirtNumber);
         this.setPosition(position);
         this.setGames(games);
-        this.setCards(cards);
+        this.setCards(card);
         this.setGoals(goals);
     }
 
@@ -200,15 +200,15 @@ public class Player {
      * @return Retorna o Número de Cartões do Jogador
      */
     public int getCards() {
-        return cards;
+        return card;
     }
 
     /**
      * Método que permite definir o Número de Cartões do Jogador
-     * @param cards Número de Cartões do Jogador
+     * @param cardDAOS Número de Cartões do Jogador
      */
-    public void setCards(int cards) {
-        this.cards = cards;
+    public void setCards(int cardDAOS) {
+        this.card = card;
     }
 
     /**

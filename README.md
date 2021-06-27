@@ -78,7 +78,7 @@ DIAS Project
     - shirtNumber - Numero da camisola
     - position - Posição
     - games (pode ser calculado, criar tabela de historico)
-    - cards (pode ser calculado)
+    - cardDAOS (pode ser calculado)
     - goals (pode ser calculado)
 
 ## Database
