@@ -1,7 +1,9 @@
 package SuperleagueCJG.Database.Test;
 
+import SuperleagueCJG.DAO.FixtureDAO;
 import SuperleagueCJG.DAO.PlayerDAO;
 import SuperleagueCJG.DAO.StadiumDAO;
+import SuperleagueCJG.Models.Fixture;
 import SuperleagueCJG.Models.Player;
 import SuperleagueCJG.Models.Stadium;
 
@@ -11,27 +13,21 @@ import java.util.List;
 
 public class teste {
     public static void main(String[] args) throws SQLException {
-        StadiumDAO dao = new StadiumDAO();
-//
-//        Stadium stadium = new Stadium(
-//                "EStadio do Gustavox",
-//                "Os babopes",
-//                1,
-//                "4500",
-//                "POrto",
-//                "Porto"
-//        );
-//
-//
-//       Stadium s = dao.read(22);
-//
+        FixtureDAO dao = new FixtureDAO();
+
+        Fixture fixture = new Fixture(16);
+
+
+
+
 //        System.out.println(s.getName());
 
-        List<Stadium> stadiums = new ArrayList();
-        stadiums = dao.filter("E");
+        List<Fixture> fixtures = new ArrayList();
+//        f = dao.filter("E");
+        fixtures = dao.readAll();
 
-        for (Stadium st : stadiums){
-            System.out.println(st.getName());
+        for (Fixture f : fixtures){
+            System.out.println(f.getNumber());
         }
 
 
