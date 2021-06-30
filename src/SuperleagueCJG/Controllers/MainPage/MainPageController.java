@@ -1,4 +1,4 @@
-package SuperleagueCJG.Controllers;
+package SuperleagueCJG.Controllers.MainPage;
 
 import com.jfoenix.controls.JFXButton;
 import javafx.event.ActionEvent;
