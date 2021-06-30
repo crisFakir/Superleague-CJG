@@ -11,7 +11,7 @@ import java.util.ArrayList;
 public class Team {
 
 
-    private int Id;
+
     /**
      * Nome da Equipa
      */
@@ -38,15 +38,11 @@ public class Team {
      */
     private String leaguePosition;
 
+    /**
+     * Pontos da Equipa
+     */
     private int points;
 
-    public int getPoints() {
-        return points;
-    }
-
-    public void setPoints(int points) {
-        this.points = points;
-    }
 
     /**
      * Método Construtor Vazio
@@ -62,21 +58,17 @@ public class Team {
      * @param squad Plantel da Equipa
      * @param stadium Estádio da Equipa
      * @param manager Treinador da Equipa
-     * @param leaguePosition Posição da Equipa na Liga
+     * @param points Posição da Equipa na Liga
      */
-
-    public Team ( String name, ArrayList<Player> squad, Stadium stadium, String manager, String leaguePosition, int points){
+    public Team ( String name, ArrayList<Player> squad, Stadium stadium, String manager, int points){
         this.setName(name);
         this.setSquad(squad);
         this.setStadium(stadium);
         this.setManager(manager);
-        this.setLeaguePosition(leaguePosition);
         this.setPoints(points);
     }
 
-    public int getId() {
-        return Id;
-    }
+
 
 
     /**
@@ -143,20 +135,23 @@ public class Team {
         this.manager = manager;
     }
 
+
+
+
     /**
      * Método que permite obter a Posição da Equipa na Liga
      * @return Retorna a Posição da Equipa na Liga
      */
-    public String getLeaguePosition() {
-        return leaguePosition;
-    }
 
+    public int getPoints() {
+        return points;
+    }
     /**
      * Método que permite definir a Posição da Equipa na Liga
-     * @param leaguePosition Posição da Equipa na Liga
+     * @param  points Posição da Equipa na Liga
      */
-    public void setLeaguePosition(String leaguePosition) {
-        this.leaguePosition = leaguePosition;
+    public void setPoints(int points) {
+        this.points = points;
     }
 
 }

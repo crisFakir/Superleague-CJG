@@ -74,18 +74,34 @@ public class CallUp {
         this.match = match;
     }
 
+    /**
+     * Método que permite obter a Lista de Jogadores Convocados
+     * @return Retorna a Lista de Jogadores Convocados
+     */
     public List<Player> getPlayers() {
         return players;
     }
 
+    /**
+     * Método que permite definir a Lista de Jogadores Convocados
+     * @param players Lista de Jogadores Convocados
+     */
     public void setPlayers(List<Player> players) {
         this.players = players;
     }
 
+    /**
+     * Método que permite obter o Tipo : Titulares ou Suplentes
+     * @return Retorna o Tipo : Titulares ou Suplentes
+     */
     public String getType() {
         return type;
     }
 
+    /**
+     * Método que permite definir o Tipo : Titulares ou Suplentes
+     * @param type Tipo : Titulares ou Suplentes
+     */
     public void setType(String type) {
         this.type = type;
     }
