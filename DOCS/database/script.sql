@@ -1,18 +1,16 @@
 Use master
 -- DROP DATABASE Teste
--- CREATE DATABASE SuperLeague
+CREATE DATABASE SuperLeague
 USE SuperLeague
 
--- Criação da tabela de Jornada
 CREATE TABLE Fixture(
   id 		int IDENTITY(1,1) CONSTRAINT PK_Fixture_id 	PRIMARY KEY,
-  number	int 										UNIQUE 
+  number	int 										UNIQUE NOT NULL
 );
 
--- Criação da Tabela estadio
 CREATE TABLE Stadium (
 	id 			int 		IDENTITY(1,1) CONSTRAINT PK_Stadium_id 	PRIMARY KEY,
-	name 		varchar(50) 										NOT NULL,
+	name 			varchar(50) 										NOT NULL,
   street_name 	varchar(50)  										NOT NULL,
   number 		int 												NOT NULL,
   postal_code	VARCHAR(50)											NOT NULL,
@@ -20,7 +18,10 @@ CREATE TABLE Stadium (
   country 		varchar(50)  										NOT NULL,
 );
 
--- Criação da tabela Equipa
+
+
+
+
 CREATE TABLE Team (
       id                INT  IDENTITY(1,1)  CONSTRAINT PK_Team_id  			PRIMARY KEY,
       stadium_id        INT  				CONSTRAINT FK_Team_Stadium_id  	REFERENCES Stadium(id) ON UPDATE CASCADE ON DELETE CASCADE,
@@ -29,8 +30,6 @@ CREATE TABLE Team (
       points 			INT 												NOT NULL
 );
 
-
--- Criação da tabela Jogador
 CREATE TABLE  Player (
 	id              INT  IDENTITY(1,1)  CONSTRAINT PK_Player_id  		PRIMARY KEY,
  	name 			VARCHAR(50) 										NOT NULL,
@@ -40,7 +39,6 @@ CREATE TABLE  Player (
 	position		VARCHAR(50)											NOT NULL
 );
 
--- Criação da tabela Contrato
 CREATE TABLE Contract (
 	team_id INT,
   	player_id INT,
@@ -52,14 +50,15 @@ CREATE TABLE Contract (
       		
    	start_date 	VARCHAR(50) 			NOT NULL,
    	end_date	VARCHAR(50)				NOT NULL
+
 );
 
--- Criação da tabela de Convocatória
+
 CREATE TABLE CallUp (
 	id              INT  IDENTITY(1,1)  CONSTRAINT PK_CallUp_id   PRIMARY KEY,
 );
 
--- Criação da tabela que representa a relação de muitos para muitos das tabelas Convocatória e Jogador
+
 CREATE TABLE CallUp_Player (
 	callUp_id INT,
   	player_id INT,
@@ -72,9 +71,6 @@ CREATE TABLE CallUp_Player (
    	type 	VARCHAR(50) 			NOT NULL,
 );
 
-
-
--- Criação da tabela Jogo
 CREATE TABLE Match (
 		id              INT  IDENTITY(1,1)  CONSTRAINT PK_Match_id   PRIMARY KEY,
 		stadium_id 		INT  				CONSTRAINT FK_Match_stadium_id REFERENCES Stadium(id) ON UPDATE CASCADE ON DELETE CASCADE,
@@ -88,15 +84,12 @@ CREATE TABLE Match (
 		full_time_result	VARCHAR(50)	NOT NULL,
 		state			VARCHAR(50)		NOT NULL
 		);
-
-
--- Criação da tabela de Tipo de Evento
-CREATE TABLE MatchEventType (
+	
+CREATE TABLE Type (
 		id              INT  IDENTITY(1,1)  CONSTRAINT PK_Type_id   PRIMARY KEY,
 		name 			VARCHAR(50) 	NOT NULL,
 );
 
--- Criação da tabela Evento 
 CREATE TABLE MatchEvent (
 		id              INT  IDENTITY(1,1)  CONSTRAINT PK_MatchEvent_id   PRIMARY KEY,
 		event_type		INT					CONSTRAINT FK_MatchEvent_event_type_id REFERENCES Type(id) ON UPDATE CASCADE ON DELETE CASCADE NULL, 	
@@ -106,10 +99,3 @@ CREATE TABLE MatchEvent (
 		part 			INT 				NOT NULL
 
 );
-
-
-
-
-
-
-

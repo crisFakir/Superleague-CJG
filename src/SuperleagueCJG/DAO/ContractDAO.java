@@ -1,6 +1,4 @@
 package SuperleagueCJG.DAO;
 
-public class DAO {
-
-
+public class ContractDAO {
 }

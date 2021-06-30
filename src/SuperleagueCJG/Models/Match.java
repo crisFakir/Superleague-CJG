@@ -1,4 +1,6 @@
-package SuperleagueCJG;
+package SuperleagueCJG.Models;
+
+import java.util.List;
 
 /**
  * @author CJG
@@ -20,22 +22,18 @@ public class Match {
     /**
      * Estádio da Partida
      */
-    private String Stadium;
+    private Stadium Stadium;
 
     /**
      * Equipa Visitada
      */
-    private String hostTeam;
+    private Team hostTeam;
 
     /**
      * Equipa Visitante
      */
-    private String awayTeam;
+    private Team awayTeam;
 
-    /**
-     * Cartões Mostrados
-     */
-    private int cards;
 
     /**
      * Substituições Efetuadas
@@ -65,7 +63,7 @@ public class Match {
     /**
      * Eventos da Partida
      */
-    private int [] events;
+    private List<MatchEvent> events;
 
     /**
      * Método Construtor Vazio
@@ -77,10 +75,9 @@ public class Match {
      * Método que permite criar uma Partida
      * @param date Data da Partida
      * @param time Hora da Partida
-     * @param Stadium Estádio da Partida
+     * @param stadium Estádio da Partida
      * @param hostTeam Equipa Visitada
      * @param awayTeam Equipa Visitante
-     * @param cards Cartões Mostrados
      * @param substitutions Substituições Efetuadas
      * @param disallowedGoals Golos Anulados
      * @param halfTimeResult Resultado ao Intervalo
@@ -88,22 +85,22 @@ public class Match {
      * @param state Estado da Partida
      * @param events Eventos da Partida
      */
-    public Match ( String date, String time, String Stadium, String hostTeam, String awayTeam, int cards,
-                  int substitutions, int disallowedGoals, String halfTimeResult, String fullTimeResult, String state, int[] events) {
-        this.setDate(date);
-        this.setTime(time);
-        this.setStadium(Stadium);
-        this.setHostTeam(hostTeam);
-        this.setAwayTeam(awayTeam);
-        this.setCards(cards);
-        this.setSubstitutions(substitutions);
-        this.setDisallowedGoals(disallowedGoals);
-        this.setHalfTimeResult(halfTimeResult);
-        this.setFullTimeResult(halfTimeResult);
-        this.setFullTimeResult(fullTimeResult);
-        this.setState(state);
-        this.setEvents(events);
-    };
+
+    public Match(String date, String time, Stadium stadium, Team hostTeam, Team awayTeam, int substitutions, int disallowedGoals,
+                 String halfTimeResult, String fullTimeResult, String state, List<MatchEvent> events) {
+        this.date = date;
+        this.time = time;
+        Stadium = stadium;
+        this.hostTeam = hostTeam;
+        this.awayTeam = awayTeam;
+        this.substitutions = substitutions;
+        this.disallowedGoals = disallowedGoals;
+        this.halfTimeResult = halfTimeResult;
+        this.fullTimeResult = fullTimeResult;
+        this.state = state;
+        this.events = events;
+    }
+
 
     /**
      * Método que permite obter a Data da Partida
@@ -141,7 +138,7 @@ public class Match {
      * Método que permite obter o Estádio da Partida
      * @return Retorna o Estádio da Partida
      */
-    public String getStadium() {
+    public Stadium getStadium() {
         return Stadium;
     }
 
@@ -149,7 +146,7 @@ public class Match {
      * Método que permite definir o Estádio da Partida
      * @param Stadium Estádio da Partida
      */
-    public void setStadium(String Stadium) {
+    public void setStadium(Stadium Stadium) {
         this.Stadium = Stadium;
     }
 
@@ -157,7 +154,7 @@ public class Match {
      * Método que permite obter a Equipa Visitada
      * @return Retorna a Equipa Visitada
      */
-    public String getHostTeam() {
+    public Team getHostTeam() {
         return hostTeam;
     }
 
@@ -165,7 +162,7 @@ public class Match {
      * Método que permite definir a Equipa Visitada
      * @param hostTeam Equipa Visitada
      */
-    public void setHostTeam(String hostTeam) {
+    public void setHostTeam(Team hostTeam) {
         this.hostTeam = hostTeam;
     }
 
@@ -173,7 +170,7 @@ public class Match {
      * Método que permite obter a Equipa Visitante
      * @return Retorna a Equipa Visitante
      */
-    public String getAwayTeam() {
+    public Team getAwayTeam() {
         return awayTeam;
     }
 
@@ -181,24 +178,8 @@ public class Match {
      * Método que permite definir a Equipa Visitante
      * @param awayTeam Equipa Visitante
      */
-    public void setAwayTeam(String awayTeam) {
+    public void setAwayTeam(Team awayTeam) {
         this.awayTeam = awayTeam;
-    }
-
-    /**
-     * Método que permite obter os Cartões Mostrados
-     * @return Retorna os Cartões Mostrados
-     */
-    public int getCards() {
-        return cards;
-    }
-
-    /**
-     * Método que permite definir os Cartões Mostrados
-     * @param cards Cartões Mostrados
-     */
-    public void setCards(int cards) {
-        this.cards = cards;
     }
 
     /**
@@ -285,15 +266,15 @@ public class Match {
      * Método que permite obter os Eventos da Partida
      * @return Retorna os Eventos da Partida
      */
-    public int[] getEvents() {
+    public List<MatchEvent> getEvents() {
         return events;
     }
 
     /**
      * Método que permite definir os Eventos da Partida
-     * @param events Eventos da Partida
+     * @param List<MatchEvent> Eventos da Partida
      */
-    public void setEvents(int[] events) {
+    public void setEvents(List<MatchEvent>) {
         this.events = events;
     }
 }

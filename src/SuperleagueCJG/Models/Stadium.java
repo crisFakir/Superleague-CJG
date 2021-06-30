@@ -46,7 +46,15 @@ public class Stadium {
      * Método que permite criar um Estádio
      *
      * @param name Nome do Estádio
+<<<<<<< HEAD
+     * @param streetName Nome da Rua
+     * @param number Número da Porta
+     * @param postalCode Código Postal
+     * @param city Cidade
+     * @param country Country
+=======
      *
+>>>>>>> joao-create-dao
      */
 
     public Stadium(String name, String streetName, int number, String postalCode, String city, String country) {
