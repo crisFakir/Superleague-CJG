@@ -4,13 +4,31 @@ package SuperleagueCJG;
  * @author CJG
  */
 
+import javafx.application.Application;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Parent;
+import javafx.scene.Scene;
+import javafx.stage.Stage;
+
 import java.io.IOException;
 import java.sql.SQLException;
 
-public class SuperleagueMain {
+public class SuperleagueMain extends Application {
 
-    public static void main(String[]args) throws SQLException, IOException {
-        
+    @Override
+    public void start(Stage app_stage) throws SQLException, IOException {
+
+        Parent root;
+        root = FXMLLoader.load(getClass().getResource("/SuperleagueCJG/Views/MainPage.fxml"));
+        Scene scene = new Scene(root, 900,600);
+
+        app_stage.setTitle("SuperLeagueCJG");
+        app_stage.setScene(scene);
+        app_stage.setResizable(true);
+        app_stage.show();
     }
 
+    public static void main (String[]args){
+        launch(args);
+    }
 }

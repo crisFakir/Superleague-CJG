@@ -1,4 +1,6 @@
-package SuperleagueCJG;
+package SuperleagueCJG.Models;
+
+import SuperleagueCJG.Models.Player;
 
 import java.util.ArrayList;
 
