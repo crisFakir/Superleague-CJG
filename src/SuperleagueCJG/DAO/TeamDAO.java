@@ -65,7 +65,7 @@ public class TeamDAO {
                     result.getString("squad"),
                     result.getString("stadium") ,
                     result.getString("manager")
-                    result.getString("league_position")
+                    result.getString("league_position.")
             ));
 
 
