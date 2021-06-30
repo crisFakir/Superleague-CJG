@@ -2,28 +2,21 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="fce75ee9-13b9-4de8-9660-eb8612e6f64d" name="Default Changelist" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/jdbcAuth.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/jfoenix_9_0_10.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/sqldialects.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/CSS/ButtonBackground.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Background.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/MainPage/MainPageController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Views/MainPage/MainPage.fxml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/lib.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/lib.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/mssql_jdbc_9_2_1_jre15.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/mssql_jdbc_9_2_1_jre15.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/CSS/TableDecoration.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Players/PlayersController.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/DOCS/database/InsertToDB.sql" beforeDir="false" afterPath="$PROJECT_DIR$/DOCS/database/InsertToDB.sql" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/DOCS/database/Script.sql" beforeDir="false" afterPath="$PROJECT_DIR$/DOCS/database/Script.sql" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Superleague-CJG.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Superleague-CJG.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/Controllers/field.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/Views/MainPage.fxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/MainPageController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Teams/TeamsController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/field.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/MainPage/field.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/Controllers/Background.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/Views/MainPage/MainPage.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/Views/MainPage/MainPage.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/Views/Teams/Teams.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/Views/Teams/Teams.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Background.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/MainPage/Background.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/MainPage/MainPageController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/MainPage/MainPageController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Teams/TeamsController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Teams/TeamsController.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Database/ConnectionFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Database/ConnectionFactory.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Database/Test/ConnectionTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Database/Test/ConnectionTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Models/MatchEvent.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Models/MatchEvent.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/SuperleagueMain.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/SuperleagueMain.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Views/MainPage.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Views/Teams/Teams.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Views/MainPage/MainPage.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Views/MainPage/MainPage.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Views/Teams/Teams.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Views/Teams/Teams.fxml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -36,9 +29,9 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="FxmlFile" />
         <option value="CSS File" />
         <option value="Class" />
-        <option value="FxmlFile" />
       </list>
     </option>
   </component>
@@ -74,6 +67,8 @@
     <property name="aspect.path.notification.shown" value="true" />
     <property name="last_opened_file_path" value="$PROJECT_DIR$/../../../../../../../../Program Files/Java/jdbcAuth/mssql-jdbc_auth-9.2.1.x64.dll" />
     <property name="list.type.of.created.stylesheet" value="CSS" />
+    <property name="node.js.detected.package.eslint" value="true" />
+    <property name="node.js.selected.package.eslint" value="(autodetect)" />
     <property name="node.js.selected.package.tslint" value="(autodetect)" />
     <property name="project.structure.last.edited" value="Modules" />
     <property name="project.structure.proportion" value="0.15" />
@@ -81,14 +76,14 @@
   </component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\crisp\Desktop\Desenvolvimento Agil de Software - ISEP\2º Semestre\Desenvolvimento Interativo e Ágil de Software\Superleague_rep\Superleague-CJG\src\SuperleagueCJG\Controllers\MainPage" />
       <recent name="C:\Users\crisp\Desktop\Desenvolvimento Agil de Software - ISEP\2º Semestre\Desenvolvimento Interativo e Ágil de Software\Superleague_rep\Superleague-CJG\src\SuperleagueCJG\Views\Teams" />
       <recent name="C:\Users\crisp\Desktop\Desenvolvimento Agil de Software - ISEP\2º Semestre\Desenvolvimento Interativo e Ágil de Software\Superleague_rep\Superleague-CJG\src\SuperleagueCJG\Views\MainPage" />
-      <recent name="C:\Users\crisp\Desktop\Desenvolvimento Agil de Software - ISEP\2º Semestre\Desenvolvimento Interativo e Ágil de Software\Superleague_rep\Superleague-CJG\src\SuperleagueCJG\Controllers\MainPage" />
       <recent name="C:\Users\crisp\Desktop\Desenvolvimento Agil de Software - ISEP\2º Semestre\Desenvolvimento Interativo e Ágil de Software\Superleague_rep\Superleague-CJG\src\SuperleagueCJG\Controllers" />
       <recent name="$PROJECT_DIR$/DOCS/database" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.ConnectionTest">
+  <component name="RunManager" selected="Application.SuperleagueMain">
     <configuration name="ConnectionTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="SuperleagueCJG.Database.Test.ConnectionTest" />
       <module name="Superleague-CJG" />
@@ -147,9 +142,9 @@
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.SuperleagueMain" />
         <item itemvalue="Application.ConnectionTest" />
         <item itemvalue="Application.teste" />
-        <item itemvalue="Application.SuperleagueMain" />
       </list>
     </recent_temporary>
   </component>
@@ -170,6 +165,8 @@
       <workItem from="1621629248033" duration="1938000" />
       <workItem from="1624123108729" duration="101000" />
       <workItem from="1624725893010" duration="3633000" />
+      <workItem from="1625070559386" duration="2643000" />
+      <workItem from="1625080239064" duration="6848000" />
     </task>
     <servers />
   </component>

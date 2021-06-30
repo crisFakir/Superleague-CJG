@@ -37,7 +37,7 @@
       <Insets />
    </opaqueInsets>
    <bottom>
-      <AnchorPane prefHeight="444.0" prefWidth="600.0" styleClass="bodybg" stylesheets="@../../Controllers/Background.css" BorderPane.alignment="CENTER">
+      <AnchorPane prefHeight="444.0" prefWidth="600.0" styleClass="bodybg" stylesheets="@../../Controllers/MainPage/Background.css" BorderPane.alignment="CENTER">
          <children>
             <ImageView fx:id="superLeagueImg" fitHeight="178.0" fitWidth="260.0" layoutX="170.0" layoutY="93.0" pickOnBounds="true" preserveRatio="true">
                <image>

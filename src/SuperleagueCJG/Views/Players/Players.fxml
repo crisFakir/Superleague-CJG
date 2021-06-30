@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/16" xmlns:fx="http://javafx.com/fxml/1" fx:controller="SuperleagueCJG.Controllers.Players.PlayersController">
+   <top>
+      <AnchorPane prefHeight="40.0" prefWidth="600.0" style="-fx-background-color: #000000;" BorderPane.alignment="CENTER">
+         <children>
+            <JFXButton fx:id="homeBtn" onAction="#goToHome" prefHeight="40.0" prefWidth="150.0" styleClass="buttonBackground" stylesheets="@../../CSS/ButtonBackground.css" text="HOME" textFill="WHITE">
+               <font>
+                  <Font name="ROGFonts-Regular" size="16.0" />
+               </font>
+            </JFXButton>
+            <JFXButton fx:id="editPlayerBtn" layoutX="300.0" onAction="#goToEditPlayer" prefHeight="40.0" prefWidth="150.0" styleClass="buttonBackground" stylesheets="@../../CSS/ButtonBackground.css" text="Edit" textFill="WHITE">
+               <font>
+                  <Font name="ROGFonts-Regular" size="16.0" />
+               </font></JFXButton>
+            <JFXButton fx:id="createPlayerBtn" layoutX="150.0" onAction="#goToCreatePlayer" prefHeight="40.0" prefWidth="150.0" styleClass="buttonBackground" stylesheets="@../../CSS/ButtonBackground.css" text="Create" textFill="WHITE">
+               <font>
+                  <Font name="ROGFonts-Regular" size="16.0" />
+               </font>
+            </JFXButton>
+            <JFXButton fx:id="deletePlayerBtn" layoutX="450.0" minHeight="40.0" onAction="#deletePlayer" prefWidth="150.0" styleClass="buttonBackground" stylesheets="@../../CSS/ButtonBackground.css" text="Delete" textFill="WHITE">
+               <font>
+                  <Font name="ROGFonts-Regular" size="16.0" />
+               </font>
+            </JFXButton>
+         </children></AnchorPane>
+   </top>
+   <opaqueInsets>
+      <Insets />
+   </opaqueInsets>
+   <bottom>
+      <AnchorPane prefHeight="440.0" prefWidth="600.0" styleClass="bodybg" stylesheets="@../../Controllers/MainPage/Background.css" BorderPane.alignment="CENTER">
+         <children>
+            <TableView fx:id="teamsTable" layoutX="24.0" layoutY="30.0" prefHeight="300.0" prefWidth="550.0" stylesheets="@../../CSS/TableDecoration.css">
+              <columns>
+                <TableColumn fx:id="PlayerId" prefWidth="36.0" text="ID" />
+                <TableColumn fx:id="playerName" prefWidth="125.60004043579102" text="Name" />
+                  <TableColumn fx:id="playerBirthDate" prefWidth="122.39994812011719" text="Birth Date" />
+                  <TableColumn fx:id="playerCountry" prefWidth="102.39996337890625" text="Country" />
+                  <TableColumn fx:id="playerNumber" prefWidth="88.0" text="Number" />
+                  <TableColumn fx:id="playerPosition" prefWidth="79.199951171875" text="Pos" />
+              </columns>
+            </TableView>
+         </children></AnchorPane>
+   </bottom>
+</BorderPane>

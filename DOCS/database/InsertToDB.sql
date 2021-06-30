@@ -1,16 +1,18 @@
-USE Ctesp_SQL_CJG
+USE SuperLeague
 GO
 
-INSERT INTO Player (id, name, date_of_birth, nationality, shirt_number, position)
+SELECT * FROM Player
+
+INSERT INTO Player (name, date_of_birth, nationality, shirt_number, position)
 VALUES
 
 --GD Chaves
-(1, 'Ricardo Castro', '1990-10-23', 'Portugal', 1, 'Guarda-Redes'),
-(2, 'Bruno Castro', '1990-10-23', 'Portugal', 2, 'Defesa'),
-(3, 'Carlos Carvalho', '1990-01-04', 'Portugal', 3, 'Defesa'),
-(4, 'Luís Correia', '1991-04-12', 'Portugal', 4, 'Defesa'),
-(5, 'Alexandre Gonçalves', '1988-10-05', 'Portugal', 5, 'Defesa'),
-(6, 'Hugo Carvalho', '1988-01-22', 'Portugal', 6, 'Médio'),
+('Ricardo Castro', '1990-10-23', 'Portugal', 1, 'Guarda-Redes'),
+('Bruno Castro', '1990-10-23', 'Portugal', 2, 'Defesa'),
+('Carlos Carvalho', '1990-01-04', 'Portugal', 3, 'Defesa'),
+('Luís Correia', '1991-04-12', 'Portugal', 4, 'Defesa'),
+('Alexandre Gonçalves', '1988-10-05', 'Portugal', 5, 'Defesa'),
+('Hugo Carvalho', '1988-01-22', 'Portugal', 6, 'Médio'),
 (7, 'Tiago Costa', '1984-10-03', 'Portugal', 7, 'Médio'),
 (8, 'Wilson Coelho', '1990-01-23', 'Portugal', 8, 'Médio'),
 (9, 'Gustavo Reis', '1990-11-13', 'Portugal', 9, 'Avançado'),

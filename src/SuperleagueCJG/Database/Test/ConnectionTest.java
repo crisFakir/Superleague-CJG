@@ -12,17 +12,14 @@ public class ConnectionTest {
 
         Connection connection = ConnectionFactory.getConnection();
 
-
-
-
         Statement stmt = connection.createStatement();
-        String query = "SELECT * FROM SuperLeague.dbo.Address;";
+        String query = "SELECT * FROM Team";
 
         ResultSet result = stmt.executeQuery(query);
 
         while(result.next()){
 
-            System.out.println(result.getString("address"));
+           System.out.println(result.getString("name"));
         }
 
 

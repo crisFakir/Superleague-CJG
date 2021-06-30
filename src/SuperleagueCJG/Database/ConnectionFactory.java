@@ -15,29 +15,20 @@ public class ConnectionFactory {
         try {
 
 
-      public static Connection getConnection() {
+            final String url = "jdbc:sqlserver://localhost\\SQLExpress;databaseName=SuperLeague;integratedSecurity=true";
 
-            try {
-                //Properties prop = getProperties();
+            System.out.println("Connection Successful");
 
-                final String url = "jdbc:sqlserver://localhost:1433;databaseName=SuperLeague;integratedSecurity=true";
-                final String user = "";
-                final String password = "";
+            return DriverManager.getConnection(url);
 
 
         } catch (SQLException e) {
 
-
-            } catch (SQLException e) {
-
-                System.out.println("Error - Connection Failed");
-                throw new RuntimeException(e);
-            }
-
+            System.out.println("Error - Connection Failed");
+            throw new RuntimeException(e);
         }
 
-    private static Properties getProperties() throws IOException {
-            Properties prop = new Properties();
+    }
 
 
 }
