@@ -66,7 +66,7 @@ public class Player {
      * @param cards Número de Cartões do Jogador
      * @param goals Número de Golos do Jogador
      */
-    public Player (int id, String name, String dateOfBirth, String nationality,
+    public Player (String name, String dateOfBirth, String nationality,
                    int shirtNumber, String position, int games, int cards, int goals) {
         this.setName(name);
         this.setDateOfBirth(dateOfBirth);

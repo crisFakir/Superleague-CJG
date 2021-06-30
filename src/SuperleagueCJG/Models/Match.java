@@ -272,9 +272,9 @@ public class Match {
 
     /**
      * Método que permite definir os Eventos da Partida
-     * @param List<MatchEvent> Eventos da Partida
+     * @param events  Eventos da Partida
      */
-    public void setEvents(List<MatchEvent>) {
+    public void setEvents(List<MatchEvent> events) {
         this.events = events;
     }
 }
