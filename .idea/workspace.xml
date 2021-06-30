@@ -148,8 +148,8 @@
     <recent_temporary>
       <list>
         <item itemvalue="Application.ConnectionTest" />
-        <item itemvalue="Application.SuperleagueMain" />
         <item itemvalue="Application.teste" />
+        <item itemvalue="Application.SuperleagueMain" />
       </list>
     </recent_temporary>
   </component>
@@ -169,6 +169,7 @@
       <workItem from="1621455510759" duration="11102000" />
       <workItem from="1621629248033" duration="1938000" />
       <workItem from="1624123108729" duration="101000" />
+      <workItem from="1624725893010" duration="3633000" />
     </task>
     <servers />
   </component>
@@ -186,5 +187,15 @@
       </map>
     </option>
     <option name="oldMeFiltersMigrated" value="true" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="java.lang.NullPointerException" package="java.lang" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>

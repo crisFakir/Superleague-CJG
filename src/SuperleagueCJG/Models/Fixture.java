@@ -1,5 +1,9 @@
 package SuperleagueCJG.Models;
 
+import SuperleagueCJG.Match;
+
+import java.util.List;
+
 /**
  * @author CJG
  */
@@ -9,12 +13,12 @@ public class Fixture {
     /**
      * Equipas da Jornada
      */
-    private String teams;
+    private List<Team> teams;
 
     /**
      * Partidas da Jornada
      */
-    private String matches;
+    private List<Match> matches;
 
     /**
      * Método Construtor Vazio
@@ -28,13 +32,13 @@ public class Fixture {
      * @param teams Equipas da Jornada
      * @param matches Partidas da Jornada
      */
-    public Fixture (String teams, String matches) {}
+    public Fixture (List<Team> teams, List<Match> matches) {}
 
     /**
      * Método que permite obter as Equipas da Jornada
      * @return Retorna as Equipas da Jornada
      */
-    public String getTeams() {
+    public List<Team> getTeams() {
         return teams;
     }
 
@@ -42,7 +46,7 @@ public class Fixture {
      * Método que permite definir as Equipas da Jornada
      * @param teams Equipas da Jornada
      */
-    public void setTeams(String teams) {
+    public void setTeams(List<Team> teams) {
         this.teams = teams;
     }
 
@@ -50,7 +54,7 @@ public class Fixture {
      * Método que permite obter as Partidas da Jornada
      * @return Retorna as Partidas da Jornada
      */
-    public String getMatches() {
+    public List<Match> getMatches() {
         return matches;
     }
 
@@ -58,7 +62,7 @@ public class Fixture {
      * Método que permite definir as Partidas da Jornada
      * @param matches Partidas da Jornada
      */
-    public void setMatches(String matches) {
+    public void setMatches(List<Match> matches) {
         this.matches = matches;
     }
 }

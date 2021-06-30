@@ -10,7 +10,9 @@ import java.sql.SQLException;
 import java.util.Properties;
 
 public class ConnectionFactory {
+    public static Connection getConnection() {
 
+        try {
 
 
       public static Connection getConnection() {
@@ -22,9 +24,8 @@ public class ConnectionFactory {
                 final String user = "";
                 final String password = "";
 
-                System.out.println("Connection Successful");
 
-                return DriverManager.getConnection(url, user, password);
+        } catch (SQLException e) {
 
 
             } catch (SQLException e) {
@@ -38,11 +39,5 @@ public class ConnectionFactory {
     private static Properties getProperties() throws IOException {
             Properties prop = new Properties();
 
-            String path = "/connection.properties";
-            prop.load(ConnectionFactory.class.getResourceAsStream(path));
 
-            return prop;
-        }
 }
-
-

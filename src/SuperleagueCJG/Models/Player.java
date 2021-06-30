@@ -6,10 +6,6 @@ package SuperleagueCJG.Models;
 
 public class Player {
 
-    /**
-     * ID do Jogador
-     */
-    private int id;
 
     /**
      * Nome do Jogador
@@ -72,7 +68,6 @@ public class Player {
      */
     public Player (int id, String name, String dateOfBirth, String nationality,
                    int shirtNumber, String position, int games, int cards, int goals) {
-        this.setId(id);
         this.setName(name);
         this.setDateOfBirth(dateOfBirth);
         this.setNationality(nationality);
@@ -83,21 +78,7 @@ public class Player {
         this.setGoals(goals);
     }
 
-    /**
-     * Método que permite obter o ID do Jogador
-     * @return Retorna o ID do Jogador
-     */
-    public int getId() {
-        return id;
-    }
 
-    /**
-     * Método que permite definir o ID do Jogador
-     * @param id ID do Jogador
-     */
-    public void setId(int id) {
-        this.id = id;
-    }
 
     /**
      * Método que permite obter o Nome do Jogador
