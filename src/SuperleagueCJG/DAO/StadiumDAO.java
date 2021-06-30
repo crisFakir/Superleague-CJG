@@ -14,7 +14,7 @@ public class StadiumDAO {
 
         Connection conn = ConnectionFactory.getConnection();
 
-        String query = "INSERT INTO Stadium VALUES ( ?, ?, ?, ?, ?, ?)";
+        String query = "INSERT INTO Stadium (name, street_name, number, postal_code, city, country)   VALUES ( ?, ?, ?, ?, ?, ?);";
 
 
         PreparedStatement stmt = conn.prepareStatement(query);
@@ -42,7 +42,7 @@ public class StadiumDAO {
 
         ResultSet result = stmt.executeQuery(query);
 
-        if(result != null) {
+        if(result.next()) {
             stadium.setName(result.getString("name"));
             stadium.setStreetName(result.getString("street_name"));
             stadium.setNumber(result.getInt("number"));
