@@ -1,5 +1,5 @@
 package SuperleagueCJG.DAO;
-import SuperleagueCJG.Database.Test.ConnectionFactory;
+import SuperleagueCJG.Database.ConnectionFactory;
 import SuperleagueCJG.Match;
 import SuperleagueCJG.Models.Goal;
 import SuperleagueCJG.Models.Match;

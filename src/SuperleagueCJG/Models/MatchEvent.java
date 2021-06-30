@@ -1,6 +1,6 @@
 package SuperleagueCJG.Models;
 
-import SuperleagueCJG.Match;
+import SuperleagueCJG.Models.*;
 
 /**
  * @author CJG

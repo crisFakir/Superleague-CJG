@@ -2,137 +2,25 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="fce75ee9-13b9-4de8-9660-eb8612e6f64d" name="Default Changelist" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/lib.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/mssql_jdbc_9_2_1_jre15.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-core-console-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-core-datetime-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-core-debug-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-core-errorhandling-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-core-file-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-core-file-l1-2-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-core-file-l2-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-core-handle-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-core-heap-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-core-interlocked-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-core-libraryloader-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-core-localization-l1-2-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-core-memory-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-core-namedpipe-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-core-processenvironment-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-core-processthreads-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-core-processthreads-l1-1-1.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-core-profile-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-core-rtlsupport-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-core-string-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-core-synch-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-core-synch-l1-2-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-core-sysinfo-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-core-timezone-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-core-util-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-crt-conio-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-crt-convert-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-crt-environment-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-crt-filesystem-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-crt-heap-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-crt-locale-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-crt-math-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-crt-multibyte-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-crt-private-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-crt-process-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-crt-runtime-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-crt-stdio-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-crt-string-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-crt-time-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/api-ms-win-crt-utility-l1-1-0.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/concrt140.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/decora_sse.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/fxplugins.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/glass.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/glib-lite.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/gstreamer-lite.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/javafx_font.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/javafx_iio.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/jfxmedia.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/jfxwebkit.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/msvcp140.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/prism_common.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/prism_d3d.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/prism_sw.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/ucrtbase.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/bin/vcruntime140.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.base/ADDITIONAL_LICENSE_INFO" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.base/ASSEMBLY_EXCEPTION" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.base/LICENSE" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.controls/ADDITIONAL_LICENSE_INFO" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.controls/ASSEMBLY_EXCEPTION" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.controls/LICENSE" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.fxml/ADDITIONAL_LICENSE_INFO" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.fxml/ASSEMBLY_EXCEPTION" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.fxml/LICENSE" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.graphics/ADDITIONAL_LICENSE_INFO" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.graphics/ASSEMBLY_EXCEPTION" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.graphics/LICENSE" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.graphics/jpeg_fx.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.media/ADDITIONAL_LICENSE_INFO" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.media/ASSEMBLY_EXCEPTION" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.media/LICENSE" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.media/applecoreaudio.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.media/glib.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.media/gstreamer.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.media/libffi.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.swing/ADDITIONAL_LICENSE_INFO" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.swing/ASSEMBLY_EXCEPTION" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.swing/LICENSE" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.web/ADDITIONAL_LICENSE_INFO" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.web/ASSEMBLY_EXCEPTION" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.web/LICENSE" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.web/icu_web.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.web/libxml2.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.web/libxslt.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/legal/javafx.web/webkit.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/Libs/openjfx-11.0.2_windows-x64_bin-sdk/javafx-sdk-11.0.2/lib/javafx.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/Controllers/field.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/Controllers/field1.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/Controllers/field2.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/Controllers/field3.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/Controllers/field4.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/Controllers/field5.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/Controllers/field6.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/Views/Dashboard.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/Views/MainPage.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/MainPageController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/field.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/field1.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/field2.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/field3.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/field4.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/field5.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/field6.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/DAO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Database/ConnectionFactory.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Database/Test/ConnectionTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Database/Test/teste.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Models/CallUp.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Models/MatchEventType.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Views/MainPage.fxml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/sqldialects.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DOCS/Script.sql" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Superleague-CJG.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Superleague-CJG.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/AddressDAO.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Database/InsertToDB.sql" beforeDir="false" afterPath="$PROJECT_DIR$/DOCS/database/InsertToDB.sql" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Address.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/CardDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/CardDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/FixtureDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/FixtureDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/GoalDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/GoalDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/MatchDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/MatchDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/MatchEventDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/MatchEventDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/PlayerDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/PlayerDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/StadiumDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/StadiumDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/StandingsDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/StandingsDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/SubstitutionDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/SubstitutionDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/TeamDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/TeamDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Database/Test/ConnectionFactory.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Models/CallUp.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Models/CallUp.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Fixture.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Fixture.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Goal.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Match.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Match.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Models/MatchEvent.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Models/MatchEvent.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Models/MatchEventType.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Models/MatchEventType.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Player.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Player.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Stadium.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Stadium.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Substitution.java" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Team.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Team.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/SuperleagueMain.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/SuperleagueMain.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

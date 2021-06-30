@@ -1,7 +1,7 @@
 package SuperleagueCJG.DAO;
 
-import SuperleagueCJG.Database.Test.ConnectionFactory;
-import SuperleagueCJG.Models.Stadium;
+import SuperleagueCJG.Database.ConnectionFactory;
+import SuperleagueCJG.Models.Team;
 import SuperleagueCJG.Team;
 
 import java.sql.*;
@@ -10,29 +10,23 @@ import java.util.List;
 
 public class TeamDAO {
 
-    public void insert(Team team) throws SQLException {
-
+    public void insert(Team team, int stadiumId) throws SQLException {
 
         Connection conn = ConnectionFactory.getConnection();
 
-        String query = "INSERT INTO Team VALUES ( ?, ?, ?, ?, ?, ?)";
+        String query = "INSERT INTO Team VALUES ( ?, ?, ?, ?)";
 
 
 
-        ArrayList<Team> addresses = client.getAddresses();
 
-        for (Team team: teams) {
             PreparedStatement stmt = conn.prepareStatement(query);
 
-            stmt.setInt(1, team.getId() );
-            stmt.setInt(2, team.getName());
-            stmt.setString(3, team.getSquad());
-            stmt.setString(4, team.getStadium());
-            stmt.setString(5, team.getManager());
-            stmt.setString(6, team.getLeaguePosition());
+            stmt.setInt(1,stadiumId);
+            stmt.setString(2, team.getName());
+            stmt.setString(3, team.getManager();
+            stmt.setString(4, team.getPoints();
 
             stmt.execute();
-        }
 
 
         conn.close();
@@ -40,7 +34,7 @@ public class TeamDAO {
 
 
 
-    public List<Team> read(String nif) throws SQLException {
+    public List<Team> read() throws SQLException {
 
         Connection conn = ConnectionFactory.getConnection();
 
@@ -51,8 +45,7 @@ public class TeamDAO {
 
         String query = "SELECT  \n" +
                 "\t*\n" +
-                "FROM Client \n" +
-                " INNER JOIN Address ON Client.nif = Address.client_id WHERE Client.nif= " + "'" + nif + "';" ;
+                "FROM Team ";
 
 
         ResultSet result = stmt.executeQuery(query);

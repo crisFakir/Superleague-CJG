@@ -1,8 +1,6 @@
 package SuperleagueCJG.DAO;
 
-import SuperleagueCJG.Database.Test.ConnectionFactory;
 import SuperleagueCJG.Models.Player;
-import SuperleagueCJG.Models.Stadium;
 
 import java.sql.*;
 import java.util.ArrayList;
