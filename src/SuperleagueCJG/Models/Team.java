@@ -10,10 +10,7 @@ import java.util.ArrayList;
 
 public class Team {
 
-    /**
-     * ID da Equipa
-     */
-    private int id;
+
 
     /**
      * Nome da Equipa
@@ -51,7 +48,6 @@ public class Team {
      *
      * Método que permite criar uma Equipa
      *
-     * @param id ID da Equipa
      * @param name Nome da Equipa
      * @param squad Plantel da Equipa
      * @param stadium Estádio da Equipa
@@ -59,8 +55,7 @@ public class Team {
      * @param leaguePosition Posição da Equipa na Liga
      */
 
-    public Team (int id, String name, ArrayList<Player> squad, Stadium stadium, String manager, String leaguePosition){
-        this.setId(id);
+    public Team ( String name, ArrayList<Player> squad, Stadium stadium, String manager, String leaguePosition){
         this.setName(name);
         this.setSquad(squad);
         this.setStadium(stadium);
@@ -68,21 +63,6 @@ public class Team {
         this.setLeaguePosition(leaguePosition);
     }
 
-    /**
-     * Método que permite obter o ID da Equipa
-     * @return Retorna o ID da Equipa
-     */
-    public int getId() {
-        return id;
-    }
-
-    /**
-     * Método que permite definir o ID da Equipa
-     * @param id ID da equipa
-     */
-    public void setId(int id) {
-        this.id = id;
-    }
 
     /**
      * Método que permite obter o Nome da Equipa

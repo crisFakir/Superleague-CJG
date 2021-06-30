@@ -10,7 +10,7 @@
     <orderEntry type="module-library" exported="">
       <library>
         <CLASSES>
-          <root url="jar://$JAVAFX_RUNTIME$/javafx-swt.jar!/" />
+          <root url="jar://$MODULE_DIR$/../../../Development Dependencies/mssql-jdbc-9.2.1.jre15.jar!/" />
         </CLASSES>
         <JAVADOC />
         <SOURCES />
@@ -19,7 +19,7 @@
     <orderEntry type="module-library" exported="">
       <library>
         <CLASSES>
-          <root url="jar://$JAVAFX_RUNTIME$/javafx.base.jar!/" />
+          <root url="jar://$PATH_TO_FX$/javafx.swing.jar!/" />
         </CLASSES>
         <JAVADOC />
         <SOURCES />
@@ -28,7 +28,7 @@
     <orderEntry type="module-library" exported="">
       <library>
         <CLASSES>
-          <root url="jar://$JAVAFX_RUNTIME$/javafx.controls.jar!/" />
+          <root url="jar://$PATH_TO_FX$/javafx.graphics.jar!/" />
         </CLASSES>
         <JAVADOC />
         <SOURCES />
@@ -37,7 +37,7 @@
     <orderEntry type="module-library" exported="">
       <library>
         <CLASSES>
-          <root url="jar://$JAVAFX_RUNTIME$/javafx.fxml.jar!/" />
+          <root url="jar://$PATH_TO_FX$/javafx.controls.jar!/" />
         </CLASSES>
         <JAVADOC />
         <SOURCES />
@@ -46,7 +46,7 @@
     <orderEntry type="module-library" exported="">
       <library>
         <CLASSES>
-          <root url="jar://$JAVAFX_RUNTIME$/javafx.graphics.jar!/" />
+          <root url="jar://$PATH_TO_FX$/javafx.media.jar!/" />
         </CLASSES>
         <JAVADOC />
         <SOURCES />
@@ -55,7 +55,7 @@
     <orderEntry type="module-library" exported="">
       <library>
         <CLASSES>
-          <root url="jar://$JAVAFX_RUNTIME$/javafx.media.jar!/" />
+          <root url="jar://$PATH_TO_FX$/javafx-swt.jar!/" />
         </CLASSES>
         <JAVADOC />
         <SOURCES />
@@ -64,7 +64,7 @@
     <orderEntry type="module-library" exported="">
       <library>
         <CLASSES>
-          <root url="jar://$JAVAFX_RUNTIME$/javafx.swing.jar!/" />
+          <root url="jar://$PATH_TO_FX$/javafx.base.jar!/" />
         </CLASSES>
         <JAVADOC />
         <SOURCES />
@@ -73,7 +73,7 @@
     <orderEntry type="module-library" exported="">
       <library>
         <CLASSES>
-          <root url="jar://$JAVAFX_RUNTIME$/javafx.web.jar!/" />
+          <root url="jar://$PATH_TO_FX$/javafx.fxml.jar!/" />
         </CLASSES>
         <JAVADOC />
         <SOURCES />
@@ -82,7 +82,7 @@
     <orderEntry type="module-library" exported="">
       <library>
         <CLASSES>
-          <root url="jar://$MODULE_DIR$/../../../../../../development dependencies/mssql-jdbc-9.2.1.jre15.jar!/" />
+          <root url="jar://$PATH_TO_FX$/javafx.web.jar!/" />
         </CLASSES>
         <JAVADOC />
         <SOURCES />

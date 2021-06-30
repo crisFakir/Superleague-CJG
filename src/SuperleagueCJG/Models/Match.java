@@ -6,10 +6,6 @@ package SuperleagueCJG;
 
 public class Match {
 
-    /**
-     * ID da Partida
-     */
-    private int id;
 
     /**
      * Data da Partida
@@ -79,8 +75,6 @@ public class Match {
     /**
      *
      * Método que permite criar uma Partida
-     *
-     * @param id ID da Partida
      * @param date Data da Partida
      * @param time Hora da Partida
      * @param Stadium Estádio da Partida
@@ -94,9 +88,8 @@ public class Match {
      * @param state Estado da Partida
      * @param events Eventos da Partida
      */
-    public Match (int id, String date, String time, String Stadium, String hostTeam, String awayTeam, int cards,
+    public Match ( String date, String time, String Stadium, String hostTeam, String awayTeam, int cards,
                   int substitutions, int disallowedGoals, String halfTimeResult, String fullTimeResult, String state, int[] events) {
-        this.setId(id);
         this.setDate(date);
         this.setTime(time);
         this.setStadium(Stadium);
@@ -111,22 +104,6 @@ public class Match {
         this.setState(state);
         this.setEvents(events);
     };
-
-    /**
-     * Método que permite obter o ID da Partida
-     * @return Retorna o ID da Partida
-     */
-    public int getId() {
-        return id;
-    }
-
-    /**
-     * Método que permite definir o ID da Partida
-     * @param id ID da Partida
-     */
-    public void setId(int id) {
-        this.id = id;
-    }
 
     /**
      * Método que permite obter a Data da Partida
