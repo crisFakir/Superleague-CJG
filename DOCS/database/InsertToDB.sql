@@ -45,12 +45,12 @@ VALUES
 (36, 'Matheus Pereira', '1996-05-05', 'Brasil', 18, 'Avançado'),
 
 --SC Espinho
-(37, 'Kadú', '1994-11-30’, 'Angola', 1, 'Guarda-Redes'),
+(37, 'Kadú', '1994-11-30', 'Angola', 1, 'Guarda-Redes'),
 (38, 'Mica Conceição', '1995-03-19', 'Portugal', 2, 'Defesa'),
 (39, 'José Santos', '1993-03-17', 'Portugal', 3, 'Defesa'),
 (40, 'Efrain Navarro', '1999-08-12', 'Colômbia', 4, 'Defesa'), 
 (41, 'João Pinto', '1986-03-29', 'Portugal', 5, 'Defesa'), 
-(42, 'Jimmy Ekua', '1999-11-21’, 'Guiné Equatorial', 6, 'Médio'), 
+(42, 'Jimmy Ekua', '1999-11-21', 'Guiné Equatorial', 6, 'Médio'), 
 (43, 'João Ricardo', '1991-08-10', 'Portugal', 7, 'Médio'), 
 (44, 'Miguel Ângelo', '1998-07-15', 'Portugal', 8, 'Médio'), 
 (45, 'João Gomes', '2002-02-15', 'Portugal', 9, 'Avançado'), 
@@ -65,12 +65,12 @@ VALUES
 (54, 'Diogo Valente', '1984-09-23', 'Portugal', 18, 'Avançado'), 
 
 --Leixões SC
-(55, 'Igor Stefanovic', '1988-04-12’, 'Sérvia', 1, 'Guarda-Redes'), 
+(55, 'Igor Stefanovic', '1988-04-12', 'Sérvia', 1, 'Guarda-Redes'), 
 (56, 'Tiago André', '1997-01-18', 'Portugal', 2, 'Defesa'), 
 (57, 'Pedro Pinto', '1994-11-18', 'Portugal', 3, 'Defesa'), 
 (58, 'Rafael Furlan', '1994-09-20', 'Brasil', 4, 'Defesa'), 
 (59, 'Anton Rucker', '2001-11-13', 'Alemanha', 5, 'Defesa'), 
-(60, 'Jota Garcês', '1993-03-07’, 'Portugal', 6, 'Médio'), 
+(60, 'Jota Garcês', '1993-03-07', 'Portugal', 6, 'Médio'), 
 (61, 'Paulo Machado', '1986-03-31', 'Portugal', 7, 'Médio'), 
 (62, 'Chris Nduwarugira', '1994-06-22', 'Portugal', 8, 'Médio'), 
 (63, 'Bruno Monteiro', '1984-10-05', 'Portugal', 9, 'Médio'), 
@@ -85,12 +85,12 @@ VALUES
 (72, 'Avto', '1991-02-03', 'Geórgia', 18, 'Avançado'), 
 
 --SL Benfica
-(73, 'Odysseas Vlachodimos', '1994-04-26’, 'Grécia', 1, 'Guarda-Redes'), 
+(73, 'Odysseas Vlachodimos', '1994-04-26', 'Grécia', 1, 'Guarda-Redes'), 
 (74, 'Diogo Gonçalves', '1997-02-06', 'Portugal', 2, 'Defesa'), 
 (75, 'Jan Vertonghen', '1987-04-24', 'Bélgica', 3, 'Defesa'), 
 (76, 'Nicolás Otamendi', '1988-02-12', 'Argentina', 4, 'Defesa'), 
 (77, 'Álex Grimaldo', '1995-09-20', 'Espanha', 5, 'Defesa'), 
-(78, 'Julian Weigl', '1995-09-08’, 'Alemanha', 6, 'Médio'), 
+(78, 'Julian Weigl', '1995-09-08', 'Alemanha', 6, 'Médio'), 
 (79, 'Adel Taarabt', '1989-05-24', 'Marrocos', 7, 'Médio'), 
 (80, 'Pizzi', '1989-10-06', 'Portugal', 8, 'Médio'), 
 (81, 'Éverton', '1996-03-22', 'Brasil', 9, 'Médio'), 
@@ -105,12 +105,12 @@ VALUES
 (100, 'Gonçalo Ramos', '2001-06-20', 'Portugal', 18, 'Avançado'), 
 
 --FC Porto
-(91, 'Agustin Marchesin', '1988-04-16’, 'Argentina', 1, 'Guarda-Redes'), 
+(91, 'Agustin Marchesin', '1988-04-16', 'Argentina', 1, 'Guarda-Redes'), 
 (92, 'Pepe', '1983-02-26', 'Portugal', 2, 'Defesa'), 
 (93, 'Wilson Manafá', '1994-07-23', 'Portugal', 3, 'Defesa'), 
 (94, 'Zaidu Sanusi', '1997-06-13', 'Nigéria', 4, 'Defesa'), 
 (95, 'Chancel Mbemba', '1994-08-08', 'RD Congo', 5, 'Defesa'), 
-(96, 'Sérgio Oliveira', '1992-06-02’, 'Portugal', 6, 'Médio'), 
+(96, 'Sérgio Oliveira', '1992-06-02', 'Portugal', 6, 'Médio'), 
 (97, 'Otávio', '1995-02-09', 'Brasil', 7, 'Médio'), 
 (98, 'Matheus Uribe', '1995-01-23', 'Colômbia', 8, 'Médio'), 
 (99, 'Jesús Corona', '1993-01-06', 'México', 9, 'Médio'), 
@@ -125,12 +125,12 @@ VALUES
 (108, 'Evanilson', '1999-10-06', 'Brasil', 18, 'Avançado'), 
 
 --Sporting CP
-(109, 'Antonio Adán', '1987-05-13’, 'Espanha', 1, 'Guarda-Redes'), 
+(109, 'Antonio Adán', '1987-05-13', 'Espanha', 1, 'Guarda-Redes'), 
 (110, 'Pedro Porro', '1999-09-13', 'Espanha', 2, 'Defesa'), 
 (111, 'Sebastián Coates', '1990-10-07', 'Uruguai', 3, 'Defesa'), 
 (112, 'Zouhair Feddal', '1989-12-23', 'Marrocos', 4, 'Defesa'), 
 (113, 'Nuno Mendes', '2002-06-19', 'Portugal', 5, 'Defesa'), 
-(114, 'João Palhinha', '1995-07-09’, 'Portugal', 6, 'Médio'), 
+(114, 'João Palhinha', '1995-07-09', 'Portugal', 6, 'Médio'), 
 (115, 'João Mário', '1993-01-19', 'Portugal', 7, 'Médio'), 
 (116, 'Matheus Nunes', '1998-08-27', 'Brasil', 8, 'Médio'), 
 (117, 'Daniel Bragança', '1999-05-27', 'Portugal', 9, 'Médio'), 
@@ -145,12 +145,12 @@ VALUES
 (126, 'Jovane Cabral', '1998-06-14', 'Cabo Verde', 18, 'Avançado'), 
 
 --Club Atlético de Madrid
-(127, 'Ivo Grbic', '1996-01-18’, 'Croácia', 1, 'Guarda-Redes'), 
+(127, 'Ivo Grbic', '1996-01-18', 'Croácia', 1, 'Guarda-Redes'), 
 (128, 'Renan Lodi', '1998-04-08', 'Brasil', 2, 'Defesa'), 
 (129, 'José Gimenez', '1995-01-10', 'Uruguai', 3, 'Defesa'), 
 (130, 'Stefan Savic', '1991-01-08', 'Montenegro', 4, 'Defesa'), 
 (131, 'Kieran Trippier', '1990-09-19', 'Inglaterra', 5, 'Defesa'), 
-(132, 'Koke', '1992-01-08’, 'Espanha', 6, 'Médio'), 
+(132, 'Koke', '1992-01-08', 'Espanha', 6, 'Médio'), 
 (133, 'Saul Ñiguez', '1994-11-21', 'Espanha', 7, 'Médio'), 
 (134, 'Marcos Llorente', '1995-01-30', 'Espanha', 8, 'Médio'), 
 (135, 'Lucas Torreira', '1996-02-11', 'Uruguai', 9, 'Médio'), 
@@ -165,12 +165,12 @@ VALUES
 (144, 'Ferreira-Carrasco', '1993-09-04', 'Bélgica', 18, 'Avançado'), 
 
 --Real Madrid CF
-(145, 'Thibaut Courtois', '1992-05-11’, 'Bélgica', 1, 'Guarda-Redes'), 
+(145, 'Thibaut Courtois', '1992-05-11', 'Bélgica', 1, 'Guarda-Redes'), 
 (146, 'Dani Carvajal', '1992-01-11', 'Espanha', 2, 'Defesa'), 
 (147, 'Sergio Ramos', '1986-03-30', 'Espanha', 3, 'Defesa'), 
 (148, 'Raphael Varane', '1995-06-08', 'França', 4, 'Defesa'), 
 (149, 'Ferland Mendy', '1995-06-08', 'França', 5, 'Defesa'), 
-(150, 'Toni Kroos', '1990-01-04’, 'Alemanha', 6, 'Médio'), 
+(150, 'Toni Kroos', '1990-01-04', 'Alemanha', 6, 'Médio'), 
 (151, 'Casemiro', '1992-02-23', 'Brasil', 7, 'Médio'), 
 (152, 'Luka Modric', '1985-09-09', 'Croácia', 8, 'Médio'), 
 (153, 'Fede Valverde', '1999-05-27', 'Uruguai', 9, 'Médio'), 
@@ -185,12 +185,12 @@ VALUES
 (162, 'Vinicíus Júnior', '2000-07-12', 'Brasil', 18, 'Avançado'), 
 
 --FC Barcelona
-(163, 'ter Stegen', '1992-04-30’, 'Alemanha', 1, 'Guarda-Redes'), 
+(163, 'ter Stegen', '1992-04-30', 'Alemanha', 1, 'Guarda-Redes'), 
 (164, 'Sergiño Dest', '2000-11-03', 'Estados Unidos', 2, 'Defesa'), 
 (165, 'Gerard Piqué', '1987-02-02', 'Espanha', 3, 'Defesa'), 
 (166, 'Samuel Umtiti', '1993-11-14', 'França', 4, 'Defesa'), 
 (167, 'Jordi Alba', '1989-03-21', 'Espanha', 5, 'Defesa'), 
-(168, 'Sergio Busquets', '1988-07-16’, 'Espanha', 6, 'Médio'), 
+(168, 'Sergio Busquets', '1988-07-16', 'Espanha', 6, 'Médio'), 
 (169, 'Philippe Coutinho', '1992-06-12', 'Brasil', 7, 'Médio'), 
 (170, 'Frenkie de Jong', '1997-05-12', 'Países Baixos', 8, 'Médio'), 
 (171, 'Riqui Puig', '1999-08-13', 'Espanha', 9, 'Médio'), 
@@ -205,12 +205,12 @@ VALUES
 (180, 'Francisco Trincão', '1999-12-29', 'Portugal', 18, 'Avançado'), 
 
 --FC Internazionale Milano
-(181, 'Samir Handanovic', '1984-07-14’, 'Eslovénia', 1, 'Guarda-Redes'), 
+(181, 'Samir Handanovic', '1984-07-14', 'Eslovénia', 1, 'Guarda-Redes'), 
 (182, 'Achraf Hakimi', '1998-11-04', 'Marrocos', 2, 'Defesa'), 
 (183, 'Stefan de Vrij', '1992-02-05', 'Países Baixos', 3, 'Defesa'), 
 (184, 'Milan Skriniar', '1995-02-11', 'Eslováquia', 4, 'Defesa'), 
 (185, 'Alessandro Bastoni', '1999-04-13', 'Itália', 5, 'Defesa'), 
-(186, 'Stefano Sensi', '1995-08-05’, 'Itália', 6, 'Médio'), 
+(186, 'Stefano Sensi', '1995-08-05', 'Itália', 6, 'Médio'), 
 (187, 'Christian Eriksen', '1992-02-14', 'Dinamarca', 7, 'Médio'), 
 (188, 'Marcelo Brozovic', '1992-11-16', 'Croácia', 8, 'Médio'), 
 (189, 'Arturo Vidal', '1987-05-22', 'Chile', 9, 'Médio'), 
@@ -225,12 +225,12 @@ VALUES
 (198, 'Ivan Perisic', '1989-02-02', 'Croácia', 18, 'Avançado'), 
 
 --AC Milan
-(199, 'Gianluigi Donnarumma', '1999-02-25’, 'Itália', 1, 'Guarda-Redes'), 
+(199, 'Gianluigi Donnarumma', '1999-02-25', 'Itália', 1, 'Guarda-Redes'), 
 (200, 'Alessio Romagnoli', '1995-01-12', 'Itália', 2, 'Defesa'), 
 (201, 'Simon Kjaer', '1989-04-26', 'Dinamarca', 3, 'Defesa'), 
 (202, 'Theo Hernández', '1997-10-06', 'França', 4, 'Defesa'), 
 (203, 'Diogo Dalot', '1999-03-18', 'Portugal', 5, 'Defesa'), 
-(204, 'Franck Kessié', '1996-12-19’, 'Costa do Marfim', 6, 'Médio'), 
+(204, 'Franck Kessié', '1996-12-19', 'Costa do Marfim', 6, 'Médio'), 
 (205, 'Hakan Calhanoglu', '1994-02-08', 'Turquia', 7, 'Médio'), 
 (206, 'Brahim Diaz', '1999-08-03', 'Espanha', 8, 'Médio'), 
 (207, 'Sandro Tonali', '2000-05-08', 'Itália', 9, 'Médio'), 
@@ -245,12 +245,12 @@ VALUES
 (216, 'Ante Rebic', '1993-09-21', 'Croácia', 18, 'Avançado'), 
 
 --Juventus FC
-(217, 'Wojciech Szczesny', '1990-04-18’, 'Polónia', 1, 'Guarda-Redes'), 
+(217, 'Wojciech Szczesny', '1990-04-18', 'Polónia', 1, 'Guarda-Redes'), 
 (218, 'Matthijs de Ligt', '1999-08-12', 'Países Baixos', 2, 'Defesa'), 
-(219, 'Leonardo Bonucci', '1987-05-01, 'Itália', 3, 'Defesa'), 
+(219, 'Leonardo Bonucci', '1987-05-01', 'Itália', 3, 'Defesa'), 
 (220, 'Giorgio Chiellini', '1984-08-14', 'Itália', 4, 'Defesa'), 
 (221, 'Juan Cuadrado', '1988-05-26', 'Colômbia', 5, 'Defesa'), 
-(222, 'Arthur', '1996-08-12’, 'Brasil', 6, 'Médio'), 
+(222, 'Arthur', '1996-08-12', 'Brasil', 6, 'Médio'), 
 (223, 'Rodrigo Bentancur', '1997-06-25', 'Uruguai', 7, 'Médio'), 
 (224, 'Adrien Rabiot', '1995-04-03', 'França', 8, 'Médio'), 
 (225, 'Weston McKennie', '1998-08-28', 'Estados Unidos', 9, 'Médio'), 
@@ -265,12 +265,12 @@ VALUES
 (234, 'Álvaro Morata', '1992-10-23', 'Espanha', 18, 'Avançado'), 
 
 --Olympique de Marselha
-(235, 'Steve Mandanda', '1985-03-28’, 'França', 1, 'Guarda-Redes'), 
+(235, 'Steve Mandanda', '1985-03-28', 'França', 1, 'Guarda-Redes'), 
 (236, 'Duje Caleta-Car', '1996-09-17', 'Croácia', 2, 'Defesa'), 
-(237, 'Álvaro González', '1990-01-08, 'Espanha', 3, 'Defesa'), 
+(237, 'Álvaro González', '1990-01-08', 'Espanha', 3, 'Defesa'), 
 (238, 'Jordan Amavi', '1994-03-09', 'França', 4, 'Defesa'), 
 (239, 'Hiroki Sakai', '1990-04-12', 'Japão', 5, 'Defesa'), 
-(240, 'Valentin Rongier', '1994-12-07’, 'França', 6, 'Médio'), 
+(240, 'Valentin Rongier', '1994-12-07', 'França', 6, 'Médio'), 
 (241, 'Olivier Ntcham', '1996-02-09', 'França', 7, 'Médio'), 
 (242, 'Pape Gueye', '1999-01-24', 'França', 8, 'Médio'), 
 (243, 'Boubacar Kamara', '1999-11-23', 'França', 9, 'Médio'), 
@@ -285,12 +285,12 @@ VALUES
 (252, 'Valère Germain', '1990-10-23', 'França', 18, 'Avançado'), 
 
 --FC Bayern de Munique
-(253, 'Manuel Neuer', '1986-03-27’, 'Alemanha', 1, 'Guarda-Redes'), 
+(253, 'Manuel Neuer', '1986-03-27', 'Alemanha', 1, 'Guarda-Redes'), 
 (254, 'David Alaba', '1992-06-24', 'Áustria', 2, 'Defesa'), 
-(255, 'Niklas Sule', '1995-09-03, 'Alemanha', 3, 'Defesa'), 
+(255, 'Niklas Sule', '1995-09-03', 'Alemanha', 3, 'Defesa'), 
 (256, 'Jérôme Boateng', '1988-09-03', 'Alemanha', 4, 'Defesa'), 
 (257, 'Alphonso Davies', '2000-11-02', 'Canadá', 5, 'Defesa'), 
-(258, 'Joshua Kimmich', '1995-02-08’, 'Alemanha', 6, 'Médio'), 
+(258, 'Joshua Kimmich', '1995-02-08', 'Alemanha', 6, 'Médio'), 
 (259, 'Leon Goretzka', '1995-02-06', 'Alemanha', 7, 'Médio'), 
 (260, 'Kingsley Coman', '1996-06-13', 'França', 8, 'Médio'), 
 (261, 'Serge Gnabry', '1995-07-14', 'Alemanha', 9, 'Médio'), 
@@ -305,12 +305,12 @@ VALUES
 (270, 'Eric Maxim Choupo-Moting', '1989-03-23', 'Camarões', 18, 'Avançado'), 
 
 --Borussia Dortmund
-(271, 'Roman Burki', '1990-11-14’, 'Suiça', 1, 'Guarda-Redes'), 
+(271, 'Roman Burki', '1990-11-14', 'Suiça', 1, 'Guarda-Redes'), 
 (272, 'Manuel Akanji', '1995-07-19', 'Suiça', 2, 'Defesa'), 
-(273, 'Raphael Guerreiro', '1993-12-22, 'Portugal', 3, 'Defesa'), 
+(273, 'Raphael Guerreiro', '1993-12-22', 'Portugal', 3, 'Defesa'), 
 (274, 'Mats Hummels', '1988-12-16', 'Alemanha', 4, 'Defesa'), 
 (275, 'Dan-Axel Zagadou', '1999-06-03', 'França', 5, 'Defesa'), 
-(276, 'Axel Witsel', '1989-01-12’, 'Bélgica', 6, 'Médio'), 
+(276, 'Axel Witsel', '1989-01-12', 'Bélgica', 6, 'Médio'), 
 (277, 'Jude Bellingham', '2003-06-29', 'Inglaterra', 7, 'Médio'), 
 (278, 'Mahmoud Dahoud', '1996-01-01', 'Alemanha', 8, 'Médio'), 
 (279, 'Marco Reus', '1989-05-13', 'Alemanha', 9, 'Médio'), 
@@ -325,12 +325,12 @@ VALUES
 (288, 'Thorgan Hazard', '1993-03-29', 'Bélgica', 18, 'Avançado'), 
 
 --Chelsea FC
-(289, 'Edouard Mendy', '1992-03-01’, 'Senegal', 1, 'Guarda-Redes'), 
+(289, 'Edouard Mendy', '1992-03-01', 'Senegal', 1, 'Guarda-Redes'), 
 (290, 'Kurt Zouma', '1994-10-27', 'França', 2, 'Defesa'), 
-(291, 'Antonio Rudiger', '1993-03-03, 'Alemanha', 3, 'Defesa'), 
+(291, 'Antonio Rudiger', '1993-03-03', 'Alemanha', 3, 'Defesa'), 
 (292, 'Thiago Silva', '1984-09-22', 'Brasil', 4, 'Defesa'), 
 (293, 'César Azpilicueta', '1989-08-28', 'Espanha', 5, 'Defesa'), 
-(294, 'N’Golo Kanté', '1991-03-29’, 'França', 6, 'Médio'), 
+(294, 'N’Golo Kanté', '1991-03-29', 'França', 6, 'Médio'), 
 (295, 'Jorginho', '1991-12-20', 'Itália', 7, 'Médio'), 
 (296, 'Mateo Kovacic', '1994-05-06', 'Croácia', 8, 'Médio'), 
 (297, 'Mason Mount', '1999-01-10', 'Inglaterra', 9, 'Médio'), 
@@ -345,12 +345,12 @@ VALUES
 (306, 'Christian Pulisic', '1998-09-18', 'Estados Unidos', 18, 'Avançado'), 
 
 --FC Liverpool
-(307, 'Alisson', '1992-10-02’, 'Brasil', 1, 'Guarda-Redes'), 
+(307, 'Alisson', '1992-10-02', 'Brasil', 1, 'Guarda-Redes'), 
 (308, 'Virgil van Dijk', '1991-07-08', 'Países Baixos', 2, 'Defesa'), 
-(309, 'Joe Gomez', '1997-05-23, 'Inglaterra', 3, 'Defesa'), 
+(309, 'Joe Gomez', '1997-05-23', 'Inglaterra', 3, 'Defesa'), 
 (310, 'Trent Alexander-Arnold', '1998-10-07', 'Inglaterra', 4, 'Defesa'), 
 (311, ' Andrew Robertson', '1994-03-11', 'Escócia', 5, 'Defesa'), 
-(312, 'Fabinho', '1993-10-23, 'Brasil', 6, 'Médio'), 
+(312, 'Fabinho', '1993-10-23', 'Brasil', 6, 'Médio'), 
 (313, 'Thiago Alcântara', '1991-04-11', 'Espanha', 7, 'Médio'), 
 (314, 'Naby Keita', '1995-02-10', 'Guiné', 8, 'Médio'), 
 (315, 'Sadio Mané', '1992-04-10', 'Senegal', 9, 'Médio'), 
@@ -365,7 +365,7 @@ VALUES
 (324, 'Divock Origi', '1995-04-18', 'Bélgica', 18, 'Avançado'), 
 
 --Manchester United FC
-(325, 'David de Gea', '1990-11-07’, 'Espanha', 1, 'Guarda-Redes'), 
+(325, 'David de Gea', '1990-11-07', 'Espanha', 1, 'Guarda-Redes'), 
 (326, 'Harry Maguire', '1993-03-05', 'Inglaterra', 2, 'Defesa'), 
 (327, 'Victor Lindelof', '1994-07-17', 'Suécia', 3, 'Defesa'), 
 (328, 'Luke Shaw', '1995-07-12', 'Inglaterra', 4, 'Defesa'), 
@@ -385,7 +385,7 @@ VALUES
 (342, 'Anthony Martial', '1995-12-05', 'França', 18, 'Avançado'), 
 
 --AFC Ajax
-(343, 'André Onana', '1996-04-02’, 'Camarões', 1, 'Guarda-Redes'), 
+(343, 'André Onana', '1996-04-02', 'Camarões', 1, 'Guarda-Redes'), 
 (344, 'Lisandro Martinez', '1998-01-18', 'Argentina', 2, 'Defesa'), 
 (345, 'Daley Blind', '1990-03-09', 'Países Baixos', 3, 'Defesa'), 
 (346, 'Nicolás Tagliafico', '1992-08-31', 'Argentina', 4, 'Defesa'), 
@@ -405,7 +405,7 @@ VALUES
 (360, 'Oussama Idrissi', '1996-02-26', 'Marrocos', 18, 'Avançado') 
 
 
-INSERT INTO Team (name, stadium_id, manager, points) 
+INSERT INTO Team ([name], stadium_id, manager, points) 
 Values 
 ('GD Chaves', 1, 'Carlos Reis', 0),
 ('FC Arouca', 2, 'Armando Evangelista', 0),
@@ -429,7 +429,7 @@ Values
 ('AFC Ajax', 20, 'Erik ten Hag', 0)
 
 
-INSERT INTO Stadium (name, street_name, number, city, country)
+INSERT INTO Stadium ([name], street_name, number, city, country)
 VALUES
 ('Estádio Municipal Eng. Manuel Branco Teixeira', 'Avenida do Estádio, 5400', 1, 'Chaves', 'Portugal'),
 ('Estádio Municipal de Arouca', ' Estádio Municipal de Arouca, 4540', 2, 'Arouca', 'Portugal'),
@@ -447,17 +447,37 @@ VALUES
 ('Stade Vélodrome', 'Boulevard Michelet, 13008', 3, 'Marselha', 'França'),
 ('Allianz Arena', ' Werner-Heisenberg-Allee, 80939 ', 25, 'Munique', 'Alemanha'),
 ('Signal Iduna Park', 'Strobelallee, 44139', 50, 'Dortmund', 'Alemanha'),
-('Stamford Bridge', ' Fulham Rd, SW6 1HS ', 1, 'Londres, 'Inglaterra'),
+('Stamford Bridge', ' Fulham Rd, SW6 1HS ', 1, 'Londres', 'Inglaterra'),
 ('Anfield', 'Anfield Rd, L4 0TH', 4, 'Liverpool', 'Inglaterra'),
 ('Old Trafford', 'Sir Matt Busby Way, M16 0RA', 16, 'Manchester', 'Inglaterra'),
 ('Johan Cruijff Arena', 'Johan Cruijff Boulevard, 1100', 1, 'Amesterdão', 'Países Baixos')
 
-INSERT INTO Fixture 
-	(number)
+INSERT INTO Fixture (number)
 VALUES
-	(1)
+	(1),
+	(2),
+	(3),
+	(4),
+	(5),
+	(6),
+	(7),
+	(8),
+	(9),
+	(10),
+	(11),
+	(12),
+	(13),
+	(14),
+	(15)
 
 
+INSERT INTO [Match] (id, stadium_id, fixture_id, host_team_id, away_team_id, [date], [time], disallowed goals, half_time_result, full_time_result, [state])
+VALUES
+(1, 1, 1, 2, '2021-01-01', '10:00:00', 0, '0-0', '2-2', 'Terminado'),
+(2, 1, 3, 4, '2021-01-01', '10:00:00', 0, '0-1', '1-2', 'Terminado')
 
 
-
+INSERT INTO Match_event (id, event_type, player_id, match_id, [minutes], part)
+VALUES
+(1, 10, 1, '40:00' 1),
+(4, 8, 1, '44:00' 1)

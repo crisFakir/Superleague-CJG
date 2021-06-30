@@ -13,13 +13,13 @@ public class ConnectionFactory {
 
 
 
-        public static Connection getConnection() {
+      public static Connection getConnection() {
 
             try {
-                Properties prop = getProperties();
+                //Properties prop = getProperties();
 
-                final String url = "jdbc:sqlserver://localhost;databaseName=SuperLeague";
-                final String user = "SA";
+                final String url = "jdbc:sqlserver://localhost:1433;databaseName=SuperLeague;integratedSecurity=true";
+                final String user = "";
                 final String password = "";
 
                 System.out.println("Connection Successful");
@@ -27,7 +27,7 @@ public class ConnectionFactory {
                 return DriverManager.getConnection(url, user, password);
 
 
-            } catch (SQLException | IOException e) {
+            } catch (SQLException e) {
 
                 System.out.println("Error - Connection Failed");
                 throw new RuntimeException(e);
@@ -35,7 +35,7 @@ public class ConnectionFactory {
 
         }
 
-        private static Properties getProperties() throws IOException {
+    private static Properties getProperties() throws IOException {
             Properties prop = new Properties();
 
             String path = "/connection.properties";

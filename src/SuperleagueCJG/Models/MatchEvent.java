@@ -1,4 +1,4 @@
-package SuperleagueCJG;
+package SuperleagueCJG.Models;
 
 /**
  * @author CJG

@@ -1,5 +1,6 @@
 package SuperleagueCJG.Controllers;
 
+public class TeamsController {
 
-public class MainPageController {
+
 }
