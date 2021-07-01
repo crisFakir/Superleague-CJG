@@ -1,5 +1,6 @@
 package SuperleagueCJG.Controllers.Players;
 
+import SuperleagueCJG.Models.Team;
 import com.jfoenix.controls.JFXButton;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
@@ -25,7 +26,7 @@ public class PlayersController {
     private JFXButton createPlayerBtn;
 
     @FXML
-    private JFXButton deletePlayerBtn;
+    private JFXButton returnToTeamsBtn;
 
     @FXML
     private TableView<?> teamsTable;
@@ -48,19 +49,40 @@ public class PlayersController {
     @FXML
     private TableColumn<?, ?> playerPosition;
 
+    private Team selectedPlayer;
+
     @FXML
-    void deletePlayer(ActionEvent event) {
+    void returnToTeams(javafx.event.ActionEvent event) throws IOException {
+
+        Parent teams_controller_parent = FXMLLoader.load(getClass().getResource("/SuperleagueCJG/Views/Teams/Teams.fxml"));
+        Scene teams_controller_scene = new Scene(teams_controller_parent);
+        Stage app_stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+        app_stage.setScene(teams_controller_scene);
+        app_stage.show();
 
     }
 
     @FXML
-    void goToCreatePlayer(ActionEvent event) {
+    void goToCreatePlayer(javafx.event.ActionEvent event) throws IOException {
+
+        Parent createPlayer_controller_parent = FXMLLoader.load(getClass().getResource("/SuperleagueCJG/Views/Players/CreatePlayer.fxml"));
+        Scene createPlayer_controller_scene = new Scene(createPlayer_controller_parent);
+        Stage app_stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+        app_stage.setScene(createPlayer_controller_scene);
+        app_stage.show();
 
     }
 
     @FXML
-    void goToEditPlayer(ActionEvent event) {
+    void goToEditPlayer(javafx.event.ActionEvent event) throws IOException {
 
+        if (selectedPlayer != null) {
+            Parent createPlayer_controller_parent = FXMLLoader.load(getClass().getResource("/SuperleagueCJG/Views/Players/EditPlayer.fxml"));
+            Scene createPlayer_controller_scene = new Scene(createPlayer_controller_parent);
+            Stage app_stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+            app_stage.setScene(createPlayer_controller_scene);
+            app_stage.show();
+        }
     }
 
     @FXML

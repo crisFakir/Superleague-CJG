@@ -26,7 +26,7 @@
                   <Font name="ROGFonts-Regular" size="16.0" />
                </font>
             </JFXButton>
-            <JFXButton fx:id="deletePlayerBtn" layoutX="450.0" minHeight="40.0" onAction="#deletePlayer" prefWidth="150.0" styleClass="buttonBackground" stylesheets="@../../CSS/ButtonBackground.css" text="Delete" textFill="WHITE">
+            <JFXButton fx:id="returnToTeamsBtn" layoutX="450.0" minHeight="40.0" onAction="#returnToTeams" prefWidth="150.0" styleClass="buttonBackground" stylesheets="@../../CSS/ButtonBackground.css" text="Return" textFill="WHITE">
                <font>
                   <Font name="ROGFonts-Regular" size="16.0" />
                </font>
@@ -46,7 +46,7 @@
                   <TableColumn fx:id="playerBirthDate" prefWidth="122.39994812011719" text="Birth Date" />
                   <TableColumn fx:id="playerCountry" prefWidth="102.39996337890625" text="Country" />
                   <TableColumn fx:id="playerNumber" prefWidth="88.0" text="Number" />
-                  <TableColumn fx:id="playerPosition" prefWidth="79.199951171875" text="Pos" />
+                  <TableColumn fx:id="playerPosition" prefWidth="74.39999999999998" text="Pos" />
               </columns>
             </TableView>
          </children></AnchorPane>
