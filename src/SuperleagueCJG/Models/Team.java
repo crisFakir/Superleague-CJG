@@ -17,11 +17,7 @@ public class Team {
      */
     private String name;
 
-    /**
-     * Plantel da Equipa
-     */
 
-    private ArrayList<Player> squad;
 
     /**
      * Estádio da Equipa
@@ -55,18 +51,20 @@ public class Team {
      * Método que permite criar uma Equipa
      *
      * @param name Nome da Equipa
-     * @param squad Plantel da Equipa
      * @param stadium Estádio da Equipa
      * @param manager Treinador da Equipa
      * @param points Posição da Equipa na Liga
      */
-    public Team ( String name, ArrayList<Player> squad, Stadium stadium, String manager, int points){
+
+    public Team ( String name, Stadium stadium, String manager, int points){
+
+
         this.setName(name);
-        this.setSquad(squad);
         this.setStadium(stadium);
         this.setManager(manager);
         this.setPoints(points);
     }
+
 
 
 
@@ -87,21 +85,7 @@ public class Team {
         this.name = name;
     }
 
-    /**
-     * Método que permite obter o Plantel da Equipa
-     * @return Retorna o Plantel da Equipa
-     */
-    public ArrayList<Player>  getSquad() {
-        return squad;
-    }
 
-    /**
-     * Método que permite definor o Plantel da Equipa
-     * @param squad Plantel da Equipa
-     */
-    public void setSquad(ArrayList<Player>  squad) {
-        this.squad = squad;
-    }
 
     /**
      * Método que permite obter o Nome do Estádio

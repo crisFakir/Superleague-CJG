@@ -72,7 +72,6 @@ public class Match {
     /**
      *
      * Método que permite criar uma Partida
-     *
      * @param date Data da Partida
      * @param time Hora da Partida
      * @param stadium Estádio da Partida
@@ -85,6 +84,7 @@ public class Match {
      * @param state Estado da Partida
      * @param events Eventos da Partida
      */
+
     public Match(String date, String time, Stadium stadium, Team hostTeam, Team awayTeam, int substitutions, int disallowedGoals,
                  String halfTimeResult, String fullTimeResult, String state, List<MatchEvent> events) {
         this.date = date;
@@ -99,6 +99,7 @@ public class Match {
         this.state = state;
         this.events = events;
     }
+
 
     /**
      * Método que permite obter a Data da Partida
@@ -270,9 +271,9 @@ public class Match {
 
     /**
      * Método que permite definir os Eventos da Partida
-     * @param List<MatchEvent> Eventos da Partida
+     * @param events  Eventos da Partida
      */
-    public void setEvents(List<MatchEvent>) {
+    public void setEvents(List<MatchEvent> events) {
         this.events = events;
     }
 }

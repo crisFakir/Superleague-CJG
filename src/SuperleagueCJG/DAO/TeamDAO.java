@@ -1,8 +1,11 @@
 package SuperleagueCJG.DAO;
 
+
 import SuperleagueCJG.Database.ConnectionFactory;
+import SuperleagueCJG.Models.Player;
+import SuperleagueCJG.Models.Stadium;
 import SuperleagueCJG.Models.Team;
-import SuperleagueCJG.Team;
+
 
 import java.sql.*;
 import java.util.ArrayList;
@@ -10,11 +13,12 @@ import java.util.List;
 
 public class TeamDAO {
 
+
     public void insert(Team team, int stadiumId) throws SQLException {
 
         Connection conn = ConnectionFactory.getConnection();
 
-        String query = "INSERT INTO Team VALUES ( ?, ?, ?, ?)";
+        String query = "INSERT INTO Team (stadium_id, name, manager, points) VALUES ( ?, ?, ?, ?)";
 
 
 
@@ -23,8 +27,8 @@ public class TeamDAO {
 
             stmt.setInt(1,stadiumId);
             stmt.setString(2, team.getName());
-            stmt.setString(3, team.getManager();
-            stmt.setString(4, team.getPoints();
+            stmt.setString(3, team.getManager());
+            stmt.setInt(4, team.getPoints());
 
             stmt.execute();
 
@@ -32,9 +36,38 @@ public class TeamDAO {
         conn.close();
     }
 
+    public Team read(int teamId) throws SQLException {
+
+        Connection conn = ConnectionFactory.getConnection();
+
+        String query = "SELECT  * FROM Team WHERE id = " + teamId + ";";
+
+        Statement  stmt = conn.createStatement();
+        Team team = new Team();
 
 
-    public List<Team> read() throws SQLException {
+        ResultSet result = stmt.executeQuery(query);
+
+        while (result.next()){
+            Stadium stadium = new Stadium();
+            team.setStadium(stadium);
+            team.setName(result.getString("name"));
+            team.setManager(result.getString("manager"));
+            team.setPoints(result.getInt("points"));
+
+        }
+
+
+
+
+        stmt.close();
+        conn.close();
+
+        return team;
+
+    }
+
+    public List<Team> readAll() throws SQLException {
 
         Connection conn = ConnectionFactory.getConnection();
 
@@ -51,14 +84,12 @@ public class TeamDAO {
         ResultSet result = stmt.executeQuery(query);
 
         while (result.next()) {
-
+            Stadium stadium = new Stadium();
             teams.add(new Team(
-                    result.getInt("id"),
                     result.getString("name"),
-                    result.getString("squad"),
-                    result.getString("stadium") ,
-                    result.getString("manager")
-                    result.getString("league_position.")
+                    stadium,
+                    result.getString("manager"),
+                    result.getInt("points")
             ));
 
 
@@ -71,10 +102,59 @@ public class TeamDAO {
 
     }
 
-    public void filter()  {
+    public List<Team> filterByName(String search) throws SQLException {
+            if (search.length() == 0) {
+                return readAll();
+            } else {
+                Connection conn = ConnectionFactory.getConnection();
+                Statement stmt = conn.createStatement();
+                List<Team> teams = new ArrayList();
 
-    }
+                String query = "SELECT * FROM Team WHERE Team.name LIKE " + "'" + search + "%'";
 
-    public void update()  {
-    }
+                ResultSet result = stmt.executeQuery(query);
+
+                while (result.next()) {
+                    Stadium stadium = new Stadium();
+                    teams.add(new Team(
+                            result.getString("name"),
+                            stadium,
+                            result.getString("manager"),
+                            result.getInt("points")
+                    ));
+
+
+                }
+
+                stmt.close();
+                conn.close();
+
+                return teams;
+            }
+
+
+        }
+
+
+    public void update(int teamId, Team team, int stadiumId) throws SQLException {
+            Connection conn = ConnectionFactory.getConnection();
+
+            String query = "UPDATE  Team SET (stadium_id=?, name=?, manager=?, points=?) VALUES( ?, ?, ?, ?)  WHERE id=?;";
+
+            PreparedStatement stmt = conn.prepareStatement(query);
+
+            stmt.setInt(1, stadiumId);
+            stmt.setString(2, team.getName());
+            stmt.setString(3, team.getManager());
+            stmt.setInt(4, team.getPoints());
+            stmt.setInt(6,teamId);
+
+            stmt.execute();
+
+            conn.close();
+
+        }
+
+
+
 }

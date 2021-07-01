@@ -1,5 +1,8 @@
 package SuperleagueCJG.DAO;
 
+
+import SuperleagueCJG.Database.ConnectionFactory;
+
 import SuperleagueCJG.Models.Stadium;
 
 import java.sql.*;
@@ -13,33 +16,52 @@ public class StadiumDAO {
 
         Connection conn = ConnectionFactory.getConnection();
 
-        String query = "INSERT INTO Stadium VALUES ( ?, ?, ?, ?, ?, ?, ?)";
+        String query = "INSERT INTO Stadium (name, street_name, number, postal_code, city, country)   VALUES ( ?, ?, ?, ?, ?, ?);";
 
 
+        PreparedStatement stmt = conn.prepareStatement(query);
 
-        ArrayList<Stadium> stadiums = client.getAddresses();
-
-        for (Stadium stadium: stadiums) {
-            PreparedStatement stmt = conn.prepareStatement(query);
-
-            stmt.setInt(1, stadium.getId() );
-            stmt.setString(2, stadium.getName());
-            stmt.setString(3, stadium.getStreetName());
-            stmt.setInt(4, stadium.getNumber());
-            stmt.setString(5, stadium.getPostalCode());
-            stmt.setString(6, stadium.getCity() );
-            stmt.setString(7, stadium.getCountry());
+            stmt.setString(1, stadium.getName());
+            stmt.setString(2, stadium.getStreetName());
+            stmt.setInt(3, stadium.getNumber());
+            stmt.setString(4, stadium.getPostalCode());
+            stmt.setString(5, stadium.getCity() );
+            stmt.setString(6, stadium.getCountry());
 
             stmt.execute();
-        }
-
 
         conn.close();
     }
 
+    public Stadium read(int stadiumId) throws SQLException {
+
+        Connection conn = ConnectionFactory.getConnection();
+
+        String query = "SELECT  * FROM Stadium WHERE id = " + stadiumId + ";";
+
+        Statement  stmt = conn.createStatement();
+        Stadium stadium = new Stadium();
+
+        ResultSet result = stmt.executeQuery(query);
+
+        if(result.next()) {
+            stadium.setName(result.getString("name"));
+            stadium.setStreetName(result.getString("street_name"));
+            stadium.setNumber(result.getInt("number"));
+            stadium.setPostalCode(result.getString("postal_code"));
+            stadium.setCity(result.getString("city"));
+            stadium.setCountry(result.getString("country"));
+        }
 
 
-    public List<Stadium> read(String nif) throws SQLException {
+        stmt.close();
+        conn.close();
+
+        return stadium;
+
+    }
+
+    public List<Stadium> readAll() throws SQLException {
 
         Connection conn = ConnectionFactory.getConnection();
 
@@ -48,10 +70,7 @@ public class StadiumDAO {
 
 
 
-        String query = "SELECT  \n" +
-                "\t*\n" +
-                "FROM Client \n" +
-                " INNER JOIN Address ON Client.nif = Address.client_id WHERE Client.nif= " + "'" + nif + "';" ;
+        String query = "SELECT  * FROM Stadium;";
 
 
         ResultSet result = stmt.executeQuery(query);
@@ -59,7 +78,6 @@ public class StadiumDAO {
         while (result.next()) {
 
             stadiums.add(new Stadium(
-                    result.getInt("id"),
                     result.getString("name"),
                     result.getString("street_name"),
                     result.getInt("number"),
@@ -79,10 +97,60 @@ public class StadiumDAO {
 
     }
 
-    public void filter()  {
+    public List<Stadium> filter(String search) throws SQLException {
+        if (search.length() == 0) {
+            return readAll();
+        } else {
+            Connection conn = ConnectionFactory.getConnection();
+            Statement stmt = conn.createStatement();
+            List<Stadium> stadiums = new ArrayList();
+
+            String query = "SELECT * FROM Stadium WHERE Stadium.name LIKE " + "'" + search + "%'";
+
+            ResultSet result = stmt.executeQuery(query);
+
+            while (result.next()) {
+
+                stadiums.add(new Stadium(
+                        result.getString("name"),
+                        result.getString("street_name"),
+                        result.getInt("number"),
+                        result.getString("postal_code"),
+                        result.getString("city"),
+                        result.getString("country")
+
+                ));
+
+
+            }
+
+            stmt.close();
+            conn.close();
+
+            return stadiums;
+        }
+
 
     }
 
-    public void update()  {
+    public void update(int stadiumId, Stadium stadium) throws SQLException {
+        Connection conn = ConnectionFactory.getConnection();
+
+        String query = "UPDATE  Stadium SET name=?, street_name=?, number=?, postal_code=?, city=?, country=?  WHERE id=?;";
+
+        PreparedStatement stmt = conn.prepareStatement(query);
+
+        stmt.setString(1, stadium.getName());
+        stmt.setString(2, stadium.getStreetName());
+        stmt.setInt(3, stadium.getNumber());
+        stmt.setString(4, stadium.getPostalCode());
+        stmt.setString(5, stadium.getCity() );
+        stmt.setString(6, stadium.getCountry());
+        stmt.setInt(7, stadiumId);
+
+        stmt.execute();
+
+        conn.close();
+
     }
 }

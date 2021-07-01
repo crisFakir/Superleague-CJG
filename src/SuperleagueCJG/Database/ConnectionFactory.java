@@ -15,9 +15,9 @@ public class ConnectionFactory {
         try {
 
 
-            final String url = "jdbc:sqlserver://localhost:1433;databaseName=LP2";
+            final String url = "jdbc:sqlserver://localhost:1433;databaseName=SuperLeague";
             final String user = "sa";
-            final String password = "MSSQLSERVER_2002!";
+            final String password = "mssqlserver";
 
             System.out.println("Connection Successful");
 

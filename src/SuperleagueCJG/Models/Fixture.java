@@ -1,6 +1,5 @@
 package SuperleagueCJG.Models;
 
-import SuperleagueCJG.Models.Match;
 
 import java.util.List;
 

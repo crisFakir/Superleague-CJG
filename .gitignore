@@ -25,3 +25,8 @@ hs_err_pid*
 
 src/Libs
 .idea/workspace.xml
+
+src/SuperleagueCJG/Database/Test/ConnectionTest.java
+Superleague-CJG.iml
+
+out

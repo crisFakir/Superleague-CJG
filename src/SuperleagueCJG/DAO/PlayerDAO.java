@@ -1,5 +1,8 @@
 package SuperleagueCJG.DAO;
 
+
+import SuperleagueCJG.Database.ConnectionFactory;
+
 import SuperleagueCJG.Models.Player;
 
 import java.sql.*;
@@ -7,71 +10,92 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class PlayerDAO {
+
+
+
+
     public void insert(Player player) throws SQLException {
 
 
         Connection conn = ConnectionFactory.getConnection();
 
-        String query = "INSERT INTO Player VALUES ( ?, ?, ?, ?, ?, ?, ?, ?, ?)";
+        String query = "INSERT INTO Player " +
+                        "(name, date_of_birth, nationality, shirt_number, position) " +
+                        "VALUES ( ?, ?, ?, ? , ?)";
 
 
+        PreparedStatement stmt = conn.prepareStatement(query);
 
-        ArrayList<Player> addresses = client.getAddresses();
+            stmt.setString(1, player.getName());
+            stmt.setString(2, player.getDateOfBirth());
+            stmt.setString(3, player.getNationality());
+            stmt.setInt(4, player.getShirtNumber());
+            stmt.setString(5, player.getPosition() );
 
-        for (Player player: players) {
-            PreparedStatement stmt = conn.prepareStatement(query);
-
-            stmt.setInt(1, player.getId() );
-            stmt.setString(2, player.getName());
-            stmt.setString(3, player.getDateOfBirth());
-            stmt.setString(4, player.getNationality());
-            stmt.setInt(5, player.getShirtNumber());
-            stmt.setString(6, player.getPosition() );
-            stmt.setInt(7, player.getGames());
-            stmt.setInt(8, player.getCards());
-            stmt.setInt(9, player.getGoals());
 
             stmt.execute();
-        }
 
 
+        stmt.close();
         conn.close();
     }
 
+    public Player read(int playerId) throws SQLException {
+
+        Connection conn = ConnectionFactory.getConnection();
+
+        String query = "SELECT  * FROM Player WHERE id = " + playerId + ";";
+
+        Statement  stmt = conn.createStatement();
+        Player player = new Player();
 
 
-    public List<Player> read(String nif) throws SQLException {
+        ResultSet result = stmt.executeQuery(query);
+
+        while (result.next()){
+            player.setName(result.getString("name"));
+            player.setDateOfBirth(result.getString("date_of_birth"));
+            player.setNationality(result.getString("nationality"));
+            player.setShirtNumber(result.getInt("shirt_number"));
+            player.setPosition(result.getString("position"));
+
+        }
+
+
+
+
+        stmt.close();
+        conn.close();
+
+        return player;
+
+    }
+
+    public List<Player> readAll() throws SQLException {
 
         Connection conn = ConnectionFactory.getConnection();
 
         Statement stmt = conn.createStatement();
-        List<Player> addresses = new ArrayList();
+        List<Player> players = new ArrayList();
 
 
 
-        String query = "SELECT  \n" +
-                "\t*\n" +
-                "FROM Client \n" +
-                " INNER JOIN Address ON Client.nif = Address.client_id WHERE Client.nif= " + "'" + nif + "';" ;
+        String query = "SELECT  * FROM Player  ";
 
 
         ResultSet result = stmt.executeQuery(query);
 
         while (result.next()) {
-
-            addresses.add(new Player(
-                    result.getInt("id"),
+            players.add(new Player(
                     result.getString("name"),
                     result.getString("date_of_birth"),
                     result.getString("nationality") ,
                     result.getInt("shirt_number"),
                     result.getString("position"),
-                    result.getInt("games"),
-                    result.getInt("cards"),
-                    result.getInt("goals")
-
+                    0,
+                    0,
+                    0
             ));
-
 
         }
 
@@ -82,10 +106,61 @@ public class PlayerDAO {
 
     }
 
-    public void filter()  {
+    public List<Player> filterByName(String search) throws SQLException {
+        if (search.length() == 0) {
+            return readAll();
+        } else {
+            Connection conn = ConnectionFactory.getConnection();
+            Statement stmt = conn.createStatement();
+            List<Player> players = new ArrayList();
+
+            String query = "SELECT * FROM Player WHERE Player.name LIKE " + "'" + search + "%'";
+
+            ResultSet result = stmt.executeQuery(query);
+
+            while (result.next()) {
+
+                players.add(new Player(
+                        result.getString("name"),
+                        result.getString("date_of_birth"),
+                        result.getString("nationality") ,
+                        result.getInt("shirt_number"),
+                        result.getString("position"),
+                        0,
+                        0,
+                        0
+                ));
+
+
+            }
+
+            stmt.close();
+            conn.close();
+
+            return players;
+        }
+
 
     }
 
-    public void update()  {
+    public void update(int playerId, Player player) throws SQLException {
+        Connection conn = ConnectionFactory.getConnection();
+
+        String query = "UPDATE  PLayer SET name=?, date_of_birth=?, nationality=?, shirt_number=?, position=?  WHERE id=?;";
+
+        PreparedStatement stmt = conn.prepareStatement(query);
+
+        stmt.setString(1, player.getName());
+        stmt.setString(2, player.getDateOfBirth());
+        stmt.setString(3, player.getNationality());
+        stmt.setInt(4, player.getShirtNumber());
+        stmt.setString(5, player.getPosition() );
+        stmt.setInt(6, playerId );
+
+        stmt.execute();
+
+        conn.close();
+
     }
+
 }

@@ -1,4 +1,7 @@
+
 package SuperleagueCJG.Models;
+
+
 
 public class MatchEventType {
 
@@ -27,3 +30,4 @@ public class MatchEventType {
         this.name = name;
     }
 }
+
