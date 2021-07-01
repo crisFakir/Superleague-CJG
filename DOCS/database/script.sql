@@ -70,7 +70,6 @@ CREATE TABLE CallUp_Player (
                                    FOREIGN KEY (callUp_id) REFERENCES  CallUp(id) ON UPDATE CASCADE ON DELETE CASCADE,
                                CONSTRAINT FK_CallUp_Player_player_id
                                    FOREIGN KEY (player_id) REFERENCES Player(id) ON UPDATE CASCADE ON DELETE CASCADE,
-
 );
 
 
