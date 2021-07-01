@@ -1,5 +1,6 @@
 package SuperleagueCJG.Controllers.Teams;
 
+import SuperleagueCJG.Models.Team;
 import com.jfoenix.controls.JFXButton;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
@@ -15,64 +16,70 @@ import java.io.IOException;
 
 public class TeamsController {
 
-        @FXML
-        private JFXButton homeBtn;
+    @FXML
+    private JFXButton homeBtn;
 
-        @FXML
-        private JFXButton editTeamBtn;
+    @FXML
+    private JFXButton editTeamBtn;
 
-        @FXML
-        private JFXButton createTeamBtn;
+    @FXML
+    private JFXButton createTeamBtn;
 
-        @FXML
-        private JFXButton deleteTeamBtn;
+    @FXML
+    private JFXButton deleteTeamBtn;
 
-        @FXML
-        private TableView<?> teamsTable;
+    @FXML
+    private TableView<?> teamsTable;
 
-        @FXML
-        private TableColumn<?, ?> teamId;
+    @FXML
+    private TableColumn<?, ?> teamId;
 
-        @FXML
-        private TableColumn<?, ?> teamName;
+    @FXML
+    private TableColumn<?, ?> teamName;
 
-        @FXML
-        private TableColumn<?, ?> managerName;
+    @FXML
+    private TableColumn<?, ?> managerName;
 
-        @FXML
-        private TableColumn<?, ?> stadiumName;
+    @FXML
+    private TableColumn<?, ?> stadiumName;
 
-        @FXML
-        private JFXButton viewPlayersBtn;
+    @FXML
+    private JFXButton viewPlayersBtn;
 
-        @FXML
-        void deleteTeam(ActionEvent event) {
+    @FXML
+    private JFXButton viewStadiumsBtn;
 
-        }
+    private Team selectedTeam;
 
-        @FXML
-        void goToCreateTeam(ActionEvent event) {
+    @FXML
+    void deleteTeam(ActionEvent event) {
 
-        }
+    }
 
-        @FXML
-        void goToEditTeam(ActionEvent event) {
+    @FXML
+    void goToCreateTeam(ActionEvent event) {
 
-        }
+    }
 
-        @FXML
-        void goToHome(javafx.event.ActionEvent event) throws IOException {
+    @FXML
+    void goToEditTeam(ActionEvent event) {
 
-            Parent home_controller_parent = FXMLLoader.load(getClass().getResource("/SuperleagueCJG/Views/MainPage/MainPage.fxml"));
-            Scene home_controller_scene = new Scene(home_controller_parent);
-            Stage app_stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
-            app_stage.setScene(home_controller_scene);
-            app_stage.show();
-        }
+    }
 
-        @FXML
-        void goToViewPlayers(javafx.event.ActionEvent event) throws IOException {
+    @FXML
+    void goToHome(javafx.event.ActionEvent event) throws IOException {
 
+        Parent home_controller_parent = FXMLLoader.load(getClass().getResource("/SuperleagueCJG/Views/MainPage/MainPage.fxml"));
+        Scene home_controller_scene = new Scene(home_controller_parent);
+        Stage app_stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+        app_stage.setScene(home_controller_scene);
+        app_stage.show();
+    }
+
+    @FXML
+    void goToViewPlayers(javafx.event.ActionEvent event) throws IOException {
+
+        if (selectedTeam != null) {
             Parent players_controller_parent = FXMLLoader.load(getClass().getResource("/SuperleagueCJG/Views/Players/Players.fxml"));
             Scene players_controller_scene = new Scene(players_controller_parent);
             Stage app_stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
@@ -81,3 +88,19 @@ public class TeamsController {
         }
 
     }
+
+    @FXML
+    void goToViewStadiums(javafx.event.ActionEvent event) throws IOException {
+
+        if (selectedTeam != null) {
+            Parent stadiums_controller_parent = FXMLLoader.load(getClass().getResource("/SuperleagueCJG/Views/Stadiums/Stadiums.fxml"));
+            Scene stadiums_controller_scene = new Scene(stadiums_controller_parent);
+            Stage app_stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+            app_stage.setScene(stadiums_controller_scene);
+            app_stage.show();
+
+        }
+
+    }
+
+}

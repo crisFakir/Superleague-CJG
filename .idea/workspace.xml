@@ -2,20 +2,13 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="fce75ee9-13b9-4de8-9660-eb8612e6f64d" name="Default Changelist" comment="">
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/CSS/TableDecoration.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Players/PlayersController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Stadiums/StadiumsController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Standings/StandingsController.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DOCS/database/InsertToDB.sql" beforeDir="false" afterPath="$PROJECT_DIR$/DOCS/database/InsertToDB.sql" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DOCS/database/Script.sql" beforeDir="false" afterPath="$PROJECT_DIR$/DOCS/database/Script.sql" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/Controllers/Background.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/Views/MainPage/MainPage.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/Views/MainPage/MainPage.fxml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/Views/Teams/Teams.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/Views/Teams/Teams.fxml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Background.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/MainPage/Background.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/MainPage/MainPageController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/MainPage/MainPageController.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Teams/TeamsController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Teams/TeamsController.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Database/ConnectionFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Database/ConnectionFactory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Database/Test/ConnectionTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Database/Test/ConnectionTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Views/MainPage/MainPage.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Views/MainPage/MainPage.fxml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Views/Teams/Teams.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Views/Teams/Teams.fxml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -166,7 +159,7 @@
       <workItem from="1624123108729" duration="101000" />
       <workItem from="1624725893010" duration="3633000" />
       <workItem from="1625070559386" duration="2643000" />
-      <workItem from="1625080239064" duration="6848000" />
+      <workItem from="1625080239064" duration="12742000" />
     </task>
     <servers />
   </component>

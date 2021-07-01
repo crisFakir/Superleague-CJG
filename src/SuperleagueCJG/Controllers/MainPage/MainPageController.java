@@ -57,8 +57,13 @@ public class MainPageController {
     }
 
     @FXML
-    void goToStandings(ActionEvent event) {
+    void goToStandings(javafx.event.ActionEvent event) throws IOException {
 
+        Parent standings_controller_parent = FXMLLoader.load(getClass().getResource("/SuperleagueCJG/Views/Standings/Standings.fxml"));
+        Scene standings_controller_scene = new Scene(standings_controller_parent);
+        Stage app_stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+        app_stage.setScene(standings_controller_scene);
+        app_stage.show();
     }
 
     @FXML
