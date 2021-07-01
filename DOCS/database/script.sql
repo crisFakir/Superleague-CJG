@@ -212,4 +212,14 @@ CREATE TABLE MatchEvent (
 		part 			INT 				NOT NULL
 
 );
+<<<<<<< HEAD:DOCS/database/script.sql
 >>>>>>> feat-000-Gustavo
+=======
+
+
+CREATE VIEW vResults
+AS
+SELECT
+	Team.name AS 'Equipa da Casa',
+	
+>>>>>>> feat-003-Cristiano-Views3:DOCS/Script.sql

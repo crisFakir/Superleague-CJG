@@ -7,6 +7,7 @@
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
+<<<<<<< HEAD
     <orderEntry type="module-library" exported="">
       <library>
         <CLASSES>
@@ -88,5 +89,11 @@
         <SOURCES />
       </library>
     </orderEntry>
+=======
+    <orderEntry type="library" exported="" name="mssql-jdbc-9.2.1.jre15" level="project" />
+    <orderEntry type="library" exported="" name="lib" level="project" />
+    <orderEntry type="library" exported="" name="jfoenix-9.0.10" level="project" />
+    <orderEntry type="library" exported="" name="jdbcAuth" level="project" />
+>>>>>>> feat-003-Cristiano-Views3
   </component>
 </module>

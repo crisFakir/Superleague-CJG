@@ -1,0 +1,6 @@
+.buttonBackground{
+
+    -fx-background-color : linear-gradient(to left, #F20273, #0E9297);
+    /*-fx-background-color : linear-gradient(#F20273, #8A00FF, #0E9297);*/
+
+}

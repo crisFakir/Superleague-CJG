@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/16" xmlns:fx="http://javafx.com/fxml/1" fx:controller="SuperleagueCJG.Controllers.Players.EditPlayerController">
+   <top>
+      <AnchorPane prefHeight="40.0" prefWidth="600.0" style="-fx-background-color: #000000;" BorderPane.alignment="CENTER">
+         <children>
+            <JFXButton fx:id="homeBtn" onAction="#goToHome" prefHeight="40.0" prefWidth="200.0" styleClass="buttonBackground" stylesheets="@../../CSS/ButtonBackground.css" text="HOME" textFill="WHITE">
+               <font>
+                  <Font name="ROGFonts-Regular" size="16.0" />
+               </font>
+            </JFXButton>
+            <JFXButton fx:id="cancelBtn" layoutX="400.0" onAction="#returnToPlayers" prefHeight="40.0" prefWidth="200.0" styleClass="buttonBackground" stylesheets="@../../CSS/ButtonBackground.css" text="Cancel" textFill="WHITE">
+               <font>
+                  <Font name="ROGFonts-Regular" size="16.0" />
+               </font></JFXButton>
+            <JFXButton fx:id="savePlayerBtn" layoutX="200.0" onAction="#savePlayerToDB" prefHeight="40.0" prefWidth="200.0" styleClass="buttonBackground" stylesheets="@../../CSS/ButtonBackground.css" text="Save Player" textFill="WHITE">
+               <font>
+                  <Font name="ROGFonts-Regular" size="16.0" />
+               </font>
+            </JFXButton>
+         </children></AnchorPane>
+   </top>
+   <opaqueInsets>
+      <Insets />
+   </opaqueInsets>
+   <bottom>
+      <AnchorPane prefHeight="444.0" prefWidth="600.0" styleClass="bodybg" stylesheets="@../../Controllers/MainPage/Background.css" BorderPane.alignment="CENTER">
+         <children>
+            <TextField fx:id="nameTextField" layoutX="225.0" layoutY="60.0" prefHeight="25.0" prefWidth="300.0" promptText="Insert Name" />
+            <TextField fx:id="nationalityField" layoutX="225.0" layoutY="160.0" prefHeight="25.0" prefWidth="300.0" promptText="Insert Nationality" />
+            <TextField fx:id="shirtNumberField" layoutX="225.0" layoutY="210.0" prefHeight="25.0" prefWidth="300.0" promptText="Insert Shirt Number" />
+            <DatePicker fx:id="dateOfBirthPicker" layoutX="224.0" layoutY="110.0" prefHeight="25.0" prefWidth="300.0" promptText="Select Date of Birth" />
+            <Label fx:id="nameLabel" layoutX="147.0" layoutY="61.0" text="Name" textFill="WHITE">
+               <font>
+                  <Font name="ROGFonts-Regular" size="16.0" />
+               </font>
+            </Label>
+            <Label fx:id="dataOfBirthLabel" layoutX="49.0" layoutY="111.0" text="Date of Birth" textFill="WHITE">
+               <font>
+                  <Font name="ROGFonts-Regular" size="16.0" />
+               </font>
+            </Label>
+            <Label fx:id="NationalityLabel" layoutX="69.0" layoutY="161.0" text="Nationality" textFill="WHITE">
+               <font>
+                  <Font name="ROGFonts-Regular" size="16.0" />
+               </font>
+            </Label>
+            <Label layoutX="50.0" layoutY="211.0" text="Shirt Number" textFill="WHITE">
+               <font>
+                  <Font name="ROGFonts-Regular" size="16.0" />
+               </font>
+            </Label>
+            <Label layoutX="109.0" layoutY="263.0" text="Position" textFill="WHITE">
+               <font>
+                  <Font name="ROGFonts-Regular" size="16.0" />
+               </font>
+            </Label>
+            <ComboBox fx:id="choosePositionBox" editable="true" layoutX="225.0" layoutY="262.0" onAction="#setSelectedPosition" prefHeight="25.0" prefWidth="300.0" promptText="Choose an Option" visibleRowCount="4" />
+         </children></AnchorPane>
+   </bottom>
+</BorderPane>
