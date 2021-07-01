@@ -2,8 +2,8 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="fce75ee9-13b9-4de8-9660-eb8612e6f64d" name="Default Changelist" comment="">
+      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Contract.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/CallUp_PlayerDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/CallUp_PlayerDAO.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/ContractDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/ContractDAO.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -97,6 +97,17 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration default="true" type="ArquillianJUnit" factoryName="" nameIsGenerated="true">
+      <option name="arquillianRunConfiguration">
+        <value>
+          <option name="containerStateName" value="" />
+        </value>
+      </option>
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
         <item itemvalue="Application.ConnectionTest" />
@@ -123,7 +134,7 @@
       <workItem from="1624123108729" duration="101000" />
       <workItem from="1624725893010" duration="3633000" />
       <workItem from="1625099304123" duration="1093000" />
-      <workItem from="1625106638942" duration="882000" />
+      <workItem from="1625106638942" duration="7519000" />
     </task>
     <servers />
   </component>
