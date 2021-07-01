@@ -2,17 +2,7 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="fce75ee9-13b9-4de8-9660-eb8612e6f64d" name="Default Changelist" comment="">
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Players/CreatePlayerController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Players/EditPlayerController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Stadiums/CreateStadiumController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Teams/CreateTeamController.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/Views/Players/Players.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/Views/Players/Players.fxml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Players/PlayersController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Players/PlayersController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Stadiums/StadiumsController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Stadiums/StadiumsController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Teams/TeamsController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Teams/TeamsController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Views/Players/Players.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Views/Players/Players.fxml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Views/Stadiums/Stadiums.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Views/Stadiums/Stadiums.fxml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -120,15 +110,13 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration default="true" type="ArquillianTestNG" factoryName="" nameIsGenerated="true">
+    <configuration default="true" type="ArquillianJUnit" factoryName="" nameIsGenerated="true">
       <option name="arquillianRunConfiguration">
         <value>
           <option name="containerStateName" value="" />
         </value>
       </option>
-      <option name="TEST_OBJECT" value="CLASS" />
-      <properties />
-      <listeners />
+      <option name="TEST_OBJECT" value="class" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -164,7 +152,7 @@
       <workItem from="1624123108729" duration="101000" />
       <workItem from="1624725893010" duration="3633000" />
       <workItem from="1625070559386" duration="2643000" />
-      <workItem from="1625080239064" duration="23340000" />
+      <workItem from="1625080239064" duration="24173000" />
     </task>
     <servers />
   </component>
