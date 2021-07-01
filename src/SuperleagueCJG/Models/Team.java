@@ -10,21 +10,14 @@ import java.util.ArrayList;
 
 public class Team {
 
-    /**
-     * ID da Equipa
-     */
-    private int id;
+
 
     /**
      * Nome da Equipa
      */
     private String name;
 
-    /**
-     * Plantel da Equipa
-     */
 
-    private ArrayList<Player> squad;
 
     /**
      * Estádio da Equipa
@@ -42,6 +35,12 @@ public class Team {
     private String leaguePosition;
 
     /**
+     * Pontos da Equipa
+     */
+    private int points;
+
+
+    /**
      * Método Construtor Vazio
      */
     public Team() {
@@ -51,38 +50,24 @@ public class Team {
      *
      * Método que permite criar uma Equipa
      *
-     * @param id ID da Equipa
      * @param name Nome da Equipa
-     * @param squad Plantel da Equipa
      * @param stadium Estádio da Equipa
      * @param manager Treinador da Equipa
-     * @param leaguePosition Posição da Equipa na Liga
+     * @param points Posição da Equipa na Liga
      */
 
-    public Team (int id, String name, ArrayList<Player> squad, Stadium stadium, String manager, String leaguePosition){
-        this.setId(id);
+    public Team ( String name, Stadium stadium, String manager, int points){
+
+
         this.setName(name);
-        this.setSquad(squad);
         this.setStadium(stadium);
         this.setManager(manager);
-        this.setLeaguePosition(leaguePosition);
+        this.setPoints(points);
     }
 
-    /**
-     * Método que permite obter o ID da Equipa
-     * @return Retorna o ID da Equipa
-     */
-    public int getId() {
-        return id;
-    }
 
-    /**
-     * Método que permite definir o ID da Equipa
-     * @param id ID da equipa
-     */
-    public void setId(int id) {
-        this.id = id;
-    }
+
+
 
     /**
      * Método que permite obter o Nome da Equipa
@@ -100,21 +85,7 @@ public class Team {
         this.name = name;
     }
 
-    /**
-     * Método que permite obter o Plantel da Equipa
-     * @return Retorna o Plantel da Equipa
-     */
-    public ArrayList<Player>  getSquad() {
-        return squad;
-    }
 
-    /**
-     * Método que permite definor o Plantel da Equipa
-     * @param squad Plantel da Equipa
-     */
-    public void setSquad(ArrayList<Player>  squad) {
-        this.squad = squad;
-    }
 
     /**
      * Método que permite obter o Nome do Estádio
@@ -148,20 +119,23 @@ public class Team {
         this.manager = manager;
     }
 
+
+
+
     /**
      * Método que permite obter a Posição da Equipa na Liga
      * @return Retorna a Posição da Equipa na Liga
      */
-    public String getLeaguePosition() {
-        return leaguePosition;
-    }
 
+    public int getPoints() {
+        return points;
+    }
     /**
      * Método que permite definir a Posição da Equipa na Liga
-     * @param leaguePosition Posição da Equipa na Liga
+     * @param  points Posição da Equipa na Liga
      */
-    public void setLeaguePosition(String leaguePosition) {
-        this.leaguePosition = leaguePosition;
+    public void setPoints(int points) {
+        this.points = points;
     }
 
 }
