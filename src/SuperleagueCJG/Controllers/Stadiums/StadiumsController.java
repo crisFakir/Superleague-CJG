@@ -1,5 +1,6 @@
 package SuperleagueCJG.Controllers.Stadiums;
 
+import SuperleagueCJG.Models.Stadium;
 import com.jfoenix.controls.JFXButton;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
@@ -51,6 +52,8 @@ public class StadiumsController {
     @FXML
     private TableColumn<?, ?> stadiumCountry;
 
+    @FXML
+    private Stadium selectedStadium;
 
     @FXML
     void goToCreateStadium(javafx.event.ActionEvent event) throws IOException {
@@ -64,7 +67,15 @@ public class StadiumsController {
     }
 
     @FXML
-    void goToEditStadium(ActionEvent event) {
+    void goToEditStadium(javafx.event.ActionEvent event) throws IOException {
+
+        if (selectedStadium != null) {
+            Parent editStadium_controller_parent = FXMLLoader.load(getClass().getResource("/SuperleagueCJG/Views/Stadiums/EditStadium.fxml"));
+            Scene editStadium_controller_scene = new Scene(editStadium_controller_parent);
+            Stage app_stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+            app_stage.setScene(editStadium_controller_scene);
+            app_stage.show();
+        }
 
     }
 

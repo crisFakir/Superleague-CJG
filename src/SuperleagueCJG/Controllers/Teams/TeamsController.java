@@ -68,8 +68,15 @@ public class TeamsController {
     }
 
     @FXML
-    void goToEditTeam(ActionEvent event) {
+    void goToEditTeam(javafx.event.ActionEvent event) throws IOException {
 
+        if (selectedTeam != null) {
+            Parent editTeam_controller_parent = FXMLLoader.load(getClass().getResource("/SuperleagueCJG/Views/Teams/EditTeam.fxml"));
+            Scene editTeam_controller_scene = new Scene(editTeam_controller_parent);
+            Stage app_stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+            app_stage.setScene(editTeam_controller_scene);
+            app_stage.show();
+        }
     }
 
     @FXML
@@ -91,9 +98,9 @@ public class TeamsController {
             Stage app_stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
             app_stage.setScene(players_controller_scene);
             app_stage.show();
-        }
+        //}
 
-    //}
+    }
 
     @FXML
     void goToViewStadiums(javafx.event.ActionEvent event) throws IOException {
