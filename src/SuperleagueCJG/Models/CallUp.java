@@ -6,53 +6,102 @@ import java.util.List;
 
 public class CallUp {
 
+    /**
+     * Equipa
+     */
     private Team team;
 
-    private Match macth;
+    /**
+     * Partida
+     */
+    private Match match;
 
+    /**
+     * Lista de Jogadores Convocados
+     */
     private List<Player> players;
 
     /**
-     * Type: Titulares ou suplentes
+     * Tipo: Titulares ou Suplentes
      */
     private String type;
 
-
-    public CallUp(Team team, Match macth, List<Player> players, String type) {
+    /**
+     *
+     * Método que permite criar uma Convocatória
+     *
+     * @param team Equipa
+     * @param match Partida
+     * @param players Lista de Jogadores Convocados
+     * @param type Tipo : Titulares ou Suplentes
+     */
+    public CallUp(Team team, Match match, List<Player> players, String type) {
         this.team = team;
-        this.macth = macth;
+        this.match = match;
         this.players = players;
         this.type = type;
     }
 
+    /**
+     * Método que permite obter uma Equipa
+     * @return Retorna a Equipa
+     */
     public Team getTeam() {
         return team;
     }
 
+    /**
+     * Método que permite definir uma Equipa
+     * @param team Equipa
+     */
     public void setTeam(Team team) {
         this.team = team;
     }
 
-    public Match getMacth() {
-        return macth;
+    /**
+     * Método que permite obter uma Partida
+     * @return Retorna a Partida
+     */
+    public Match getMatch() {
+        return match;
     }
 
-    public void setMacth(Match macth) {
-        this.macth = macth;
+    /**
+     * Método que permite definir uma Partida
+     * @param match
+     */
+    public void setMatch(Match match) {
+        this.match = match;
     }
 
+    /**
+     * Método que permite obter a Lista de Jogadores Convocados
+     * @return Retorna a Lista de Jogadores Convocados
+     */
     public List<Player> getPlayers() {
         return players;
     }
 
+    /**
+     * Método que permite definir a Lista de Jogadores Convocados
+     * @param players Lista de Jogadores Convocados
+     */
     public void setPlayers(List<Player> players) {
         this.players = players;
     }
 
+    /**
+     * Método que permite obter o Tipo : Titulares ou Suplentes
+     * @return Retorna o Tipo : Titulares ou Suplentes
+     */
     public String getType() {
         return type;
     }
 
+    /**
+     * Método que permite definir o Tipo : Titulares ou Suplentes
+     * @param type Tipo : Titulares ou Suplentes
+     */
     public void setType(String type) {
         this.type = type;
     }

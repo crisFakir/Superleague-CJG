@@ -1,85 +1,157 @@
 package SuperleagueCJG.DAO;
 
-//import SuperleagueCJG.Team;
+
+import SuperleagueCJG.Database.ConnectionFactory;
+import SuperleagueCJG.Models.Player;
+import SuperleagueCJG.Models.Stadium;
+import SuperleagueCJG.Models.Team;
+
 
 import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
 
-public class    TeamDAO {
+public class TeamDAO {
 
-//    public void insert(Team team) throws SQLException {
-//
-//
-//        Connection conn = ConnectionFactory.getConnection();
-//
-//        String query = "INSERT INTO Team VALUES ( ?, ?, ?, ?, ?, ?)";
-//
-//
-//
-//        ArrayList<Team> addresses = client.getAddresses();
-//
-//        for (Team team: teams) {
-//            PreparedStatement stmt = conn.prepareStatement(query);
-//
-//            stmt.setInt(1, team.getId() );
-//            stmt.setInt(2, team.getName());
-//            stmt.setString(3, team.getSquad());
-//            stmt.setString(4, team.getStadium());
-//            stmt.setString(5, team.getManager());
-//            stmt.setString(6, team.getLeaguePosition());
-//
-//            stmt.execute();
-//        }
-//
-//
-//        conn.close();
-//    }
-//
-//
-//
-//    public List<Team> read(String nif) throws SQLException {
-//
-//        Connection conn = ConnectionFactory.getConnection();
-//
-//        Statement stmt = conn.createStatement();
-//        List<Team> teams = new ArrayList();
-//
-//
-//
-//        String query = "SELECT  \n" +
-//                "\t*\n" +
-//                "FROM Client \n" +
-//                " INNER JOIN Address ON Client.nif = Address.client_id WHERE Client.nif= " + "'" + nif + "';" ;
-//
-//
-//        ResultSet result = stmt.executeQuery(query);
-//
-//        while (result.next()) {
-//
-//            teams.add(new Team(
-//                    result.getInt("id"),
-//                    result.getString("name"),
-//                    result.getString("squad"),
-//                    result.getString("stadium") ,
-//                    result.getString("manager")
-//                    result.getString("league_position.")
-//            ));
-//
-//
-//        }
-//
-//        stmt.close();
-//        conn.close();
-//
-//        return teams;
-//
-//    }
-//
-//    public void filter()  {
-//
-//    }
-//
-//    public void update()  {
-//    }
+
+    public void insert(Team team, int stadiumId) throws SQLException {
+
+        Connection conn = ConnectionFactory.getConnection();
+
+        String query = "INSERT INTO Team (stadium_id, name, manager, points) VALUES ( ?, ?, ?, ?)";
+
+
+
+
+            PreparedStatement stmt = conn.prepareStatement(query);
+
+            stmt.setInt(1,stadiumId);
+            stmt.setString(2, team.getName());
+            stmt.setString(3, team.getManager());
+            stmt.setInt(4, team.getPoints());
+
+            stmt.execute();
+
+
+        conn.close();
+    }
+
+    public Team read(int teamId) throws SQLException {
+
+        Connection conn = ConnectionFactory.getConnection();
+
+        String query = "SELECT  * FROM Team WHERE id = " + teamId + ";";
+
+        Statement  stmt = conn.createStatement();
+        Team team = new Team();
+
+
+        ResultSet result = stmt.executeQuery(query);
+
+        while (result.next()){
+            Stadium stadium = new Stadium();
+            team.setStadium(stadium);
+            team.setName(result.getString("name"));
+            team.setManager(result.getString("manager"));
+            team.setPoints(result.getInt("points"));
+
+        }
+
+
+
+
+        stmt.close();
+        conn.close();
+
+        return team;
+
+    }
+
+    public List<Team> readAll() throws SQLException {
+
+        Connection conn = ConnectionFactory.getConnection();
+
+        Statement stmt = conn.createStatement();
+        List<Team> teams = new ArrayList();
+
+
+
+        String query = "SELECT  \n" +
+                "\t*\n" +
+                "FROM Team ";
+
+
+        ResultSet result = stmt.executeQuery(query);
+
+        while (result.next()) {
+            Stadium stadium = new Stadium();
+            teams.add(new Team(
+                    result.getString("name"),
+                    stadium,
+                    result.getString("manager"),
+                    result.getInt("points")
+            ));
+
+
+        }
+
+        stmt.close();
+        conn.close();
+
+        return teams;
+
+    }
+
+    public List<Team> filterByName(String search) throws SQLException {
+            if (search.length() == 0) {
+                return readAll();
+            } else {
+                Connection conn = ConnectionFactory.getConnection();
+                Statement stmt = conn.createStatement();
+                List<Team> teams = new ArrayList();
+
+                String query = "SELECT * FROM Team WHERE Team.name LIKE " + "'" + search + "%'";
+
+                ResultSet result = stmt.executeQuery(query);
+
+                while (result.next()) {
+                    Stadium stadium = new Stadium();
+                    teams.add(new Team(
+                            result.getString("name"),
+                            stadium,
+                            result.getString("manager"),
+                            result.getInt("points")
+                    ));
+
+
+                }
+
+                stmt.close();
+                conn.close();
+
+                return teams;
+            }
+
+
+        }
+
+
+    public void update(int teamId, Team team, int stadiumId) throws SQLException {
+            Connection conn = ConnectionFactory.getConnection();
+
+            String query = "UPDATE  Team SET (stadium_id=?, name=?, manager=?, points=?) VALUES( ?, ?, ?, ?)  WHERE id=?;";
+
+            PreparedStatement stmt = conn.prepareStatement(query);
+
+            stmt.setInt(1, stadiumId);
+            stmt.setString(2, team.getName());
+            stmt.setString(3, team.getManager());
+            stmt.setInt(4, team.getPoints());
+            stmt.setInt(6,teamId);
+
+            stmt.execute();
+
+            conn.close();
+
+        }
 }

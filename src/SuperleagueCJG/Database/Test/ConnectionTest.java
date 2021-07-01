@@ -12,11 +12,8 @@ public class ConnectionTest {
 
         Connection connection = ConnectionFactory.getConnection();
 
-
-
-
         Statement stmt = connection.createStatement();
-        String query = "SELECT * FROM Player;";
+        String query = "SELECT * FROM Player";
 
         ResultSet result = stmt.executeQuery(query);
 

@@ -34,7 +34,6 @@ public class Match {
      */
     private Team awayTeam;
 
-
     /**
      * Substituições Efetuadas
      */

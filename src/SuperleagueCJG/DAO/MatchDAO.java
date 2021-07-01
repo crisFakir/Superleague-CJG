@@ -1,6 +1,7 @@
 package SuperleagueCJG.DAO;
 import SuperleagueCJG.Database.ConnectionFactory;
-import SuperleagueCJG.Models.*;
+
+import SuperleagueCJG.Models.Match;
 
 
 import java.sql.*;
