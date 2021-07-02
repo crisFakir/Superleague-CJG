@@ -55,10 +55,6 @@ public class Match {
      */
     private String state;
 
-    /**
-     * Eventos da Partida
-     */
-    private List<MatchEvent> events;
 
     /**
      * Método Construtor Vazio
@@ -77,11 +73,10 @@ public class Match {
      * @param halfTimeResult Resultado ao Intervalo
      * @param fullTimeResult Resultado Final
      * @param state Estado da Partida
-     * @param events Eventos da Partida
      */
 
     public Match(int id,String date, String time, Stadium stadium, Team hostTeam, Team awayTeam, int disallowedGoals,
-                 String halfTimeResult, String fullTimeResult, String state, List<MatchEvent> events) {
+                 String halfTimeResult, String fullTimeResult, String state) {
         this.id = id;
         this.date = date;
         this.time = time;
@@ -92,7 +87,6 @@ public class Match {
         this.halfTimeResult = halfTimeResult;
         this.fullTimeResult = fullTimeResult;
         this.state = state;
-        this.events = events;
     }
 
     public int getId() {
@@ -246,21 +240,5 @@ public class Match {
      */
     public void setState(String state) {
         this.state = state;
-    }
-
-    /**
-     * Método que permite obter os Eventos da Partida
-     * @return Retorna os Eventos da Partida
-     */
-    public List<MatchEvent> getEvents() {
-        return events;
-    }
-
-    /**
-     * Método que permite definir os Eventos da Partida
-     * @param events  Eventos da Partida
-     */
-    public void setEvents(List<MatchEvent> events) {
-        this.events = events;
     }
 }

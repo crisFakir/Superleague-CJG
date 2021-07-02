@@ -95,12 +95,12 @@ Colocar link com cordenadas
 ## Implementations
 
 - [X] Players Create / List / Edit 
+- [] Teams Create / List / Edit 
+- [] Match Create / List / Update 
+- [] Stadings List 
+- [] Best Players / Goals
 
--[] Teams Create / List / Edit
 
-- [x] Finish my changes
-- [ ] Push my commits to GitHub
-- [ ] Open a pull request
 
 
 

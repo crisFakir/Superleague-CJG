@@ -96,7 +96,6 @@ public class MatchDAO {
                         Stadium stadium = new Stadium();
                         TeamDAO teamDAO = new TeamDAO();
                         Team awayTeam = new Team();
-                        List<MatchEvent> events = new ArrayList();
 
                         matchs.add(new Match(
                                 result.getInt("id"),
@@ -108,8 +107,7 @@ public class MatchDAO {
                                 0,
                                 result.getString("half_time_result"),
                                 result.getString("full_time_result"),
-                                result.getString("state"),
-                                events
+                                result.getString("state")
                         ));
 
                 }
