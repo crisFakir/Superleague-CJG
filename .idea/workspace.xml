@@ -1,31 +1,10 @@
-<<<<<<< HEAD
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="933c16ca-2e6e-4d00-9a48-caaf0d01e2cc" name="Default Changelist" comment="">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/Views/Teams/Teams.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/Views/Teams/Teams.fxml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Players/PlayersController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Players/PlayersController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Teams/CreateTeamController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Teams/CreateTeamController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Teams/TeamsController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Teams/TeamsController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/ContractDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/ContractDAO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/FixtureDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/FixtureDAO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/MatchDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/MatchDAO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/MatchEventDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/MatchEventDAO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/StadiumDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/StadiumDAO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/TeamDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/DAO/TeamDAO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Database/Test/teste.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Database/Test/teste.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Models/CallUp.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Models/CallUp.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Card.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Contract.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Contract.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Superleague-CJG.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Superleague-CJG.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Fixture.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Fixture.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Match.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Match.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Models/MatchEvent.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Models/MatchEvent.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Models/MatchEventType.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Stadium.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Stadium.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Team.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Team.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Views/Teams/Teams.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Views/Teams/Teams.fxml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -45,7 +24,7 @@
     <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
     <property name="WebServerToolWindowFactoryState" value="false" />
     <property name="aspect.path.notification.shown" value="true" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$/../lp2/code-task-force-project" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/../../../../../development dependencies/mssql-jdbc-9.2.1.jre15.jar" />
     <property name="project.structure.last.edited" value="Modules" />
     <property name="project.structure.proportion" value="0.15" />
     <property name="project.structure.side.proportion" value="0.2" />
@@ -129,5 +108,6 @@
         </entry>
       </map>
     </option>
+    <option name="oldMeFiltersMigrated" value="true" />
   </component>
 </project>

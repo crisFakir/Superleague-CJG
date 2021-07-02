@@ -25,7 +25,7 @@ public class Fixture {
      * Método que permite criar uma Jornada
      * @param number Número da Jornada
      */
-    public Fixture( int number) {
+
     public Fixture( int id, int number) {
         this.id = id;
         this.number = number;
