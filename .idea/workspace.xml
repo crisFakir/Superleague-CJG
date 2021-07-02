@@ -31,7 +31,7 @@
     <property name="restartRequiresConfirmation" value="false" />
     <property name="settings.editor.selected.configurable" value="preferences.pathVariables" />
   </component>
-  <component name="RunManager" selected="Application.SuperleagueMain">
+  <component name="RunManager" selected="Application.ConnectionTest">
     <configuration name="ConnectionTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="SuperleagueCJG.Database.Test.ConnectionTest" />
       <module name="Superleague-CJG" />
@@ -59,15 +59,13 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration default="true" type="ArquillianTestNG" factoryName="" nameIsGenerated="true">
+    <configuration default="true" type="ArquillianJUnit" factoryName="" nameIsGenerated="true">
       <option name="arquillianRunConfiguration">
         <value>
           <option name="containerStateName" value="" />
         </value>
       </option>
-      <option name="TEST_OBJECT" value="CLASS" />
-      <properties />
-      <listeners />
+      <option name="TEST_OBJECT" value="class" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -78,8 +76,8 @@
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.SuperleagueMain" />
         <item itemvalue="Application.ConnectionTest" />
+        <item itemvalue="Application.SuperleagueMain" />
       </list>
     </recent_temporary>
   </component>
