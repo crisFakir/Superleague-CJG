@@ -20,7 +20,7 @@ public class PlayerDAO {
         Connection conn = ConnectionFactory.getConnection();
 
         String query = "INSERT INTO Player " +
-                        "(name, date_of_birth, nationality, shirt_number, position) " +
+                        "(name, date_of_birth,nationality, shirt_number, position) " +
                         "VALUES ( ?, ?, ?, ? , ?)";
 
 

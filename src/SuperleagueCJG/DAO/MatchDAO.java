@@ -1,95 +1,148 @@
 package SuperleagueCJG.DAO;
 import SuperleagueCJG.Database.ConnectionFactory;
 
-import SuperleagueCJG.Models.Match;
+import SuperleagueCJG.Models.*;
 
 
+import javax.naming.StringRefAddr;
 import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
 
 public class MatchDAO {
-//    public List<Match> insert(Match match) throws SQLException {
-//
-//
-//        Connection conn = ConnectionFactory.getConnection();
-//
-//        String query = "INSERT INTO Match VALUES ( ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)";
+
+
+        public void insert(int stadium_id,int fixture_id,int host_team_id,int away_team_id, Match match) throws SQLException {
+
+
+                Connection conn = ConnectionFactory.getConnection();
+
+                String query = "INSERT INTO Match " +
+                                "(stadium_id, fixture_id, host_team_id,away_team_id, date , time, disallowed_goals, half_time_result, full_time_result, state) " +
+                        "VALUES ( ?, ?, ?, ? , ?,? ,? ,? ,? ,?)";
+
+
+                PreparedStatement stmt = conn.prepareStatement(query);
+
+                stmt.setInt(1,  stadium_id);
+                stmt.setInt(2, fixture_id);
+                stmt.setInt(3, host_team_id);
+                stmt.setInt(3, away_team_id);
+                stmt.setString(4, match.getDate());
+                stmt.setString(5, match.getTime() );
+                stmt.setInt(6, match.getDisallowedGoals() );
+                stmt.setString(7, match.getHalfTimeResult() );
+                stmt.setString(8, match.getFullTimeResult() );
+                stmt.setString(9, match.getState() );
 
 
 
-//            PreparedStatement stmt = conn.prepareStatement(query);
 
-////            stmt.setInt(1, match.getId());
-//            stmt.setInt(2, match.getDate());
-//            stmt.setString(3, match.getTime());
-//            stmt.setString(4, match.getStadium());
-//            stmt.setString(5, match.getHostTeam());
-//            stmt.setString(6, match.getAwayTeam());
-//            stmt.setInt(7, match.getCard());
-//            stmt.setInt(8, match.getSubstitutions());
-//            stmt.setInt(9, match.getDisallowedGoals());
-//            stmt.setString(10, match.getHalfTimeResult());
-//            stmt.setString(11, match.getFullTimeResult());
-//            stmt.setString(12, match.getState());
-//            stmt.setInt(13, match.getEvents();
+                stmt.execute();
 
-//
-//            stmt.execute();
-//
-//
-//
-//        conn.close();
 
-//        public List<Match> read (String nif) throws SQLException {
-//
-//            Connection conn = ConnectionFactory.getConnection();
-//
-//            Statement stmt = conn.createStatement();
-//            List<Match> matches = new ArrayList();
-//
-//
-//            String query = "SELECT  \n" +
-//                    "\t*\n" +
-//                    "FROM Client \n" +
-//                    " INNER JOIN Address ON Client.nif = Address.client_id WHERE Client.nif= " + "'" + nif + "';";
-//
-//
-//            ResultSet result = stmt.executeQuery(query);
-//
-//            while (result.next()) {
-//
-//                matches.add(new Match(
-//                        result.getInt("id"),
-//                        result.getString("date"),
-//                        result.getString("time"),
-//                        result.getString("stadium"),
-//                        result.getString("host_team"),
-//                        result.getString("away_team"),
-//                        result.getInt("card"),
-//                        result.getInt("substitutions"),
-//                        result.getInt("disallowed_goals"),
-//                        result.getString("half_time_result"),
-//                        result.getString("full_time_result"),
-//                        result.getString("state"),
-//                        result.getInt("events")
-//                ));
-//
-//
-//            }
-//
-//            stmt.close();
-//            conn.close();
-//
-//            return matches;
-//
-//        }
+                stmt.close();
+                conn.close();
+        }
 
-        public void filter() {
+        public Match read(int matchId) throws SQLException {
+
+                StadiumDAO dao = new StadiumDAO();
+                TeamDAO teamDao = new TeamDAO();
+                Connection conn = ConnectionFactory.getConnection();
+
+                String query = "SELECT  * FROM Match WHERE id = " + matchId + ";";
+
+                Statement  stmt = conn.createStatement();
+                Match match = new Match();
+
+                ResultSet result = stmt.executeQuery(query);
+
+                while (result.next()){
+                        match.setDate(result.getString("date"));
+                        match.setTime(result.getString("time"));
+                        match.setHostTeam(teamDao.read(result.getInt("host_team_id")));
+                        match.setAwayTeam(teamDao.read(result.getInt("away_team_id")));
+                        match.setHalfTimeResult(result.getString("half_time_result"));
+                        match.setFullTimeResult(result.getString("full_time_result"));
+                        match.setState(result.getString("state"));
+                }
+
+
+
+
+                stmt.close();
+                conn.close();
+
+                return match;
 
         }
 
-        public void update() {
+        public List<Match> readAll() throws SQLException {
+
+                Connection conn = ConnectionFactory.getConnection();
+
+                Statement stmt = conn.createStatement();
+                List<Match> matchs = new ArrayList();
+
+
+
+                String query = "SELECT  * FROM Match;";
+
+
+                ResultSet result = stmt.executeQuery(query);
+
+                while (result.next()) {
+                        Stadium stadium = new Stadium();
+                        TeamDAO teamDAO = new TeamDAO();
+                        Team awayTeam = new Team();
+                        List<MatchEvent> events = new ArrayList();
+
+                        matchs.add(new Match(
+                                result.getString("date"),
+                                result.getString("time"),
+                                stadium,
+                                teamDAO.read(result.getInt("host_team_id")),
+                                teamDAO.read(result.getInt("away_team_id")),
+                                0,
+                                0,
+                                result.getString("half_time_result"),
+                                result.getString("full_time_result"),
+                                result.getString("state"),
+                                events
+                        ));
+
+                }
+
+                stmt.close();
+                conn.close();
+
+                return matchs;
+
         }
+
+
+        public void update(int matchId, Match match) throws SQLException {
+                Connection conn = ConnectionFactory.getConnection();
+
+                String query = "UPDATE Match SET " +
+                        "disallowed_goals=?, half_time_result=?, full_time_result=?, state=? " +
+                        "  WHERE id=?;";
+
+                PreparedStatement stmt = conn.prepareStatement(query);
+
+
+                stmt.setInt(1, match.getDisallowedGoals() );
+                stmt.setString(2, match.getHalfTimeResult() );
+                stmt.setString(3, match.getFullTimeResult() );
+                stmt.setString(4, match.getState());
+                stmt.setInt(5, matchId);
+
+                stmt.execute();
+
+                conn.close();
+
+        }
+
 
 }
