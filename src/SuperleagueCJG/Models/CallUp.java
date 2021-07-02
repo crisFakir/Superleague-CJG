@@ -6,6 +6,8 @@ import java.util.List;
 
 public class CallUp {
 
+    private int id;
+
     /**
      * Equipa
      */
@@ -35,7 +37,8 @@ public class CallUp {
      * @param players Lista de Jogadores Convocados
      * @param type Tipo : Titulares ou Suplentes
      */
-    public CallUp(Team team, Match match, List<Player> players, String type) {
+    public CallUp(int id,Team team, Match match, List<Player> players, String type) {
+        this.id = id;
         this.team = team;
         this.match = match;
         this.players = players;

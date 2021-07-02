@@ -74,6 +74,7 @@ public class ContractDAO {
 
         while (result.next()) {
             contracts.add(new Contract(
+                    result.getInt("id"),
                     result.getInt("team_id"),
                     result.getInt("player_id"),
                     result.getString("start_date"),

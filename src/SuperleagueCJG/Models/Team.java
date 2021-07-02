@@ -10,7 +10,7 @@ import java.util.ArrayList;
 
 public class Team {
 
-
+    private int id;
 
     /**
      * Nome da Equipa
@@ -56,9 +56,9 @@ public class Team {
      * @param points Posição da Equipa na Liga
      */
 
-    public Team ( String name, Stadium stadium, String manager, int points){
+    public Team (int id, String name, Stadium stadium, String manager, int points){
 
-
+        this.setId(id);
         this.setName(name);
         this.setStadium(stadium);
         this.setManager(manager);
@@ -138,4 +138,11 @@ public class Team {
         this.points = points;
     }
 
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
 }

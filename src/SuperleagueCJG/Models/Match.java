@@ -8,6 +8,7 @@ import java.util.List;
 
 public class Match {
 
+    private int id;
 
     /**
      * Data da Partida
@@ -33,11 +34,6 @@ public class Match {
      * Equipa Visitante
      */
     private Team awayTeam;
-
-    /**
-     * Substituições Efetuadas
-     */
-    private int substitutions;
 
     /**
      * Golos Anulados
@@ -77,7 +73,6 @@ public class Match {
      * @param stadium Estádio da Partida
      * @param hostTeam Equipa Visitada
      * @param awayTeam Equipa Visitante
-     * @param substitutions Substituições Efetuadas
      * @param disallowedGoals Golos Anulados
      * @param halfTimeResult Resultado ao Intervalo
      * @param fullTimeResult Resultado Final
@@ -85,14 +80,14 @@ public class Match {
      * @param events Eventos da Partida
      */
 
-    public Match(String date, String time, Stadium stadium, Team hostTeam, Team awayTeam, int substitutions, int disallowedGoals,
+    public Match(int id,String date, String time, Stadium stadium, Team hostTeam, Team awayTeam, int disallowedGoals,
                  String halfTimeResult, String fullTimeResult, String state, List<MatchEvent> events) {
+        this.id = id;
         this.date = date;
         this.time = time;
-        Stadium = stadium;
+        this.Stadium = stadium;
         this.hostTeam = hostTeam;
         this.awayTeam = awayTeam;
-        this.substitutions = substitutions;
         this.disallowedGoals = disallowedGoals;
         this.halfTimeResult = halfTimeResult;
         this.fullTimeResult = fullTimeResult;
@@ -100,6 +95,13 @@ public class Match {
         this.events = events;
     }
 
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
 
     /**
      * Método que permite obter a Data da Partida
@@ -181,21 +183,6 @@ public class Match {
         this.awayTeam = awayTeam;
     }
 
-    /**
-     * Método que permite obter as Substituições Efetuadas
-     * @return Retorna as Substituições Efetuadas
-     */
-    public int getSubstitutions() {
-        return substitutions;
-    }
-
-    /**
-     * Método que permite definir as Substituições Efetuadas
-     * @param substitutions Substituições Efetuadas
-     */
-    public void setSubstitutions(int substitutions) {
-        this.substitutions = substitutions;
-    }
 
     /**
      * Método que permite obter os Golos Anulados

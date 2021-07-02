@@ -9,6 +9,7 @@ import java.util.List;
 
 public class Fixture {
 
+    private int id;
 
     /**
      * Partidas da Jornada
@@ -20,8 +21,17 @@ public class Fixture {
      */
     public Fixture() {}
 
-    public Fixture( int number) {
+    public Fixture( int id, int number) {
+        this.id = id;
         this.number = number;
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
     }
 
     public int getNumber() {

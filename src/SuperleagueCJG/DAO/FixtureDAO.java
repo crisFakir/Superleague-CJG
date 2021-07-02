@@ -67,7 +67,7 @@ public class FixtureDAO {
         ResultSet result = stmt.executeQuery(query);
 
         while (result.next()) {
-            fixtures.add(new Fixture(result.getInt("number")));
+            fixtures.add(new Fixture(result.getInt("id"),result.getInt("number")));
 
         }
 

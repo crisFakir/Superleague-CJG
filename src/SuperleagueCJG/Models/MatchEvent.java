@@ -6,6 +6,8 @@ package SuperleagueCJG.Models;
 
 public class MatchEvent {
 
+    private int id;
+
     /**
      * Jogador
      */
@@ -41,12 +43,21 @@ public class MatchEvent {
      * @param type Tipo de Evento (Golo, Cartão, Substituição)
      * @param part Parte associada ao evento (1ª ou 2ª parte)
      */
-    public MatchEvent(Player player, Match match, String minutes, String type, int part) {
+    public MatchEvent(int id , Player player, Match match, String minutes, String type, int part) {
+        this.id = id;
         this.player = player;
         this.match = match;
         this.minutes = minutes;
         this.type = type;
         this.part = part;
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
     }
 
     /**

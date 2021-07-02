@@ -50,6 +50,7 @@ public class MatchEventDAO {
         while (result.next()) {
 
             matchEvents.add(new MatchEvent(
+                    result.getInt("id"),
                     playerDAO.read(result.getInt("player_id")),
                     matchDAO.read(result.getInt("match_id")),
                     result.getString("minutes"),

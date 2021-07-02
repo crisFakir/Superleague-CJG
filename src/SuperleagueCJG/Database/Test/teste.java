@@ -15,7 +15,7 @@ public class teste {
     public static void main(String[] args) throws SQLException {
         FixtureDAO dao = new FixtureDAO();
 
-        Fixture fixture = new Fixture(16);
+        Fixture fixture = new Fixture();
 
 
 

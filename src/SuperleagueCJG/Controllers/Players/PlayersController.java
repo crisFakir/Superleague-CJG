@@ -43,6 +43,7 @@ public class PlayersController implements Initializable {
     @FXML
     private JFXButton returnToTeamsBtn;
 
+
     @FXML
     private TableView<Player> playersTable;
 
@@ -177,4 +178,6 @@ public class PlayersController implements Initializable {
             System.out.println(player.getName());
         }
     }
+
+
 }

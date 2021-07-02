@@ -99,12 +99,12 @@ public class MatchDAO {
                         List<MatchEvent> events = new ArrayList();
 
                         matchs.add(new Match(
+                                result.getInt("id"),
                                 result.getString("date"),
                                 result.getString("time"),
                                 stadium,
                                 teamDAO.read(result.getInt("host_team_id")),
                                 teamDAO.read(result.getInt("away_team_id")),
-                                0,
                                 0,
                                 result.getString("half_time_result"),
                                 result.getString("full_time_result"),

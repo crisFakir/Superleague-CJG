@@ -78,6 +78,7 @@ public class StadiumDAO {
         while (result.next()) {
 
             stadiums.add(new Stadium(
+                    result.getInt("id"),
                     result.getString("name"),
                     result.getString("street_name"),
                     result.getInt("number"),
@@ -112,6 +113,7 @@ public class StadiumDAO {
             while (result.next()) {
 
                 stadiums.add(new Stadium(
+                        result.getInt("id"),
                         result.getString("name"),
                         result.getString("street_name"),
                         result.getInt("number"),
