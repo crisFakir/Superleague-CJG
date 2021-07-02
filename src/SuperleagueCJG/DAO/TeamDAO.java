@@ -53,8 +53,6 @@ public class TeamDAO {
             team.setStadium(stadium);
             team.setName(result.getString("name"));
             team.setManager(result.getString("manager"));
-            team.setPoints(result.getInt("points"));
-
         }
 
 
@@ -86,6 +84,7 @@ public class TeamDAO {
         while (result.next()) {
             Stadium stadium = new Stadium();
             teams.add(new Team(
+                    result.getInt("id"),
                     result.getString("name"),
                     stadium,
                     result.getString("manager"),
@@ -117,6 +116,7 @@ public class TeamDAO {
                 while (result.next()) {
                     Stadium stadium = new Stadium();
                     teams.add(new Team(
+                            result.getInt("id"),
                             result.getString("name"),
                             stadium,
                             result.getString("manager"),
@@ -136,7 +136,7 @@ public class TeamDAO {
         }
 
 
-    public void update(int teamId, Team team, int stadiumId) throws SQLException {
+    public void update(Team team, int stadiumId) throws SQLException {
             Connection conn = ConnectionFactory.getConnection();
 
             String query = "UPDATE  Team SET (stadium_id=?, name=?, manager=?, points=?) VALUES( ?, ?, ?, ?)  WHERE id=?;";
@@ -147,7 +147,7 @@ public class TeamDAO {
             stmt.setString(2, team.getName());
             stmt.setString(3, team.getManager());
             stmt.setInt(4, team.getPoints());
-            stmt.setInt(6,teamId);
+            stmt.setInt(6,team.getId());
 
             stmt.execute();
 

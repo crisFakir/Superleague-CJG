@@ -1,6 +1,8 @@
 package SuperleagueCJG.Controllers.Players;
 
 
+import SuperleagueCJG.DAO.PlayerDAO;
+import SuperleagueCJG.Models.Player;
 import com.jfoenix.controls.JFXButton;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
@@ -11,14 +13,14 @@ import javafx.fxml.Initializable;
 import javafx.scene.Node;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
-import javafx.scene.control.ComboBox;
-import javafx.scene.control.DatePicker;
-import javafx.scene.control.Label;
-import javafx.scene.control.TextField;
+import javafx.scene.control.*;
 import javafx.stage.Stage;
 
 import java.io.IOException;
 import java.net.URL;
+import java.sql.SQLException;
+import java.time.LocalDate;
+import java.time.format.DateTimeFormatter;
 import java.util.ResourceBundle;
 
 public class EditPlayerController implements Initializable {
@@ -42,7 +44,7 @@ public class EditPlayerController implements Initializable {
         private TextField shirtNumberField;
 
         @FXML
-        private DatePicker dateOfBirthPicker;
+        private TextField txtDate;
 
         @FXML
         private Label nameLabel;
@@ -58,6 +60,7 @@ public class EditPlayerController implements Initializable {
 
         private String selectedPosition;
 
+        private int playerId = 0;
         @FXML
         void goToHome(javafx.event.ActionEvent event) throws IOException {
 
@@ -82,6 +85,47 @@ public class EditPlayerController implements Initializable {
 
         @FXML
         void savePlayerToDB(ActionEvent event) {
+            if(nameTextField.getText() != "" && nationalityField.getText() != "" && shirtNumberField.getText() != "") {
+
+
+                PlayerDAO playerDAO = new PlayerDAO();
+
+
+                String name = nameTextField.getText();
+                String dateOfBirth = txtDate.getText();
+
+
+                String nationality = nationalityField.getText();
+                String shirtNumber = shirtNumberField.getText();
+                String position = choosePositionBox.getSelectionModel().getSelectedItem();
+
+
+                Player player = new Player(playerId,name, dateOfBirth, nationality, Integer.parseInt(shirtNumber), position,0,0,0);
+
+                try {
+                    playerDAO.update(player);
+
+                    Alert alert = new Alert(Alert.AlertType.INFORMATION);
+
+                    alert.setTitle("Success");
+                    alert.setHeaderText("Player updated!");
+
+
+                    alert.showAndWait();
+
+
+
+                }  catch (SQLException e) {
+
+                    Alert alert = new Alert(Alert.AlertType.ERROR);
+
+                    alert.setTitle("ERROR");
+                    alert.setHeaderText("Error :(");
+                    alert.setContentText(e.getMessage());
+
+                    alert.showAndWait();
+                }
+            }
 
         }
 
@@ -98,4 +142,17 @@ public class EditPlayerController implements Initializable {
 
         }
 
+
+        public void initData(Player player){
+            if(player != null){
+                playerId =  player.getId();
+                nameTextField.setText(player.getName());
+                txtDate.setText(player.getDateOfBirth());
+                nationalityField.setText(player.getNationality());
+                shirtNumberField.setText(String.valueOf(player.getShirtNumber()));
+                choosePositionBox.setValue(player.getPosition());
+
+                System.out.println(player.getId());
+            }
+        }
     }

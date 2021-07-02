@@ -13,13 +13,13 @@ public class ConnectionTest {
         Connection connection = ConnectionFactory.getConnection();
 
         Statement stmt = connection.createStatement();
-        String query = "SELECT * FROM Team";
+        String query = "SELECT * FROM Player";
 
         ResultSet result = stmt.executeQuery(query);
 
         while(result.next()){
 
-           System.out.println(result.getString("name"));
+            System.out.println(result.getString("name"));
         }
 
 

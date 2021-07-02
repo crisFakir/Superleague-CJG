@@ -1,5 +1,11 @@
 package SuperleagueCJG.Controllers.Teams;
 
+import SuperleagueCJG.DAO.PlayerDAO;
+import SuperleagueCJG.DAO.StadiumDAO;
+import SuperleagueCJG.DAO.TeamDAO;
+import SuperleagueCJG.Models.Player;
+import SuperleagueCJG.Models.Stadium;
+import SuperleagueCJG.Models.Team;
 import com.jfoenix.controls.JFXButton;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
@@ -7,11 +13,15 @@ import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
+import javafx.scene.control.Alert;
 import javafx.scene.control.Label;
 import javafx.scene.control.TextField;
 import javafx.stage.Stage;
 
 import java.io.IOException;
+import java.sql.SQLException;
+import java.time.LocalDate;
+import java.time.format.DateTimeFormatter;
 
 public class CreateTeamController {
 
@@ -96,7 +106,42 @@ public class CreateTeamController {
 
     @FXML
     void saveTeamToDB(ActionEvent event) {
-
+//        if(teamNameTextField.getText() != "" && stadiumNameField.getText() != "") {
+//
+//
+//            TeamDAO teamDAO = new TeamDAO();
+//            StadiumDAO stadiumDao = new StadiumDAO();
+//
+//            String teamName = teamNameTextField.getText();
+//            String teamManager = managerTextField.getText();
+//
+//
+//            Team team = new Team(0, );
+//
+//            try {
+//                playerDAO.insert(player);
+//
+//                Alert alert = new Alert(Alert.AlertType.INFORMATION);
+//
+//                alert.setTitle("Success");
+//                alert.setHeaderText("Player created!");
+//
+//
+//                alert.showAndWait();
+//
+//
+//
+//            }  catch (SQLException e) {
+//
+//                Alert alert = new Alert(Alert.AlertType.ERROR);
+//
+//                alert.setTitle("ERROR");
+//                alert.setHeaderText("Error :(");
+//                alert.setContentText(e.getMessage());
+//
+//                alert.showAndWait();
+//            }
+//        }
+//    }
     }
-
 }

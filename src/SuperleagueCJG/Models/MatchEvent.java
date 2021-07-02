@@ -6,10 +6,12 @@ package SuperleagueCJG.Models;
 
 public class MatchEvent {
 
+    private int id;
+
     /**
      * Jogador
      */
-    private String Player;
+    private Player player;
 
     /**
      * Partida
@@ -24,7 +26,7 @@ public class MatchEvent {
     /**
      * Tipo de Evento (Golo, Cartão, Substituição)
      */
-    private MatchEventType type;
+    private String type;
 
     /**
      * Parte associada ao evento (1ª ou 2ª parte)
@@ -41,28 +43,37 @@ public class MatchEvent {
      * @param type Tipo de Evento (Golo, Cartão, Substituição)
      * @param part Parte associada ao evento (1ª ou 2ª parte)
      */
-    public MatchEvent(String player, Match match, String minutes, MatchEventType type, int part) {
-        Player = player;
+    public MatchEvent(int id , Player player, Match match, String minutes, String type, int part) {
+        this.id = id;
+        this.player = player;
         this.match = match;
         this.minutes = minutes;
         this.type = type;
         this.part = part;
     }
 
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
+
     /**
      * Método que permite obter o Jogador
      * @return Retorna o Jogador
      */
-    public String getPlayer() {
-        return Player;
+    public Player getPlayer() {
+        return this.player;
     }
 
     /**
      * Método que permite definir o Jogador
      * @param player Jogador
      */
-    public void setPlayer(String player) {
-        Player = player;
+    public void setPlayer(Player player) {
+        this.player = player;
     }
 
     /**
@@ -101,7 +112,7 @@ public class MatchEvent {
      * Método que permite obter o Tipo de Evento (Golo, Cartão, Substituição)
      * @return Retorna o Tipo de Evento (Golo, Cartão, Substituição)
      */
-    public MatchEventType getType() {
+    public String getType() {
         return type;
     }
 
@@ -109,7 +120,7 @@ public class MatchEvent {
      * Método que permite definir o Tipo de Evento (Golo, Cartão, Substituição)
      * @param type Tipo de Evento (Golo, Cartão, Substituição)
      */
-    public void setType(MatchEventType type) {
+    public void setType(String type) {
         this.type = type;
     }
 
