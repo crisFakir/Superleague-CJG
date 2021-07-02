@@ -14,15 +14,11 @@ public class ConnectionFactory {
 
         try {
 
-            final String url = "jdbc:sqlserver://localhost;databaseName=SuperLeague;";
-
-            final String user = "sa";
-
-            final String password = "MSSQLSERVER_2002!";
+            final String url = "jdbc:sqlserver://localhost\\SQLExpress;databaseName=SuperLeague;integratedSecurity=true";
 
             System.out.println("Connection Successful");
 
-            return DriverManager.getConnection(url, user, password);
+            return DriverManager.getConnection(url);
 
         } catch (SQLException e) {
 

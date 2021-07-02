@@ -1,16 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="fce75ee9-13b9-4de8-9660-eb8612e6f64d" name="Default Changelist" comment="" />
+    <list default="true" id="fce75ee9-13b9-4de8-9660-eb8612e6f64d" name="Default Changelist" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/CSS/TableDecoration.css" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Superleague-CJG/SuperleagueCJG/CSS/TableDecoration.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/CSS/TableDecoration.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/CSS/TableDecoration.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Teams/TeamsController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Controllers/Teams/TeamsController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Database/ConnectionFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Database/ConnectionFactory.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Fixture.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/SuperleagueCJG/Models/Fixture.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="ComposerSettings">
+    <execution />
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="ProjectId" id="1ujSp5o7pi3Lwy5lyYIP4M2S4sW" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -20,12 +33,18 @@
     <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
     <property name="WebServerToolWindowFactoryState" value="false" />
     <property name="aspect.path.notification.shown" value="true" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$/../lp2/code-task-force-project" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/src/Libs" />
+    <property name="node.js.selected.package.tslint" value="(autodetect)" />
     <property name="project.structure.last.edited" value="Modules" />
     <property name="project.structure.proportion" value="0.15" />
     <property name="project.structure.side.proportion" value="0.2" />
     <property name="restartRequiresConfirmation" value="false" />
     <property name="settings.editor.selected.configurable" value="preferences.pathVariables" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\crisp\Desktop\Desenvolvimento Agil de Software - ISEP\2º Semestre\Desenvolvimento Interativo e Ágil de Software\Superleague_rep\Superleague-CJG\src\Libs" />
+    </key>
   </component>
   <component name="RunManager" selected="Application.SuperleagueMain">
     <configuration name="ConnectionTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
@@ -44,13 +63,24 @@
     <configuration name="SuperleagueMain" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="SuperleagueCJG.SuperleagueMain" />
       <module name="Superleague-CJG" />
-      <option name="VM_PARAMETERS" value="--module-path ${JAVAFX_RUNTIME} --add-modules javafx.controls,javafx.fxml" />
+      <option name="VM_PARAMETERS" value="--module-path ${PATH_TO_FX} --add-modules javafx.controls,javafx.fxml" />
       <extension name="coverage">
         <pattern>
           <option name="PATTERN" value="SuperleagueCJG.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="ArquillianJUnit" factoryName="" nameIsGenerated="true">
+      <option name="arquillianRunConfiguration">
+        <value>
+          <option name="containerStateName" value="" />
+        </value>
+      </option>
+      <option name="TEST_OBJECT" value="class" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -101,5 +131,6 @@
         </entry>
       </map>
     </option>
+    <option name="oldMeFiltersMigrated" value="true" />
   </component>
 </project>

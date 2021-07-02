@@ -1,12 +1,28 @@
 .table-view {
     -fx-background-color: #474747;
     -fx-background-radius: 30;
-
     -fx-fill: white;
 }
 
+.table-view .table-cell{
+    -fx-border-color: transparent;
+    -fx-background-color:#575757;
+}
+
+
+.table-view .virtual-flow .scroll-bar:vertical,
+.table-view .virtual-flow .scroll-bar:vertical .track,
+.table-view .virtual-flow .scroll-bar:vertical .track-background,
+.table-view .virtual-flow .scroll-bar:horizontal,
+.table-view .virtual-flow .scroll-bar:horizontal .track,
+.table-view .virtual-flow .scroll-bar:horizontal .track-background {
+    -fx-background-color: transparent;
+}
+
+
 .table-view .column-header-background {
-    -fx-background-color: #696969; /*#575757*/
+    -fx-background-color: #474747;
+    -fx-table-row-color: #212931; /*#575757*/
     -fx-background-radius: 30;
     -fx-background-insets: 0 0 10 0;
     -fx-padding: 0 0 10 0;
