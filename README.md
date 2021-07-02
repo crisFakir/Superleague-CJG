@@ -88,7 +88,19 @@ DIAS Project
 Colocar link com cordenadas
 
 ## Issues
-    - Perguntar ao stor de TBD onde colocar a cidade e o pais (estadio ou localizaçao?)
+
+[X] Perguntar ao stor de TBD onde colocar a cidade e o pais (estadio ou localizaçao?)
+
+
+## Implementations
+
+- [X] Players Create / List / Edit 
+
+-[] Teams Create / List / Edit
+
+- [x] Finish my changes
+- [ ] Push my commits to GitHub
+- [ ] Open a pull request
 
 
 

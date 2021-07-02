@@ -29,10 +29,6 @@ public class Team {
      */
     private String manager;
 
-    /**
-     * Posição da Equipa na Liga
-     */
-    private String leaguePosition;
 
     /**
      * Pontos da Equipa
