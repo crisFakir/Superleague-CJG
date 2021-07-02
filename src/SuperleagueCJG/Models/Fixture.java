@@ -9,6 +9,7 @@ import java.util.List;
 
 public class Fixture {
 
+    private int id;
 
     /**
      * Número da Jornada
@@ -25,6 +26,8 @@ public class Fixture {
      * @param number Número da Jornada
      */
     public Fixture( int number) {
+    public Fixture( int id, int number) {
+        this.id = id;
         this.number = number;
     }
 
@@ -32,6 +35,14 @@ public class Fixture {
      * Método que permite obter o Número da Jornada
      * @return Retorna o Número da Jornada
      */
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
+
     public int getNumber() {
         return number;
     }

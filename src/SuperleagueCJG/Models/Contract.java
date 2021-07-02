@@ -2,6 +2,8 @@ package SuperleagueCJG.Models;
 
 public class Contract {
 
+    private int id;
+
     /**
      * ID da Equipa
      */
@@ -34,11 +36,12 @@ public class Contract {
      * @param startDate Data de Início do Contrato
      * @param endDate Data de Fim do Contrato
      */
-    public Contract ( int teamId, int playerId, String startDate, String endDate) {
-        this.setTeamId(teamId);
-        this.setPlayerId(playerId);
-        this.setStartDate(startDate);
-        this.setEndDate(endDate);
+    public Contract (int id, int teamId, int playerId, String startDate, String endDate) {
+        this.id = id;
+        this.teamId = teamId;
+        this.playerId = playerId;
+        this.startDate = startDate;
+        this.endDate = endDate;
     }
 
 
@@ -106,4 +109,14 @@ public class Contract {
     public void setEndDate(String endDate) {
         this.endDate = endDate;
     }
+
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
+
+
 }
