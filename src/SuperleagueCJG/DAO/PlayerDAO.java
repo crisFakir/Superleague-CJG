@@ -92,10 +92,7 @@ public class PlayerDAO {
                     result.getString("date_of_birth"),
                     result.getString("nationality") ,
                     result.getInt("shirt_number"),
-                    result.getString("position"),
-                    0,
-                    0,
-                    0
+                    result.getString("position")
             ));
 
         }
@@ -127,10 +124,7 @@ public class PlayerDAO {
                         result.getString("date_of_birth"),
                         result.getString("nationality") ,
                         result.getInt("shirt_number"),
-                        result.getString("position"),
-                        0,
-                        0,
-                        0
+                        result.getString("position")
                 ));
 
 

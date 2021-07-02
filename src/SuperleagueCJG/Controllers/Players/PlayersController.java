@@ -151,7 +151,7 @@ public class PlayersController implements Initializable {
 
 
         for(Player player: players) {
-            Player p = new Player(player.getId(),player.getName(),player.getDateOfBirth(), player.getNationality(),player.getShirtNumber(), player.getPosition(),0,0,0);
+            Player p = new Player(player.getId(),player.getName(),player.getDateOfBirth(), player.getNationality(),player.getShirtNumber(), player.getPosition());
             playersObservableListList.add(p);
         }
 
@@ -174,7 +174,7 @@ public class PlayersController implements Initializable {
             System.out.println("Nothing Selected");
         } else {
 
-            selectedPlayer = new Player(player.getId(),player.getName(), player.getDateOfBirth(), player.getNationality(), player.getShirtNumber(), player.getPosition(),0,0,0);
+            selectedPlayer = new Player(player.getId(),player.getName(), player.getDateOfBirth(), player.getNationality(), player.getShirtNumber(), player.getPosition());
             System.out.println(player.getName());
         }
     }

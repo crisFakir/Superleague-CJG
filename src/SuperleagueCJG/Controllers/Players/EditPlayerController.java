@@ -100,7 +100,7 @@ public class EditPlayerController implements Initializable {
                 String position = choosePositionBox.getSelectionModel().getSelectedItem();
 
 
-                Player player = new Player(playerId,name, dateOfBirth, nationality, Integer.parseInt(shirtNumber), position,0,0,0);
+                Player player = new Player(playerId,name, dateOfBirth, nationality, Integer.parseInt(shirtNumber), position);
 
                 try {
                     playerDAO.update(player);

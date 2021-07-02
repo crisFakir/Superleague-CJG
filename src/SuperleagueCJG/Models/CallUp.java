@@ -13,10 +13,6 @@ public class CallUp {
      */
     private Team team;
 
-    /**
-     * Partida
-     */
-    private Match match;
 
     /**
      * Lista de Jogadores Convocados
@@ -33,14 +29,12 @@ public class CallUp {
      * Método que permite criar uma Convocatória
      *
      * @param team Equipa
-     * @param match Partida
      * @param players Lista de Jogadores Convocados
      * @param type Tipo : Titulares ou Suplentes
      */
-    public CallUp(int id,Team team, Match match, List<Player> players, String type) {
+    public CallUp(int id,Team team, List<Player> players, String type) {
         this.id = id;
         this.team = team;
-        this.match = match;
         this.players = players;
         this.type = type;
     }
@@ -59,22 +53,6 @@ public class CallUp {
      */
     public void setTeam(Team team) {
         this.team = team;
-    }
-
-    /**
-     * Método que permite obter uma Partida
-     * @return Retorna a Partida
-     */
-    public Match getMatch() {
-        return match;
-    }
-
-    /**
-     * Método que permite definir uma Partida
-     * @param match
-     */
-    public void setMatch(Match match) {
-        this.match = match;
     }
 
     /**

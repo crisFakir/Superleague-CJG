@@ -108,7 +108,7 @@ public class CreatePlayerController implements Initializable {
             String position = choosePositionBox.getSelectionModel().getSelectedItem();
 
 
-            Player player = new Player(0,name, dateOfBirth, nationality, Integer.parseInt(shirtNumber), position,0,0,0);
+            Player player = new Player(0,name, dateOfBirth, nationality, Integer.parseInt(shirtNumber), position);
 
             try {
                playerDAO.insert(player);

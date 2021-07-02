@@ -113,13 +113,13 @@ public class TeamsController implements Initializable {
     @FXML
     void goToViewPlayers(javafx.event.ActionEvent event) throws IOException {
 
-        if (selectedTeam != null) {
+//        if (selectedTeam != null) {
             Parent players_controller_parent = FXMLLoader.load(getClass().getResource("/SuperleagueCJG/Views/Players/Players.fxml"));
             Scene players_controller_scene = new Scene(players_controller_parent);
             Stage app_stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
             app_stage.setScene(players_controller_scene);
             app_stage.show();
-        }
+//        }
 
     }
 

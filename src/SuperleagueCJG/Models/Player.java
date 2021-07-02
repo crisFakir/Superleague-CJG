@@ -33,20 +33,6 @@ public class Player {
      */
     private String position;
 
-    /**
-     * Número de Partidas do Jogador
-     */
-    private int games;
-
-    /**
-     * Número de Cartões do Jogador
-     */
-    private int cards;
-
-    /**
-     * Número de Golos do Jogador
-     */
-    private int goals;
 
     /**
      * Método Construtor Vazio
@@ -63,22 +49,16 @@ public class Player {
      * @param nationality Nacionalidade do Jogador
      * @param shirtNumber Número da Camisola do Jogador
      * @param position Posição do Jogador
-     * @param games Número de Partidas do Jogador
-     * @param cards Número de Cartões do Jogador
-     * @param goals Número de Golos do Jogador
      */
 
     public Player (int id, String name, String dateOfBirth, String nationality,
-                   int shirtNumber, String position, int games, int cards, int goals) {
+                   int shirtNumber, String position) {
         this.setId(id);
         this.setName(name);
         this.setDateOfBirth(dateOfBirth);
         this.setNationality(nationality);
         this.setShirtNumber(shirtNumber);
         this.setPosition(position);
-        this.setGames(games);
-        this.setCards(cards);
-        this.setGoals(goals);
     }
 
 
@@ -163,53 +143,6 @@ public class Player {
         this.position = position;
     }
 
-    /**
-     * Método que permite obter o Número de Partidas do Jogador
-     * @return Retorna o Número de Partidas do Jogador
-     */
-    public int getGames() {
-        return games;
-    }
-
-    /**
-     * Método que permite definir o Número de Partidas do Jogador
-     * @param games Número de Partidas do Jogador
-     */
-    public void setGames(int games) {
-        this.games = games;
-    }
-
-    /**
-     * Método que permite obter o Número de Cartões do Jogador
-     * @return Retorna o Número de Cartões do Jogador
-     */
-    public int getCards() {
-        return cards;
-    }
-
-    /**
-     * Método que permite definir o Número de Cartões do Jogador
-     * @param cards Número de Cartões do Jogador
-     */
-    public void setCards(int cards) {
-        this.cards = cards;
-    }
-
-    /**
-     * Método que permite obter o Número de Golos do Jogador
-     * @return Retorna o Número de Golos do Jogador
-     */
-    public int getGoals() {
-        return goals;
-    }
-
-    /**
-     * Método que permite definir o Número de Golos do Jogador
-     * @param goals Número de Golos do Jogador
-     */
-    public void setGoals(int goals) {
-        this.goals = goals;
-    }
 
     public int getId() {
         return id;
