@@ -1,5 +1,7 @@
 package SuperleagueCJG.Controllers.Players;
 
+import SuperleagueCJG.DAO.PlayerDAO;
+import SuperleagueCJG.Models.Player;
 import com.jfoenix.controls.JFXButton;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
@@ -10,14 +12,16 @@ import javafx.fxml.Initializable;
 import javafx.scene.Node;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
-import javafx.scene.control.ComboBox;
-import javafx.scene.control.DatePicker;
-import javafx.scene.control.Label;
-import javafx.scene.control.TextField;
+import javafx.scene.control.*;
 import javafx.stage.Stage;
 
 import java.io.IOException;
 import java.net.URL;
+import java.sql.Date;
+import java.sql.SQLException;
+import java.time.LocalDate;
+import java.time.format.DateTimeFormatter;
+import java.util.ArrayList;
 import java.util.ResourceBundle;
 
 public class CreatePlayerController implements Initializable {
@@ -57,6 +61,11 @@ public class CreatePlayerController implements Initializable {
 
     private String selectedPosition;
 
+    public void initialize(URL url, ResourceBundle resourceBundle) {
+        ObservableList<String> optionsList = FXCollections.observableArrayList("Goalkeeper", "Defender", "Midfielder", "Striker");
+        choosePositionBox.setItems(optionsList);
+    }
+
     @FXML
     void goToHome(javafx.event.ActionEvent event) throws IOException {
 
@@ -78,16 +87,55 @@ public class CreatePlayerController implements Initializable {
         app_stage.show();
     }
 
-
     @FXML
-    void savePlayerToDB(ActionEvent event) {
+    void savePlayerToDB(ActionEvent event) throws IOException {
 
-    }
+        if(nameTextField.getText() != "" && nationalityField.getText() != "" && shirtNumberField.getText() != "") {
 
 
-    public void initialize(URL url, ResourceBundle resourceBundle) {
-        ObservableList<String> optionsList = FXCollections.observableArrayList("Goalkeeper", "Defender", "Midfielder", "Striker");
-        choosePositionBox.setItems(optionsList);
+            PlayerDAO playerDAO = new PlayerDAO();
+
+
+            String name = nameTextField.getText();
+            LocalDate localDate = dateOfBirthPicker.getValue();
+
+            DateTimeFormatter formatter = DateTimeFormatter.ofPattern("dd LLLL yyyy");
+
+            String dateOfBirth = localDate.format(formatter);
+
+            String nationality = nationalityField.getText();
+            String shirtNumber = shirtNumberField.getText();
+            String position = choosePositionBox.getSelectionModel().getSelectedItem();
+
+
+            Player player = new Player(0,name, dateOfBirth, nationality, Integer.parseInt(shirtNumber), position,0,0,0);
+
+            try {
+               playerDAO.insert(player);
+
+                Alert alert = new Alert(Alert.AlertType.INFORMATION);
+
+                alert.setTitle("Success");
+                alert.setHeaderText("Player created!");
+
+
+                alert.showAndWait();
+
+
+
+            }  catch (SQLException e) {
+
+                Alert alert = new Alert(Alert.AlertType.ERROR);
+
+                alert.setTitle("ERROR");
+                alert.setHeaderText("Error :(");
+                alert.setContentText(e.getMessage());
+
+                alert.showAndWait();
+            }
+        }
+
+
     }
 
     @FXML

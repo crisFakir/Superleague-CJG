@@ -1,14 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import com.jfoenix.controls.JFXButton?>
-<?import javafx.geometry.Insets?>
-<?import javafx.scene.control.TableColumn?>
-<?import javafx.scene.control.TableView?>
-<?import javafx.scene.layout.AnchorPane?>
-<?import javafx.scene.layout.BorderPane?>
-<?import javafx.scene.text.Font?>
+<?import com.jfoenix.controls.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
 
-<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/16" xmlns:fx="http://javafx.com/fxml/1" fx:controller="SuperleagueCJG.Controllers.Players.PlayersController">
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="SuperleagueCJG.Controllers.Players.PlayersController">
    <top>
       <AnchorPane prefHeight="40.0" prefWidth="600.0" style="-fx-background-color: #000000;" BorderPane.alignment="CENTER">
          <children>
@@ -39,9 +37,8 @@
    <bottom>
       <AnchorPane prefHeight="440.0" prefWidth="600.0" styleClass="bodybg" stylesheets="@../../Controllers/MainPage/Background.css" BorderPane.alignment="CENTER">
          <children>
-            <TableView fx:id="teamsTable" layoutX="24.0" layoutY="30.0" prefHeight="300.0" prefWidth="550.0" stylesheets="@../../CSS/TableDecoration.css">
+            <TableView fx:id="playersTable" layoutX="24.0" layoutY="30.0" onMouseClicked="#setSelectedPlayer" prefHeight="300.0" prefWidth="550.0" stylesheets="@../../CSS/TableDecoration.css">
               <columns>
-                <TableColumn fx:id="PlayerId" prefWidth="36.0" text="ID" />
                 <TableColumn fx:id="playerName" prefWidth="125.60004043579102" text="Name" />
                   <TableColumn fx:id="playerBirthDate" prefWidth="122.39994812011719" text="Birth Date" />
                   <TableColumn fx:id="playerCountry" prefWidth="102.39996337890625" text="Country" />

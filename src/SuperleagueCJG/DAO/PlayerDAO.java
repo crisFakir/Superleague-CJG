@@ -87,6 +87,7 @@ public class PlayerDAO {
 
         while (result.next()) {
             players.add(new Player(
+                    result.getInt("id"),
                     result.getString("name"),
                     result.getString("date_of_birth"),
                     result.getString("nationality") ,
@@ -121,6 +122,7 @@ public class PlayerDAO {
             while (result.next()) {
 
                 players.add(new Player(
+                        result.getInt("id"),
                         result.getString("name"),
                         result.getString("date_of_birth"),
                         result.getString("nationality") ,
@@ -143,7 +145,7 @@ public class PlayerDAO {
 
     }
 
-    public void update(int playerId, Player player) throws SQLException {
+    public void update(Player player) throws SQLException {
         Connection conn = ConnectionFactory.getConnection();
 
         String query = "UPDATE  PLayer SET name=?, date_of_birth=?, nationality=?, shirt_number=?, position=?  WHERE id=?;";
@@ -155,7 +157,7 @@ public class PlayerDAO {
         stmt.setString(3, player.getNationality());
         stmt.setInt(4, player.getShirtNumber());
         stmt.setString(5, player.getPosition() );
-        stmt.setInt(6, playerId );
+        stmt.setInt(6, player.getId() );
 
         stmt.execute();
 
