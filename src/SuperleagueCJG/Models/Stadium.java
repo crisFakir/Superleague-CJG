@@ -6,11 +6,8 @@ package SuperleagueCJG.Models;
 
 public class Stadium {
 
-    /**
-     * ID do Estádio
-     */
-    private int id;
 
+    private int id;
     /**
      * Nome do Estádio
      */
@@ -50,9 +47,12 @@ public class Stadium {
      *
      * Método que permite criar um Estádio
      *
-     * @param id ID do Estádio
      * @param name Nome do Estádio
-     * @param address Morada do Estádio
+     * @param streetName Nome da Rua
+     * @param number Número da Porta
+     * @param postalCode Código Postal
+     * @param city Cidade
+     * @param country Country
      */
 
     public Stadium(int id, String name, String streetName, int number, String postalCode, String city, String country) {
@@ -65,18 +65,11 @@ public class Stadium {
         this.country = country;
     }
 
-    /**
-     * Método que permite obter o ID do Estádio
-     * @return Retorna o ID do Estádio
-     */
+
     public int getId() {
         return id;
     }
 
-    /**
-     * Método que permite definir o ID do Estádio
-     * @param id ID do Estádio
-     */
     public void setId(int id) {
         this.id = id;
     }

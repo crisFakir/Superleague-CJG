@@ -1,20 +1,20 @@
 package SuperleagueCJG.Models;
 
+
+import java.util.List;
+
 /**
  * @author CJG
  */
 
 public class Fixture {
 
-    /**
-     * Equipas da Jornada
-     */
-    private String teams;
+    private int id;
 
     /**
-     * Partidas da Jornada
+     * Número da Jornada
      */
-    private String matches;
+    private int number;
 
     /**
      * Método Construtor Vazio
@@ -22,43 +22,36 @@ public class Fixture {
     public Fixture() {}
 
     /**
-     *
      * Método que permite criar uma Jornada
-     *
-     * @param teams Equipas da Jornada
-     * @param matches Partidas da Jornada
+     * @param number Número da Jornada
      */
-    public Fixture (String teams, String matches) {}
 
-    /**
-     * Método que permite obter as Equipas da Jornada
-     * @return Retorna as Equipas da Jornada
-     */
-    public String getTeams() {
-        return teams;
+    public Fixture( int id, int number) {
+        this.id = id;
+        this.number = number;
     }
 
     /**
-     * Método que permite definir as Equipas da Jornada
-     * @param teams Equipas da Jornada
+     * Método que permite obter o Número da Jornada
+     * @return Retorna o Número da Jornada
      */
-    public void setTeams(String teams) {
-        this.teams = teams;
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
+
+    public int getNumber() {
+        return number;
     }
 
     /**
-     * Método que permite obter as Partidas da Jornada
-     * @return Retorna as Partidas da Jornada
+     * Método que permite definir o Número da Jornada
+     * @param number Número da Jornada
      */
-    public String getMatches() {
-        return matches;
-    }
-
-    /**
-     * Método que permite definir as Partidas da Jornada
-     * @param matches Partidas da Jornada
-     */
-    public void setMatches(String matches) {
-        this.matches = matches;
+    public void setNumber(int number) {
+        this.number = number;
     }
 }

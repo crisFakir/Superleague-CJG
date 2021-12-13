@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/16" xmlns:fx="http://javafx.com/fxml/1" fx:controller="SuperleagueCJG.Controllers.Teams.TeamsController">
+   <top>
+      <AnchorPane prefHeight="40.0" prefWidth="600.0" style="-fx-background-color: #000000;" BorderPane.alignment="CENTER">
+         <children>
+            <JFXButton fx:id="homeBtn" onAction="#goToHome" prefHeight="40.0" prefWidth="150.0" styleClass="buttonBackground" stylesheets="@../../CSS/ButtonBackground.css" text="HOME" textFill="WHITE">
+               <font>
+                  <Font name="ROGFonts-Regular" size="16.0" />
+               </font>
+            </JFXButton>
+            <JFXButton fx:id="editTeamBtn" layoutX="300.0" onAction="#goToEditTeam" prefHeight="40.0" prefWidth="150.0" styleClass="buttonBackground" stylesheets="@../../CSS/ButtonBackground.css" text="Edit" textFill="WHITE">
+               <font>
+                  <Font name="ROGFonts-Regular" size="16.0" />
+               </font></JFXButton>
+            <JFXButton fx:id="createTeamBtn" layoutX="150.0" onAction="#goToCreateTeam" prefHeight="40.0" prefWidth="150.0" styleClass="buttonBackground" stylesheets="@../../CSS/ButtonBackground.css" text="Create" textFill="WHITE">
+               <font>
+                  <Font name="ROGFonts-Regular" size="16.0" />
+               </font>
+            </JFXButton>
+            <JFXButton fx:id="btnGoBack" layoutX="450.0" minHeight="40.0" onAction="#goBack" prefWidth="150.0" styleClass="buttonBackground" stylesheets="@../../CSS/ButtonBackground.css" text="Voltar" textFill="WHITE">
+               <font>
+                  <Font name="ROGFonts-Regular" size="16.0" />
+               </font>
+            </JFXButton>
+         </children></AnchorPane>
+   </top>
+   <opaqueInsets>
+      <Insets />
+   </opaqueInsets>
+   <bottom>
+      <AnchorPane prefHeight="440.0" prefWidth="600.0" styleClass="bodybg" stylesheets="@../../Controllers/MainPage/Background.css" BorderPane.alignment="CENTER">
+         <children>
+            <TableView fx:id="teamsTable" layoutX="75.0" layoutY="40.0" prefHeight="250.0" prefWidth="450.0" stylesheets="@../../CSS/TableDecoration.css">
+              <columns>
+                <TableColumn fx:id="teamName" prefWidth="225.0" text="Name" />
+                  <TableColumn fx:id="managerName" prefWidth="222.0" text="Manager" />
+              </columns>
+            </TableView>
+            <JFXButton fx:id="viewPlayersBtn" layoutX="90.0" layoutY="305.0" onAction="#goToViewPlayers" prefHeight="20.0" prefWidth="160.0" styleClass="buttonBackground" stylesheets="@../../CSS/ButtonBackground.css" text="View Players" textFill="WHITE">
+               <font>
+                  <Font name="ROGFonts-Regular" size="14.0" />
+               </font>
+            </JFXButton>
+            <JFXButton fx:id="viewStadiumsBtn" layoutX="350.0" layoutY="305.0" onAction="#goToViewStadiums" prefHeight="20.0" prefWidth="160.0" styleClass="buttonBackground" stylesheets="@../../CSS/ButtonBackground.css" text="View Stadiums" textFill="WHITE">
+               <font>
+                  <Font name="ROGFonts-Regular" size="14.0" />
+               </font>
+            </JFXButton>
+         </children></AnchorPane>
+   </bottom>
+</BorderPane>

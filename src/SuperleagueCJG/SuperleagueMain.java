@@ -19,8 +19,8 @@ public class SuperleagueMain extends Application {
     public void start(Stage app_stage) throws SQLException, IOException {
 
         Parent root;
-        root = FXMLLoader.load(getClass().getResource("/SuperleagueCJG/Views/MainPage.fxml"));
-        Scene scene = new Scene(root, 900,600);
+        root = FXMLLoader.load(getClass().getResource("/SuperleagueCJG/Views/MainPage/MainPage.fxml"));
+        Scene scene = new Scene(root, 600,400);
 
         app_stage.setTitle("SuperLeagueCJG");
         app_stage.setScene(scene);

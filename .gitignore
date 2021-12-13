@@ -24,6 +24,5 @@
 hs_err_pid*
 
 
-src/Libs
-.idea
-src/Superleague-CJG.iml
+src/SuperleagueCJG/Database/Test/ConnectionTest.java
+
